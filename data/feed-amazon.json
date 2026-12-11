@@ -1,144 +1,8 @@
 {
-  "generatedAt": "2026-12-10T05:10:49.838Z",
-  "date": "2026-12-09",
-  "itemCount": 25,
+  "generatedAt": "2026-12-11T07:14:02.769Z",
+  "date": "2026-12-10",
+  "itemCount": 18,
   "items": [
-    {
-      "id": "amz123-5d9cb8aae887fba3",
-      "source": "AMZ123 跨境头条",
-      "sourceType": "industry",
-      "category": "Seller Ops",
-      "title": "亚马逊巴西站Prime配送商品增加30%",
-      "url": "https://www.amz123.com/t/yKACGAhV",
-      "publishedAt": "2026-12-10T05:10:49.837Z",
-      "excerpt": "亚马逊巴西站Prime配送商品增加30%",
-      "body": "",
-      "tags": [
-        "AMZ123",
-        "cross-border"
-      ],
-      "access": "public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "amz123-b269381a5d33acf4",
-      "source": "AMZ123 跨境头条",
-      "sourceType": "industry",
-      "category": "Seller Ops",
-      "title": "TikTok Shop将于明年上半年进入加拿大市场",
-      "url": "https://www.amz123.com/t/YZwLv5Fi",
-      "publishedAt": "2026-12-10T05:10:49.837Z",
-      "excerpt": "TikTok Shop将于明年上半年进入加拿大市场",
-      "body": "",
-      "tags": [
-        "AMZ123",
-        "cross-border"
-      ],
-      "access": "public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "amz123-acf954666e5d2b6c",
-      "source": "AMZ123 跨境头条",
-      "sourceType": "industry",
-      "category": "Seller Ops",
-      "title": "亚马逊Shipping明年1月将涨价，基础运费平均上调6.1%",
-      "url": "https://www.amz123.com/t/MX5iTYHT",
-      "publishedAt": "2026-12-10T05:10:49.837Z",
-      "excerpt": "亚马逊Shipping明年1月将涨价，基础运费平均上调6.1%",
-      "body": "",
-      "tags": [
-        "AMZ123",
-        "cross-border"
-      ],
-      "access": "public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "amz123-5e2e7e2aec129881",
-      "source": "AMZ123 跨境头条",
-      "sourceType": "industry",
-      "category": "Seller Ops",
-      "title": "沃尔玛卖家中心开通广告快捷入口！商品一键推广，即刻投放",
-      "url": "https://www.amz123.com/t/yfmLfrcv",
-      "publishedAt": "2026-12-10T05:10:49.837Z",
-      "excerpt": "沃尔玛卖家中心开通广告快捷入口！商品一键推广，即刻投放",
-      "body": "",
-      "tags": [
-        "AMZ123",
-        "cross-border"
-      ],
-      "access": "public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "amz123-aee3756aab5684a9",
-      "source": "AMZ123 跨境头条",
-      "sourceType": "industry",
-      "category": "Seller Ops",
-      "title": "巴西拟对大型电商平台征收5%新税",
-      "url": "https://www.amz123.com/t/n9GXIQC2",
-      "publishedAt": "2026-12-10T05:10:49.837Z",
-      "excerpt": "巴西拟对大型电商平台征收5%新税",
-      "body": "",
-      "tags": [
-        "AMZ123",
-        "cross-border"
-      ],
-      "access": "public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "amz123-7fa9f164a1c4f19a",
-      "source": "AMZ123 跨境头条",
-      "sourceType": "industry",
-      "category": "Seller Ops",
-      "title": "提前五个月布局，旺季冲上品类TOP1！拆解JTForal的广告爆款打法",
-      "url": "https://www.amz123.com/t/9kGCdIq2",
-      "publishedAt": "2026-12-10T05:10:49.837Z",
-      "excerpt": "提前五个月布局，旺季冲上品类TOP1！拆解JTForal的广告爆款打法",
-      "body": "",
-      "tags": [
-        "AMZ123",
-        "cross-border"
-      ],
-      "access": "public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "amz123-47998b49aa8b13ea",
-      "source": "AMZ123 跨境头条",
-      "sourceType": "industry",
-      "category": "Seller Ops",
-      "title": "失真的亚马逊主图，正在导致一部分客户流失",
-      "url": "https://www.amz123.com/t/CqGO2Lmc",
-      "publishedAt": "2026-12-10T05:10:49.837Z",
-      "excerpt": "失真的亚马逊主图，正在导致一部分客户流失",
-      "body": "",
-      "tags": [
-        "AMZ123",
-        "cross-border"
-      ],
-      "access": "public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "amz123-a645724d430150b7",
-      "source": "AMZ123 跨境头条",
-      "sourceType": "industry",
-      "category": "Seller Ops",
-      "title": "26年印度贸易逆差扩大25%，电子产品出口创新高",
-      "url": "https://www.amz123.com/t/IYzyHYow",
-      "publishedAt": "2026-12-10T05:10:49.837Z",
-      "excerpt": "26年印度贸易逆差扩大25%，电子产品出口创新高",
-      "body": "",
-      "tags": [
-        "AMZ123",
-        "cross-border"
-      ],
-      "access": "public",
-      "sourceReliability": "industry"
-    },
     {
       "id": "amazon-ads-library-6425d4d04efdabdf",
       "source": "Amazon Ads Library",
@@ -146,7 +10,7 @@
       "category": "Official / Policy",
       "title": "دليل الاستهداف باستخدام المنتجات المدعومة | Amazon Ads",
       "url": "https://advertising.amazon.com/ar-ae/library/guides/targeting-with-sponsored-products",
-      "publishedAt": "2026-12-10T05:10:45.478Z",
+      "publishedAt": "2026-12-11T07:13:43.515Z",
       "excerpt": "اكتشِف نصائح لمساعدتك على تحفيز المبيعات من خلال الاستهداف باستخدام المنتجات المدعومة.",
       "body": "دليل دليل بسيط للاستهداف الفعال باستخدام المنتجات المدعومة نصائح لمساعدتك على تحفيز المبيعات من خلال الاستهداف مع المنتجات المدعومة. جدول المحتويات جدول المحتويات 1 مقدمة عن استهداف المنتجات المدعومة ما هو الاستهداف؟ 2 خيارات الاستهداف باستخدام المنتجات المدعومة الاستهداف التلقائي الاستهداف اليدوي الاستهداف السلبي اختيار استراتيجية الاستهداف 3 الاستهداف التلقائي باستخدام المنتجات المدعومة تذكَّر هذا متى تختار الاستهداف التلقائي هل بدأت للتو باستخدام المنتجات المدعومة؟ هل لديك بالفعل حملات يدوية نشطة؟ 4 الاستهداف اليدوي (الكلمات الرئيسية) باستخدام المنتجات المدعومة المزيد حول أنواع المطابقة تذكَّر هذا أهم النصائح أنواع الكلمات الرئيسية أجرِ بأبحاثك ملاحظة، لمؤلفي Kindle Direct Publishing (KDP) ومورّدي الكتب اختر استهداف الكلمات الرئيسية عندما: 5 الاستهداف اليدوي (المنتج) باستخدام المنتجات المدعومة تذكَّر هذا اختر استهداف المنتجات عندما: 6 الاستهداف السلبي باستخدام المنتجات المدعومة ضع في اعتبارك إضافة ما يلي ككلمات رئيسية سلبية تذكَّر هذا 7 إعداد الاستهداف الاستراتيجي لحملات المنتجات المدعومة كيف تكون استراتيجيًا ابدأ بتحديد أهداف نشاطك التجاري بعد ذلك، اختر استراتيجية الحملة 6 نصائح للتذكر كيف يمكن أن يؤثر هيكل الحملة على أداء الإعلان 8 قائمة تدقيق استهداف المنتجات المدعومة مقدمة عن استهداف المنتجات المدعومة الاستهداف القوي أمر بالغ الأهمية لبناء أساس متين لحملات المنتجات المدعومة ، ويمكن أن يساعد في مطابقة نية المتسوق مع منتجاتك. ما هو الاستهداف؟ الاستهداف هو الطريقة التي تحدد بها السياق الذي تريد أن تظهر فيه إعلاناتك. ويمكن القيام بذلك بطرق متعددة. والأكثر شيوعًا لها هو استخدام الكلمات الرئيسية التي تطابق إعلانك مع استعلامات التسوق التي يستخدمها العملاء عند البحث عن شيء ما عبر الإنترنت. سيستكشف هذا الدليل كل ما تحتاج لمعرفته حول استهداف المنتجات المدعومة باستخدام Amazon Ads. استمر في القراءة للتعرّف على كل شيء عن: خيارات الاستهداف لحملات المنتجات المدعومة الإعلانية ل...",
       "tags": [
@@ -157,115 +21,13 @@
       "sourceReliability": "official"
     },
     {
-      "id": "billion-dollar-sellers-dc7187ef9b3a2599",
+      "id": "billion-dollar-sellers-13da584013d8a671",
       "source": "Billion Dollar Sellers",
       "sourceType": "newsletter",
       "category": "Newsletter / Analyst Signals",
-      "title": "[ BDSN ] How to get featured where AI looks",
-      "url": "https://www.billiondollarsellers.com/p/bdsn-how-to-get-featured-where-ai-looks",
-      "publishedAt": "2026-12-10T05:10:44.725Z",
-      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
-      "body": "",
-      "tags": [
-        "newsletter",
-        "strategy"
-      ],
-      "access": "partial_public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "billion-dollar-sellers-81152d28c439e5ff",
-      "source": "Billion Dollar Sellers",
-      "sourceType": "newsletter",
-      "category": "Newsletter / Analyst Signals",
-      "title": "[ BDSN ] Why your ASIN suddenly dropped in rank",
-      "url": "https://www.billiondollarsellers.com/p/bdsn-why-your-asin-suddenly-dropped-in-rank",
-      "publishedAt": "2026-12-10T05:10:44.725Z",
-      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
-      "body": "",
-      "tags": [
-        "newsletter",
-        "strategy"
-      ],
-      "access": "partial_public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "billion-dollar-sellers-3e43b6498cbfb5ec",
-      "source": "Billion Dollar Sellers",
-      "sourceType": "newsletter",
-      "category": "Newsletter / Analyst Signals",
-      "title": "[ BDSN ] 11 ( f-r-e-e ) Grok bots for your Amazon brand",
-      "url": "https://www.billiondollarsellers.com/p/bdsn-11-f-r-e-e-grok-bots-for-your-amazon-brand",
-      "publishedAt": "2026-12-10T05:10:44.725Z",
-      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
-      "body": "",
-      "tags": [
-        "newsletter",
-        "strategy"
-      ],
-      "access": "partial_public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "billion-dollar-sellers-d208b57342ab0910",
-      "source": "Billion Dollar Sellers",
-      "sourceType": "newsletter",
-      "category": "Newsletter / Analyst Signals",
-      "title": "[ BDSN ] Do this gut check before wiring your supplier $",
-      "url": "https://www.billiondollarsellers.com/p/bdsn-do-this-gut-check-before-wiring-your-supplier",
-      "publishedAt": "2026-12-10T05:10:44.725Z",
-      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
-      "body": "",
-      "tags": [
-        "newsletter",
-        "strategy"
-      ],
-      "access": "partial_public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "billion-dollar-sellers-6fe8330d6c3e34e8",
-      "source": "Billion Dollar Sellers",
-      "sourceType": "newsletter",
-      "category": "Newsletter / Analyst Signals",
-      "title": "[ BDSN ] Turn your Amazon product into a story",
-      "url": "https://www.billiondollarsellers.com/p/bdsn-turn-your-amazon-product-into-a-story",
-      "publishedAt": "2026-12-10T05:10:44.725Z",
-      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
-      "body": "",
-      "tags": [
-        "newsletter",
-        "strategy"
-      ],
-      "access": "partial_public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "billion-dollar-sellers-994265fcfd57ebcd",
-      "source": "Billion Dollar Sellers",
-      "sourceType": "newsletter",
-      "category": "Newsletter / Analyst Signals",
-      "title": "[ BDSN ] 20 negative reviews gone in 30 days",
-      "url": "https://www.billiondollarsellers.com/p/bdsn-20-negative-reviews-gone-in-30-days",
-      "publishedAt": "2026-12-10T05:10:44.725Z",
-      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
-      "body": "",
-      "tags": [
-        "newsletter",
-        "strategy"
-      ],
-      "access": "partial_public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "billion-dollar-sellers-a913b682865da609",
-      "source": "Billion Dollar Sellers",
-      "sourceType": "newsletter",
-      "category": "Newsletter / Analyst Signals",
-      "title": "[ BDSN ] 2 switches fewer than 1% of Amazon sellers have flipped",
-      "url": "https://www.billiondollarsellers.com/p/bdsn-2-switches-fewer-than-1-of-amazon-sellers-have-flipped",
-      "publishedAt": "2026-12-10T05:10:44.725Z",
+      "title": "[ BDSN ] Get press for your brand with Claude's help",
+      "url": "https://www.billiondollarsellers.com/p/bdsn-get-press-for-your-brand-with-claude-s-help",
+      "publishedAt": "2026-12-11T07:13:43.082Z",
       "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
       "body": "",
       "tags": [
@@ -282,7 +44,7 @@
       "category": "Newsletter / Analyst Signals",
       "title": "[ BDSN ] Is Amazon flagging your ASIN",
       "url": "https://www.billiondollarsellers.com/p/bdsn-is-amazon-flagging-your-asin-arrives-after-christmas",
-      "publishedAt": "2026-12-10T05:10:44.724Z",
+      "publishedAt": "2026-12-11T07:13:43.082Z",
       "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
       "body": "",
       "tags": [
@@ -293,21 +55,174 @@
       "sourceReliability": "industry"
     },
     {
-      "id": "my-amazon-guy-18172746b1dcaa1a",
+      "id": "billion-dollar-sellers-dc7187ef9b3a2599",
+      "source": "Billion Dollar Sellers",
+      "sourceType": "newsletter",
+      "category": "Newsletter / Analyst Signals",
+      "title": "[ BDSN ] How to get featured where AI looks",
+      "url": "https://www.billiondollarsellers.com/p/bdsn-how-to-get-featured-where-ai-looks",
+      "publishedAt": "2026-12-11T07:13:43.082Z",
+      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
+      "body": "",
+      "tags": [
+        "newsletter",
+        "strategy"
+      ],
+      "access": "partial_public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "billion-dollar-sellers-81152d28c439e5ff",
+      "source": "Billion Dollar Sellers",
+      "sourceType": "newsletter",
+      "category": "Newsletter / Analyst Signals",
+      "title": "[ BDSN ] Why your ASIN suddenly dropped in rank",
+      "url": "https://www.billiondollarsellers.com/p/bdsn-why-your-asin-suddenly-dropped-in-rank",
+      "publishedAt": "2026-12-11T07:13:43.082Z",
+      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
+      "body": "",
+      "tags": [
+        "newsletter",
+        "strategy"
+      ],
+      "access": "partial_public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "billion-dollar-sellers-3e43b6498cbfb5ec",
+      "source": "Billion Dollar Sellers",
+      "sourceType": "newsletter",
+      "category": "Newsletter / Analyst Signals",
+      "title": "[ BDSN ] 11 ( f-r-e-e ) Grok bots for your Amazon brand",
+      "url": "https://www.billiondollarsellers.com/p/bdsn-11-f-r-e-e-grok-bots-for-your-amazon-brand",
+      "publishedAt": "2026-12-11T07:13:43.082Z",
+      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
+      "body": "",
+      "tags": [
+        "newsletter",
+        "strategy"
+      ],
+      "access": "partial_public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "billion-dollar-sellers-d208b57342ab0910",
+      "source": "Billion Dollar Sellers",
+      "sourceType": "newsletter",
+      "category": "Newsletter / Analyst Signals",
+      "title": "[ BDSN ] Do this gut check before wiring your supplier $",
+      "url": "https://www.billiondollarsellers.com/p/bdsn-do-this-gut-check-before-wiring-your-supplier",
+      "publishedAt": "2026-12-11T07:13:43.082Z",
+      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
+      "body": "",
+      "tags": [
+        "newsletter",
+        "strategy"
+      ],
+      "access": "partial_public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "billion-dollar-sellers-6fe8330d6c3e34e8",
+      "source": "Billion Dollar Sellers",
+      "sourceType": "newsletter",
+      "category": "Newsletter / Analyst Signals",
+      "title": "[ BDSN ] Turn your Amazon product into a story",
+      "url": "https://www.billiondollarsellers.com/p/bdsn-turn-your-amazon-product-into-a-story",
+      "publishedAt": "2026-12-11T07:13:43.082Z",
+      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
+      "body": "",
+      "tags": [
+        "newsletter",
+        "strategy"
+      ],
+      "access": "partial_public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "billion-dollar-sellers-994265fcfd57ebcd",
+      "source": "Billion Dollar Sellers",
+      "sourceType": "newsletter",
+      "category": "Newsletter / Analyst Signals",
+      "title": "[ BDSN ] 20 negative reviews gone in 30 days",
+      "url": "https://www.billiondollarsellers.com/p/bdsn-20-negative-reviews-gone-in-30-days",
+      "publishedAt": "2026-12-11T07:13:43.082Z",
+      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
+      "body": "",
+      "tags": [
+        "newsletter",
+        "strategy"
+      ],
+      "access": "partial_public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "my-amazon-guy-2f370ddd056ae21b",
       "source": "My Amazon Guy",
       "sourceType": "youtube",
       "category": "Podcast / Video Playbooks",
-      "title": "How to Fix Your Amazon Parent Listing Ranking Issues",
-      "url": "https://www.youtube.com/watch?v=nEe2KXqE42M",
-      "publishedAt": "2026-12-09T16:00:06+00:00",
-      "excerpt": "Amazon organic ranking problems can happen despite strong PPC sales, better-converting child ASINs, and keyword-rich product listings. Amazon sellers may see lower-converting child ASINs rank higher than their best-selling variations, even when those products generate more sales. This video covers Amazon SEO, bullet point keyword optimization, and how listing images and A+ Content affect conversions. It also explain...",
-      "body": "Amazon organic ranking problems can happen despite strong PPC sales, better-converting child ASINs, and keyword-rich product listings. Amazon sellers may see lower-converting child ASINs rank higher than their best-selling variations, even when those products generate more sales. This video covers Amazon SEO, bullet point keyword optimization, and how listing images and A+ Content affect conversions. It also explains why profitable Amazon PPC campaigns may not improve organic keyword rankings and how organic CTR, sales, and conversion rates affect search visibility. Stop wasting ad spend on Amazon listings that aren't ranking, get a clear plan to improve organic visibility, fix listing issues, and increase sales: https://bit.ly/4jMZtxu Want free resources? Dowload our Free Amazon guides here: The $1M Amazon Roadmap 2027: https://bit.ly/4CSWgqU Start Amazon DSP Ads this Holiday Season: https://bit.ly/4zx23PM FREE Omnichannel Holiday Email Calendar: https://hubs.ly/Q04BzsKm0 Our Amazon Turkey 12 Benchmark and War Room Guide is here: https://bit.ly/4yg8Z47 Your $1M Roadmap is here!: https://bit.ly/3SBO7Vk Download the 2026 Amazon AI Operating Manual: https://bit.ly/3SLmusP Amazon Receiving Delay Guide: https://hubs.ly/Q04cdD4c0 Amazon Catalog Spring Cleaning: https://hubs.ly/Q046BVfp0 Amazon Proft Margin Defense 2026: https://hubs.ly/Q042trRH0 Amazon SEO Toolkit 2026: https://bit.ly/4oC2ClT Amazon Seller Strategy Report 2026: https://bit.ly/3YN1RME 2026 Ecommerce Website & SEO Readiness Checklist: https://hubs.ly/Q04btghf0 Amazon 2026 PPC guide: https://bit.ly/4lF0OYX Timestamps 00:00 - Why Amazon Child ASIN Variations Rank Differently 00:33 - How Amazon Displays Parent and Child ASINs 01:04 - Why Lower-Converting Variations Rank Higher 01:42 - How Amazon Chooses Which Va...",
+      "title": "Friday Live Amazon & Ecommerce Q&A with Noah Wickham",
+      "url": "https://www.youtube.com/watch?v=PvPLdmFQLQs",
+      "publishedAt": "2026-12-10T17:29:05+00:00",
+      "excerpt": "Santa isn't bringing you better conversion rates. That's on you. Black Friday and Cyber Monday may be over, but holiday shoppers aren't done spending. Last-minute gift shopping, shipping deadlines, fluctuating ad costs, and inventory challenges can all impact how you finish the year. Join Noah Wickham LIVE this Friday at 12:00 PM ET for our Amazon & eCommerce AMA and learn how to make the most of the remaining holid...",
+      "body": "Santa isn't bringing you better conversion rates. That's on you. Black Friday and Cyber Monday may be over, but holiday shoppers aren't done spending. Last-minute gift shopping, shipping deadlines, fluctuating ad costs, and inventory challenges can all impact how you finish the year. Join Noah Wickham LIVE this Friday at 12:00 PM ET for our Amazon & eCommerce AMA and learn how to make the most of the remaining holiday shopping season. Bring your questions on: → Capturing last-minute holiday sales → Optimizing PPC campaigns during the Christmas rush → Improving product listings for holiday shoppers → Managing inventory and holiday shipping deadlines → Protecting profit margins amid seasonal promotions → Preparing for post-holiday returns and January sales → Turning seasonal shoppers into repeat customers through DTC Review your holiday search terms, shift your ad budget toward profitable products, and double-check your inventory before the final shopping rush. The holiday season isn't over. Don't leave sales under someone else's Christmas tree. Got questions? Bring them to the live. 📌 We're giving away our trade secrets, download our Amazon guides here: → https://myamazonguy.com/services/free-amazon-resources/ 📌 Need personalized help with your Amazon strategy? Book a free strategy call → https://bit.ly/47kL4Ff",
       "tags": [
         "YouTube",
         "agency playbook"
       ],
       "access": "public",
       "sourceReliability": "media"
+    },
+    {
+      "id": "wearesellers-06547a99cb991ecb",
+      "source": "WeAreSellers",
+      "sourceType": "community",
+      "category": "Community Pain Signals",
+      "title": "聊一聊运营和美工之间的矛盾：“你行你上",
+      "url": "https://www.wearesellers.com/question/127320",
+      "publishedAt": "Thu, 10 Dec 2026 07:43:34 +0000",
+      "excerpt": "对于需要图需对接作图的情况，几乎这种运营和美工的矛盾随处可见。 运营最常吐槽的点： 图需排期排不上 ：“X哥/姐，看排期表是安排你做我的这款产品的图需，想问下什么时候安排？产品还有几天就到港了”“我看下，要等，还有几个需求没做完，大概下周吧” 图需排上了但是延期 ：“X哥/姐，不是说好今天安排做我的图需吗，还没开始做吗？\"\"en，临时有个加急的，在做他的，你的下周一给你” 图片首版做得稀碎 ：“你这只抠了白底，产品没有精修哦，需要去皱...",
+      "body": "",
+      "tags": [
+        "community",
+        "seller pain"
+      ],
+      "access": "community_signal",
+      "sourceReliability": "community"
+    },
+    {
+      "id": "wearesellers-403c35bb52315066",
+      "source": "WeAreSellers",
+      "sourceType": "community",
+      "category": "Community Pain Signals",
+      "title": "muse 应用实践3: 简单手搓一个专利查询skill，结合MCP和专利网站数据判断产品专利风险",
+      "url": "https://www.wearesellers.com/question/127313",
+      "publishedAt": "Thu, 10 Dec 2026 03:13:17 +0000",
+      "excerpt": "前2期： muse应用实践1：读网页内容，帮你总结网页内容 https://www.wearesellers.com/question/126889 muse应用实践2: 安装skill, 今天装一个最实用的FNSKU标签生成skill https://www.wearesellers.com/question/126927 今天更新一个比较实用的skill, 通过接入sorftime MCP接口实现亚马逊产品的专利查询 如果你没有这...",
+      "body": "",
+      "tags": [
+        "community",
+        "seller pain"
+      ],
+      "access": "community_signal",
+      "sourceReliability": "community"
+    },
+    {
+      "id": "wearesellers-dfe9c4b8369a063a",
+      "source": "WeAreSellers",
+      "sourceType": "community",
+      "category": "Community Pain Signals",
+      "title": "论坛最全 跨境AI 带逛贴 2.0 - 从焦虑到上手的 107 篇【建议关注，附开源整理项目】",
+      "url": "https://www.wearesellers.com/question/127311",
+      "publishedAt": "Thu, 10 Dec 2026 03:07:33 +0000",
+      "excerpt": "食用指南： • 阅读用时：全文约5,000字，阅读时间25min（107 个链接，逐篇点开的时间另算） • 文章Tags ：#跨境AI #Skills #人工智能 #干货贴整理 • 文章价值 ：论坛 AI 相关帖子的一次性导览，按“先聊心态 ＞＞ 实操指南 ＞＞ 业务场景应用”的路线排好 • 项目地址（持续更新） ： https://github.com/CoderAndyLee/cross-border-ai-guide Hello...",
+      "body": "",
+      "tags": [
+        "community",
+        "seller pain"
+      ],
+      "access": "community_signal",
+      "sourceReliability": "community"
     },
     {
       "id": "my-amazon-guy-4095ffc991c815f2",
@@ -327,14 +242,14 @@
       "sourceReliability": "media"
     },
     {
-      "id": "wearesellers-fb3d1a50ffd13561",
+      "id": "wearesellers-b5d932978bbb588b",
       "source": "WeAreSellers",
       "sourceType": "community",
       "category": "Community Pain Signals",
-      "title": "实操案例拆解-Listing优化篇二：以抹茶类目为例，竞品拆解与痛点定位",
-      "url": "https://www.wearesellers.com/question/127265",
-      "publishedAt": "Wed, 09 Dec 2026 01:37:03 +0000",
-      "excerpt": "上一篇帖子拆解完了阶段一：市场与需求验证——先回答“值不值得做”，现在继续分析阶段二：竞品拆解与痛点定位（决定“打哪里”） 这一步的核心目标不再是看大盘，而是要在头部垄断（N***与Ja*** L**占据近半江山）和1.4万新ASIN疯狂涌入的夹击中，找出头部品牌“未满足”或“做得很差”的缝隙，从竞品筛选、痛点深度挖掘、痛点优先级排序到最终差异化定位，进行全链路拆解。 第一步：筛选“可对标”的竞品 1. 头部靶子（看趋势与雷区）：N*...",
+      "title": "店铺的关联申诉，要求提供官方文件：商业合作终止协议，麻烦有通过提交了这份协议成功恢复店铺的商家提供一下模版，万分感谢！",
+      "url": "https://www.wearesellers.com/question/127286",
+      "publishedAt": "Wed, 09 Dec 2026 06:57:55 +0000",
+      "excerpt": "请问提供商业合作终止协议必须要盖有对方企业的公章吗？ 目前的难点是无法联系到对方提供公章盖章了，如果无法盖公章，这份商业合作终止协议就无法作为证据了吗？ 如果商业合作终止协议无法盖公章，请问还有什么好的方法作为证据提供吗？ 以下是截取的亚马逊的回复： 1. 要重新激活此账户，您必须证明您不再拥有相关账户或相关账户的权利。 可接受的文件包括： -- 合同终止协议。 -- 证明所有权分离的其他法律文件。 重要信息： 文件必须清晰显示： -...",
       "body": "",
       "tags": [
         "community",
@@ -378,40 +293,6 @@
       "sourceReliability": "media"
     },
     {
-      "id": "wearesellers-401848646b6a7bff",
-      "source": "WeAreSellers",
-      "sourceType": "community",
-      "category": "Community Pain Signals",
-      "title": "2027 跨境电商 AI 技术实战研习会暨同城会大湾区年度大课",
-      "url": "https://www.wearesellers.com/question/127198",
-      "publishedAt": "Mon, 07 Dec 2026 07:53:49 +0000",
-      "excerpt": "✨深圳大课报名福利： 知无不言社区同城会会员仅需 7课时 抵扣报名 点我报名 ✨深圳大课报名福利： 知无不言社区同城会会员仅需 7课时 抵扣报名 点我报名",
-      "body": "",
-      "tags": [
-        "community",
-        "seller pain"
-      ],
-      "access": "community_signal",
-      "sourceReliability": "community"
-    },
-    {
-      "id": "my-amazon-guy-e1aa5147754d078d",
-      "source": "My Amazon Guy",
-      "sourceType": "youtube",
-      "category": "Podcast / Video Playbooks",
-      "title": "How One PPC Keyword Helped Drive a $144K Amazon Launch",
-      "url": "https://www.youtube.com/shorts/YGpMxpSLQYY",
-      "publishedAt": "2026-12-04T14:00:12+00:00",
-      "excerpt": "Amazon PPC keyword strategy can help improve organic ranking and drive sales during a product launch. Steven Pope shares how prioritizing high-value keywords, using broad match, and allocating PPC budgets helped his Mombox product generate $144,000 in first-month sales. Want to make every PPC dollar count on your next Amazon product launch? Book a call: https://bit.ly/3SH8m0l #AmazonPPC #AmazonSEO #AmazonProductLaun...",
-      "body": "Amazon PPC keyword strategy can help improve organic ranking and drive sales during a product launch. Steven Pope shares how prioritizing high-value keywords, using broad match, and allocating PPC budgets helped his Mombox product generate $144,000 in first-month sales. Want to make every PPC dollar count on your next Amazon product launch? Book a call: https://bit.ly/3SH8m0l #AmazonPPC #AmazonSEO #AmazonProductLaunch #AmazonSeller #AmazonFBA Want free resources? Dowload our Free Amazon guides here: Your $1M Roadmap is here!: https://bit.ly/3SBO7Vk Download the 2026 Amazon AI Operating Manual: https://bit.ly/4wBQOoj Get your Catalog Cleaned up! https://hubs.ly/Q046BVfp0 Growth Email Marketing Strategies: https://hubs.ly/Q04457QF0 Amazon Proft Margin Defense 2026: https://hubs.ly/Q042trRH0 Amazon PPC Guide 2026 is here!: https://bit.ly/4lF0OYX Amazon SEO Toolkit 2026: https://bit.ly/4oC2ClT Amazon Seller Strategy Report 2026: https://bit.ly/3YN1RME 2026 Ecommerce Website & SEO Readiness Checklist: https://hubs.ly/Q04btpfh0",
-      "tags": [
-        "YouTube",
-        "agency playbook"
-      ],
-      "access": "public",
-      "sourceReliability": "media"
-    },
-    {
       "id": "serious-sellers-podcast-3e19f8db52064806",
       "source": "Serious Sellers Podcast",
       "sourceType": "podcast",
@@ -434,6 +315,11 @@
       "source": "Amazon SP-API Release Notes",
       "url": "https://developer-docs.amazon/sp-api/docs/sp-api-release-notes",
       "message": "thin content: source returned only an index/JS shell; no substantive body captured"
+    },
+    {
+      "source": "AMZ123 跨境头条",
+      "url": "https://www.amz123.com/t",
+      "message": "This operation was aborted"
     }
   ]
 }

@@ -1,8 +1,144 @@
 {
-  "generatedAt": "2026-12-11T07:14:02.769Z",
-  "date": "2026-12-10",
-  "itemCount": 18,
+  "generatedAt": "2026-12-12T07:10:11.469Z",
+  "date": "2026-12-11",
+  "itemCount": 24,
   "items": [
+    {
+      "id": "amz123-4294abbfbe93231e",
+      "source": "AMZ123 跨境头条",
+      "sourceType": "industry",
+      "category": "Seller Ops",
+      "title": "拉美电商运营趋势报告：广告优化、内容转化与客户留存",
+      "url": "https://www.amz123.com/t/L4rYQtQa",
+      "publishedAt": "2026-12-12T07:10:11.468Z",
+      "excerpt": "拉美电商运营趋势报告：广告优化、内容转化与客户留存",
+      "body": "",
+      "tags": [
+        "AMZ123",
+        "cross-border"
+      ],
+      "access": "public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "amz123-acec6db6b9460759",
+      "source": "AMZ123 跨境头条",
+      "sourceType": "industry",
+      "category": "Seller Ops",
+      "title": "AMZ123会员专享丨12月第2周资讯汇总",
+      "url": "https://www.amz123.com/t/vVSeOwCb",
+      "publishedAt": "2026-12-12T07:10:11.468Z",
+      "excerpt": "AMZ123会员专享丨12月第2周资讯汇总",
+      "body": "",
+      "tags": [
+        "AMZ123",
+        "cross-border"
+      ],
+      "access": "public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "amz123-6cc7426ba3710445",
+      "source": "AMZ123 跨境头条",
+      "sourceType": "industry",
+      "category": "Seller Ops",
+      "title": "石头科技扫地机出货量，再登全球第一！",
+      "url": "https://www.amz123.com/t/ugJfqYzf",
+      "publishedAt": "2026-12-12T07:10:11.468Z",
+      "excerpt": "石头科技扫地机出货量，再登全球第一！",
+      "body": "",
+      "tags": [
+        "AMZ123",
+        "cross-border"
+      ],
+      "access": "public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "amz123-118a6dd18dc7c579",
+      "source": "AMZ123 跨境头条",
+      "sourceType": "industry",
+      "category": "Seller Ops",
+      "title": "Meta AI助手Muse登陆韩国，Gmarket等电商平台加入",
+      "url": "https://www.amz123.com/t/D8eyFwxN",
+      "publishedAt": "2026-12-12T07:10:11.468Z",
+      "excerpt": "Meta AI助手Muse登陆韩国，Gmarket等电商平台加入",
+      "body": "",
+      "tags": [
+        "AMZ123",
+        "cross-border"
+      ],
+      "access": "public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "amz123-6248499938bec745",
+      "source": "AMZ123 跨境头条",
+      "sourceType": "industry",
+      "category": "Seller Ops",
+      "title": "亚马逊计划明年推出多款AI便携硬件设备",
+      "url": "https://www.amz123.com/t/uTeyyCvJ",
+      "publishedAt": "2026-12-12T07:10:11.468Z",
+      "excerpt": "亚马逊计划明年推出多款AI便携硬件设备",
+      "body": "",
+      "tags": [
+        "AMZ123",
+        "cross-border"
+      ],
+      "access": "public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "amz123-aa92d856480b6a03",
+      "source": "AMZ123 跨境头条",
+      "sourceType": "industry",
+      "category": "Seller Ops",
+      "title": "年入近18亿，东莞大卖今日上市！",
+      "url": "https://www.amz123.com/t/vq9TpU7N",
+      "publishedAt": "2026-12-12T07:10:11.468Z",
+      "excerpt": "年入近18亿，东莞大卖今日上市！",
+      "body": "",
+      "tags": [
+        "AMZ123",
+        "cross-border"
+      ],
+      "access": "public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "amz123-a54fc3ba57add16e",
+      "source": "AMZ123 跨境头条",
+      "sourceType": "industry",
+      "category": "Seller Ops",
+      "title": "亚马逊明年将推出葡萄牙站",
+      "url": "https://www.amz123.com/t/YxiiXPzU",
+      "publishedAt": "2026-12-12T07:10:11.468Z",
+      "excerpt": "亚马逊明年将推出葡萄牙站",
+      "body": "",
+      "tags": [
+        "AMZ123",
+        "cross-border"
+      ],
+      "access": "public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "amz123-38f04d37884257c4",
+      "source": "AMZ123 跨境头条",
+      "sourceType": "industry",
+      "category": "Seller Ops",
+      "title": "DeepSeek计划上海IPO，目标估值2500亿美元",
+      "url": "https://www.amz123.com/t/RQWf7yot",
+      "publishedAt": "2026-12-12T07:10:11.468Z",
+      "excerpt": "DeepSeek计划上海IPO，目标估值2500亿美元",
+      "body": "",
+      "tags": [
+        "AMZ123",
+        "cross-border"
+      ],
+      "access": "public",
+      "sourceReliability": "industry"
+    },
     {
       "id": "amazon-ads-library-6425d4d04efdabdf",
       "source": "Amazon Ads Library",
@@ -10,7 +146,7 @@
       "category": "Official / Policy",
       "title": "دليل الاستهداف باستخدام المنتجات المدعومة | Amazon Ads",
       "url": "https://advertising.amazon.com/ar-ae/library/guides/targeting-with-sponsored-products",
-      "publishedAt": "2026-12-11T07:13:43.515Z",
+      "publishedAt": "2026-12-12T07:10:09.962Z",
       "excerpt": "اكتشِف نصائح لمساعدتك على تحفيز المبيعات من خلال الاستهداف باستخدام المنتجات المدعومة.",
       "body": "دليل دليل بسيط للاستهداف الفعال باستخدام المنتجات المدعومة نصائح لمساعدتك على تحفيز المبيعات من خلال الاستهداف مع المنتجات المدعومة. جدول المحتويات جدول المحتويات 1 مقدمة عن استهداف المنتجات المدعومة ما هو الاستهداف؟ 2 خيارات الاستهداف باستخدام المنتجات المدعومة الاستهداف التلقائي الاستهداف اليدوي الاستهداف السلبي اختيار استراتيجية الاستهداف 3 الاستهداف التلقائي باستخدام المنتجات المدعومة تذكَّر هذا متى تختار الاستهداف التلقائي هل بدأت للتو باستخدام المنتجات المدعومة؟ هل لديك بالفعل حملات يدوية نشطة؟ 4 الاستهداف اليدوي (الكلمات الرئيسية) باستخدام المنتجات المدعومة المزيد حول أنواع المطابقة تذكَّر هذا أهم النصائح أنواع الكلمات الرئيسية أجرِ بأبحاثك ملاحظة، لمؤلفي Kindle Direct Publishing (KDP) ومورّدي الكتب اختر استهداف الكلمات الرئيسية عندما: 5 الاستهداف اليدوي (المنتج) باستخدام المنتجات المدعومة تذكَّر هذا اختر استهداف المنتجات عندما: 6 الاستهداف السلبي باستخدام المنتجات المدعومة ضع في اعتبارك إضافة ما يلي ككلمات رئيسية سلبية تذكَّر هذا 7 إعداد الاستهداف الاستراتيجي لحملات المنتجات المدعومة كيف تكون استراتيجيًا ابدأ بتحديد أهداف نشاطك التجاري بعد ذلك، اختر استراتيجية الحملة 6 نصائح للتذكر كيف يمكن أن يؤثر هيكل الحملة على أداء الإعلان 8 قائمة تدقيق استهداف المنتجات المدعومة مقدمة عن استهداف المنتجات المدعومة الاستهداف القوي أمر بالغ الأهمية لبناء أساس متين لحملات المنتجات المدعومة ، ويمكن أن يساعد في مطابقة نية المتسوق مع منتجاتك. ما هو الاستهداف؟ الاستهداف هو الطريقة التي تحدد بها السياق الذي تريد أن تظهر فيه إعلاناتك. ويمكن القيام بذلك بطرق متعددة. والأكثر شيوعًا لها هو استخدام الكلمات الرئيسية التي تطابق إعلانك مع استعلامات التسوق التي يستخدمها العملاء عند البحث عن شيء ما عبر الإنترنت. سيستكشف هذا الدليل كل ما تحتاج لمعرفته حول استهداف المنتجات المدعومة باستخدام Amazon Ads. استمر في القراءة للتعرّف على كل شيء عن: خيارات الاستهداف لحملات المنتجات المدعومة الإعلانية ل...",
       "tags": [
@@ -21,115 +157,13 @@
       "sourceReliability": "official"
     },
     {
-      "id": "billion-dollar-sellers-13da584013d8a671",
-      "source": "Billion Dollar Sellers",
-      "sourceType": "newsletter",
-      "category": "Newsletter / Analyst Signals",
-      "title": "[ BDSN ] Get press for your brand with Claude's help",
-      "url": "https://www.billiondollarsellers.com/p/bdsn-get-press-for-your-brand-with-claude-s-help",
-      "publishedAt": "2026-12-11T07:13:43.082Z",
-      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
-      "body": "",
-      "tags": [
-        "newsletter",
-        "strategy"
-      ],
-      "access": "partial_public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "billion-dollar-sellers-1b780d1dbb26eefa",
-      "source": "Billion Dollar Sellers",
-      "sourceType": "newsletter",
-      "category": "Newsletter / Analyst Signals",
-      "title": "[ BDSN ] Is Amazon flagging your ASIN",
-      "url": "https://www.billiondollarsellers.com/p/bdsn-is-amazon-flagging-your-asin-arrives-after-christmas",
-      "publishedAt": "2026-12-11T07:13:43.082Z",
-      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
-      "body": "",
-      "tags": [
-        "newsletter",
-        "strategy"
-      ],
-      "access": "partial_public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "billion-dollar-sellers-dc7187ef9b3a2599",
-      "source": "Billion Dollar Sellers",
-      "sourceType": "newsletter",
-      "category": "Newsletter / Analyst Signals",
-      "title": "[ BDSN ] How to get featured where AI looks",
-      "url": "https://www.billiondollarsellers.com/p/bdsn-how-to-get-featured-where-ai-looks",
-      "publishedAt": "2026-12-11T07:13:43.082Z",
-      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
-      "body": "",
-      "tags": [
-        "newsletter",
-        "strategy"
-      ],
-      "access": "partial_public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "billion-dollar-sellers-81152d28c439e5ff",
-      "source": "Billion Dollar Sellers",
-      "sourceType": "newsletter",
-      "category": "Newsletter / Analyst Signals",
-      "title": "[ BDSN ] Why your ASIN suddenly dropped in rank",
-      "url": "https://www.billiondollarsellers.com/p/bdsn-why-your-asin-suddenly-dropped-in-rank",
-      "publishedAt": "2026-12-11T07:13:43.082Z",
-      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
-      "body": "",
-      "tags": [
-        "newsletter",
-        "strategy"
-      ],
-      "access": "partial_public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "billion-dollar-sellers-3e43b6498cbfb5ec",
-      "source": "Billion Dollar Sellers",
-      "sourceType": "newsletter",
-      "category": "Newsletter / Analyst Signals",
-      "title": "[ BDSN ] 11 ( f-r-e-e ) Grok bots for your Amazon brand",
-      "url": "https://www.billiondollarsellers.com/p/bdsn-11-f-r-e-e-grok-bots-for-your-amazon-brand",
-      "publishedAt": "2026-12-11T07:13:43.082Z",
-      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
-      "body": "",
-      "tags": [
-        "newsletter",
-        "strategy"
-      ],
-      "access": "partial_public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "billion-dollar-sellers-d208b57342ab0910",
-      "source": "Billion Dollar Sellers",
-      "sourceType": "newsletter",
-      "category": "Newsletter / Analyst Signals",
-      "title": "[ BDSN ] Do this gut check before wiring your supplier $",
-      "url": "https://www.billiondollarsellers.com/p/bdsn-do-this-gut-check-before-wiring-your-supplier",
-      "publishedAt": "2026-12-11T07:13:43.082Z",
-      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
-      "body": "",
-      "tags": [
-        "newsletter",
-        "strategy"
-      ],
-      "access": "partial_public",
-      "sourceReliability": "industry"
-    },
-    {
       "id": "billion-dollar-sellers-6fe8330d6c3e34e8",
       "source": "Billion Dollar Sellers",
       "sourceType": "newsletter",
       "category": "Newsletter / Analyst Signals",
       "title": "[ BDSN ] Turn your Amazon product into a story",
       "url": "https://www.billiondollarsellers.com/p/bdsn-turn-your-amazon-product-into-a-story",
-      "publishedAt": "2026-12-11T07:13:43.082Z",
+      "publishedAt": "2026-12-12T07:10:09.094Z",
       "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
       "body": "",
       "tags": [
@@ -146,7 +180,7 @@
       "category": "Newsletter / Analyst Signals",
       "title": "[ BDSN ] 20 negative reviews gone in 30 days",
       "url": "https://www.billiondollarsellers.com/p/bdsn-20-negative-reviews-gone-in-30-days",
-      "publishedAt": "2026-12-11T07:13:43.082Z",
+      "publishedAt": "2026-12-12T07:10:09.094Z",
       "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
       "body": "",
       "tags": [
@@ -157,31 +191,116 @@
       "sourceReliability": "industry"
     },
     {
-      "id": "my-amazon-guy-2f370ddd056ae21b",
-      "source": "My Amazon Guy",
-      "sourceType": "youtube",
-      "category": "Podcast / Video Playbooks",
-      "title": "Friday Live Amazon & Ecommerce Q&A with Noah Wickham",
-      "url": "https://www.youtube.com/watch?v=PvPLdmFQLQs",
-      "publishedAt": "2026-12-10T17:29:05+00:00",
-      "excerpt": "Santa isn't bringing you better conversion rates. That's on you. Black Friday and Cyber Monday may be over, but holiday shoppers aren't done spending. Last-minute gift shopping, shipping deadlines, fluctuating ad costs, and inventory challenges can all impact how you finish the year. Join Noah Wickham LIVE this Friday at 12:00 PM ET for our Amazon & eCommerce AMA and learn how to make the most of the remaining holid...",
-      "body": "Santa isn't bringing you better conversion rates. That's on you. Black Friday and Cyber Monday may be over, but holiday shoppers aren't done spending. Last-minute gift shopping, shipping deadlines, fluctuating ad costs, and inventory challenges can all impact how you finish the year. Join Noah Wickham LIVE this Friday at 12:00 PM ET for our Amazon & eCommerce AMA and learn how to make the most of the remaining holiday shopping season. Bring your questions on: → Capturing last-minute holiday sales → Optimizing PPC campaigns during the Christmas rush → Improving product listings for holiday shoppers → Managing inventory and holiday shipping deadlines → Protecting profit margins amid seasonal promotions → Preparing for post-holiday returns and January sales → Turning seasonal shoppers into repeat customers through DTC Review your holiday search terms, shift your ad budget toward profitable products, and double-check your inventory before the final shopping rush. The holiday season isn't over. Don't leave sales under someone else's Christmas tree. Got questions? Bring them to the live. 📌 We're giving away our trade secrets, download our Amazon guides here: → https://myamazonguy.com/services/free-amazon-resources/ 📌 Need personalized help with your Amazon strategy? Book a free strategy call → https://bit.ly/47kL4Ff",
+      "id": "billion-dollar-sellers-13da584013d8a671",
+      "source": "Billion Dollar Sellers",
+      "sourceType": "newsletter",
+      "category": "Newsletter / Analyst Signals",
+      "title": "[ BDSN ] Get press for your brand with Claude's help",
+      "url": "https://www.billiondollarsellers.com/p/bdsn-get-press-for-your-brand-with-claude-s-help",
+      "publishedAt": "2026-12-12T07:10:09.093Z",
+      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
+      "body": "",
       "tags": [
-        "YouTube",
-        "agency playbook"
+        "newsletter",
+        "strategy"
       ],
-      "access": "public",
-      "sourceReliability": "media"
+      "access": "partial_public",
+      "sourceReliability": "industry"
     },
     {
-      "id": "wearesellers-06547a99cb991ecb",
+      "id": "billion-dollar-sellers-1b780d1dbb26eefa",
+      "source": "Billion Dollar Sellers",
+      "sourceType": "newsletter",
+      "category": "Newsletter / Analyst Signals",
+      "title": "[ BDSN ] Is Amazon flagging your ASIN",
+      "url": "https://www.billiondollarsellers.com/p/bdsn-is-amazon-flagging-your-asin-arrives-after-christmas",
+      "publishedAt": "2026-12-12T07:10:09.093Z",
+      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
+      "body": "",
+      "tags": [
+        "newsletter",
+        "strategy"
+      ],
+      "access": "partial_public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "billion-dollar-sellers-dc7187ef9b3a2599",
+      "source": "Billion Dollar Sellers",
+      "sourceType": "newsletter",
+      "category": "Newsletter / Analyst Signals",
+      "title": "[ BDSN ] How to get featured where AI looks",
+      "url": "https://www.billiondollarsellers.com/p/bdsn-how-to-get-featured-where-ai-looks",
+      "publishedAt": "2026-12-12T07:10:09.093Z",
+      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
+      "body": "",
+      "tags": [
+        "newsletter",
+        "strategy"
+      ],
+      "access": "partial_public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "billion-dollar-sellers-81152d28c439e5ff",
+      "source": "Billion Dollar Sellers",
+      "sourceType": "newsletter",
+      "category": "Newsletter / Analyst Signals",
+      "title": "[ BDSN ] Why your ASIN suddenly dropped in rank",
+      "url": "https://www.billiondollarsellers.com/p/bdsn-why-your-asin-suddenly-dropped-in-rank",
+      "publishedAt": "2026-12-12T07:10:09.093Z",
+      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
+      "body": "",
+      "tags": [
+        "newsletter",
+        "strategy"
+      ],
+      "access": "partial_public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "billion-dollar-sellers-3e43b6498cbfb5ec",
+      "source": "Billion Dollar Sellers",
+      "sourceType": "newsletter",
+      "category": "Newsletter / Analyst Signals",
+      "title": "[ BDSN ] 11 ( f-r-e-e ) Grok bots for your Amazon brand",
+      "url": "https://www.billiondollarsellers.com/p/bdsn-11-f-r-e-e-grok-bots-for-your-amazon-brand",
+      "publishedAt": "2026-12-12T07:10:09.093Z",
+      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
+      "body": "",
+      "tags": [
+        "newsletter",
+        "strategy"
+      ],
+      "access": "partial_public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "billion-dollar-sellers-d208b57342ab0910",
+      "source": "Billion Dollar Sellers",
+      "sourceType": "newsletter",
+      "category": "Newsletter / Analyst Signals",
+      "title": "[ BDSN ] Do this gut check before wiring your supplier $",
+      "url": "https://www.billiondollarsellers.com/p/bdsn-do-this-gut-check-before-wiring-your-supplier",
+      "publishedAt": "2026-12-12T07:10:09.093Z",
+      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
+      "body": "",
+      "tags": [
+        "newsletter",
+        "strategy"
+      ],
+      "access": "partial_public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "wearesellers-f7ddf9516380487f",
       "source": "WeAreSellers",
       "sourceType": "community",
       "category": "Community Pain Signals",
-      "title": "聊一聊运营和美工之间的矛盾：“你行你上",
-      "url": "https://www.wearesellers.com/question/127320",
-      "publishedAt": "Thu, 10 Dec 2026 07:43:34 +0000",
-      "excerpt": "对于需要图需对接作图的情况，几乎这种运营和美工的矛盾随处可见。 运营最常吐槽的点： 图需排期排不上 ：“X哥/姐，看排期表是安排你做我的这款产品的图需，想问下什么时候安排？产品还有几天就到港了”“我看下，要等，还有几个需求没做完，大概下周吧” 图需排上了但是延期 ：“X哥/姐，不是说好今天安排做我的图需吗，还没开始做吗？\"\"en，临时有个加急的，在做他的，你的下周一给你” 图片首版做得稀碎 ：“你这只抠了白底，产品没有精修哦，需要去皱...",
+      "title": "2026亚马逊全球开店跨境峰会｜MYLEVIS联合知无不言、同城会一起参展，展位 S-C2-48，欢迎莅临交流！",
+      "url": "https://www.wearesellers.com/question/127376",
+      "publishedAt": "Fri, 11 Dec 2026 09:34:44 +0000",
+      "excerpt": "2026亚马逊全球开店跨境峰会将于12月15日-17日在厦门国际会展中心举办，相信不少卖家朋友已经准备去了。 MYLEVIS 联合知无不言、同城会一起参展，展位号S-C2-48，欢迎各位卖家莅临交流。 展位现场将围绕AI在亚马逊运营、增长等场景中的实际应用，与到场卖家面对面交流。 我们同时准备了现场互动环节，参与即可领取红包、MYLEVIS会员、泡泡玛特盲盒等礼品。 想提前了解或者约时间交流的，可以扫海报上的二维码联系客服。 时间：2...",
       "body": "",
       "tags": [
         "community",
@@ -191,14 +310,48 @@
       "sourceReliability": "community"
     },
     {
-      "id": "wearesellers-403c35bb52315066",
+      "id": "wearesellers-b93ce356da60d33c",
       "source": "WeAreSellers",
       "sourceType": "community",
       "category": "Community Pain Signals",
-      "title": "muse 应用实践3: 简单手搓一个专利查询skill，结合MCP和专利网站数据判断产品专利风险",
-      "url": "https://www.wearesellers.com/question/127313",
-      "publishedAt": "Thu, 10 Dec 2026 03:13:17 +0000",
-      "excerpt": "前2期： muse应用实践1：读网页内容，帮你总结网页内容 https://www.wearesellers.com/question/126889 muse应用实践2: 安装skill, 今天装一个最实用的FNSKU标签生成skill https://www.wearesellers.com/question/126927 今天更新一个比较实用的skill, 通过接入sorftime MCP接口实现亚马逊产品的专利查询 如果你没有这...",
+      "title": "# 运营案例分析 # 美国咖啡机红海类目｜9 月中上架、10.18 启动起量、11.11 拿下 BS，前台 3K + 销量，拆解推广节奏……之前看到其他变体也绑过几千的评论去推广过，这些链接是靠僵尸链接的评论去合并的吗？",
+      "url": "https://www.wearesellers.com/question/127363",
+      "publishedAt": "Fri, 11 Dec 2026 07:23:35 +0000",
+      "excerpt": "跟大家讨论一个 ASIN：B0HJ5TY2KT，国内卖家美国站咖啡机。 咖啡机是红海赛道，这个链接评论不多、不是 VC，价格也不算内卷低价，2 个月前台就跑出 3K+；11 月核心词 espresso machine （ABA 排名 155 左右），自然位11月也稳定在首页前排。 另外这个类目不少链接靠多变体、不同运营节奏冲到小类目前面，月销几千。 有没有大佬一起拆解下，看看这套玩法能不能复制？ 该链接10月15日刚上架就自带 66...",
+      "body": "",
+      "tags": [
+        "community",
+        "seller pain"
+      ],
+      "access": "community_signal",
+      "sourceReliability": "community"
+    },
+    {
+      "id": "wearesellers-0433830a6ed59a73",
+      "source": "WeAreSellers",
+      "sourceType": "community",
+      "category": "Community Pain Signals",
+      "title": "帮公司从零注册一个沃尔玛店，注册资料废了两次，几个月不开广告月销做到3千美金左右，分享下我的打法",
+      "url": "https://www.wearesellers.com/question/127347",
+      "publishedAt": "Fri, 11 Dec 2026 03:31:10 +0000",
+      "excerpt": "实不相瞒，沃尔玛这个店是我帮公司做的，从注册到现在我一个人全权负责，平时公司那两个亚马逊FBA店也是我在管嘛，FBA日销平均在11k刀左右，所以沃尔玛对我来说一开始其实就是一个副线【当然也是公司的店】，没想到做了几个月，还真让它自己跑起来了，今天就跟大家分享一下这段时间的经历吧 为什么做沃尔玛 其实呢，做亚马逊FBA最让人操心的事情之一就是囤货，备货压钱，那么再开一个新渠道，我个人最看重的就是不要再多压库存，沃尔玛这边我用的是自发货，...",
+      "body": "",
+      "tags": [
+        "community",
+        "seller pain"
+      ],
+      "access": "community_signal",
+      "sourceReliability": "community"
+    },
+    {
+      "id": "wearesellers-0a8780d7094de61c",
+      "source": "WeAreSellers",
+      "sourceType": "community",
+      "category": "Community Pain Signals",
+      "title": "在公司管两个店日销各11k刀左右，想私下兼职再开个店，这个险到底值不值得冒？",
+      "url": "https://www.wearesellers.com/question/127343",
+      "publishedAt": "Fri, 11 Dec 2026 02:54:56 +0000",
+      "excerpt": "实不相瞒，这个问题在我脑子里转了快一个月了，今天还是决定写出来，跟大家一起吹吹水吧 先说下我现在的情况嘛，目前在公司管两个店铺，FBA日销均在11k刀左右，说多不多说少也不少，但是上着班做了这么久，我个人的感觉是手头的资源已经到了这个阶段的瓶颈了，因为公司的产品线，预算，节奏其实都是定好的，我能发挥的空间就那么多，所以想继续往上走，估摸着就得开源节流，不然就只能一直这么耗着。。。 于是萌生了兼职的想法 选品方向 我自己琢磨了一下，大概...",
       "body": "",
       "tags": [
         "community",
@@ -225,40 +378,6 @@
       "sourceReliability": "community"
     },
     {
-      "id": "my-amazon-guy-4095ffc991c815f2",
-      "source": "My Amazon Guy",
-      "sourceType": "youtube",
-      "category": "Podcast / Video Playbooks",
-      "title": "How My AI Bot Found $44K in Annual Waste on Day One",
-      "url": "https://www.youtube.com/shorts/iJEW27THKJk",
-      "publishedAt": "2026-12-09T14:30:35+00:00",
-      "excerpt": "An AI auditing bot caught over $44,000 in annual waste on day one by spotting a broken billing API. Steven Pope shares how he uses GrokBot across his agency for legal, LinkedIn sales outreach, client retention, Slack employee check-ins, speaking gigs, and financial auditing. He explains how one bot flagged unbilled PayPal fees that were already written into client contracts and invoices, paying for itself for an ent...",
-      "body": "An AI auditing bot caught over $44,000 in annual waste on day one by spotting a broken billing API. Steven Pope shares how he uses GrokBot across his agency for legal, LinkedIn sales outreach, client retention, Slack employee check-ins, speaking gigs, and financial auditing. He explains how one bot flagged unbilled PayPal fees that were already written into client contracts and invoices, paying for itself for an entire year. Want help setting up GrokBots for your business? Book a call with My Amazon Guy: https://bit.ly/3SH8m0l #GrokBot #AIBots #BusinessAutomation #StevenPope #MyAmazonGuy #AIAutomation #AIAgents #Grokbot #BusinessAutomation #MyAmazonGuy Want free resources? Dowload our Free Amazon guides here: Your $1M Roadmap is here!: https://bit.ly/3SBO7Vk Download the 2026 Amazon AI Operating Manual: https://bit.ly/4wBQOoj Get your Catalog Cleaned up! https://hubs.ly/Q046BVfp0 Growth Email Marketing Strategies: https://hubs.ly/Q04457QF0 Amazon Proft Margin Defense 2026: https://hubs.ly/Q042trRH0 Amazon PPC Guide 2026 is here!: https://bit.ly/4lF0OYX Amazon SEO Toolkit 2026: https://bit.ly/4oC2ClT Amazon Seller Strategy Report 2026: https://bit.ly/3YN1RME 2026 Ecommerce Website & SEO Readiness Checklist: https://hubs.ly/Q04btpfh0",
-      "tags": [
-        "YouTube",
-        "agency playbook"
-      ],
-      "access": "public",
-      "sourceReliability": "media"
-    },
-    {
-      "id": "wearesellers-b5d932978bbb588b",
-      "source": "WeAreSellers",
-      "sourceType": "community",
-      "category": "Community Pain Signals",
-      "title": "店铺的关联申诉，要求提供官方文件：商业合作终止协议，麻烦有通过提交了这份协议成功恢复店铺的商家提供一下模版，万分感谢！",
-      "url": "https://www.wearesellers.com/question/127286",
-      "publishedAt": "Wed, 09 Dec 2026 06:57:55 +0000",
-      "excerpt": "请问提供商业合作终止协议必须要盖有对方企业的公章吗？ 目前的难点是无法联系到对方提供公章盖章了，如果无法盖公章，这份商业合作终止协议就无法作为证据了吗？ 如果商业合作终止协议无法盖公章，请问还有什么好的方法作为证据提供吗？ 以下是截取的亚马逊的回复： 1. 要重新激活此账户，您必须证明您不再拥有相关账户或相关账户的权利。 可接受的文件包括： -- 合同终止协议。 -- 证明所有权分离的其他法律文件。 重要信息： 文件必须清晰显示： -...",
-      "body": "",
-      "tags": [
-        "community",
-        "seller pain"
-      ],
-      "access": "community_signal",
-      "sourceReliability": "community"
-    },
-    {
       "id": "serious-sellers-podcast-41699430cc052abc",
       "source": "Serious Sellers Podcast",
       "sourceType": "podcast",
@@ -271,23 +390,6 @@
       "tags": [
         "podcast",
         "playbook"
-      ],
-      "access": "public",
-      "sourceReliability": "media"
-    },
-    {
-      "id": "my-amazon-guy-e44f443ae9c40099",
-      "source": "My Amazon Guy",
-      "sourceType": "youtube",
-      "category": "Podcast / Video Playbooks",
-      "title": "Don't delete your inactive subscribers yet! #emailtips #amazonfba",
-      "url": "https://www.youtube.com/shorts/veNAMba4uO4",
-      "publishedAt": "2026-12-07T14:15:29+00:00",
-      "excerpt": "Inactive email subscribers can still turn into sales leads with the right email strategy. Steven Pope shares how one simple question helped My Amazon Guy reconnect with an inactive prospect and generate a sales opportunity. Ready to grow your Amazon business? Book a call: https://bit.ly/3SH8m0l #EmailMarketing #LeadGeneration #EmailReactivation #BusinessGrowth #StevenPope Want free resources? Dowload our Free Amazon...",
-      "body": "Inactive email subscribers can still turn into sales leads with the right email strategy. Steven Pope shares how one simple question helped My Amazon Guy reconnect with an inactive prospect and generate a sales opportunity. Ready to grow your Amazon business? Book a call: https://bit.ly/3SH8m0l #EmailMarketing #LeadGeneration #EmailReactivation #BusinessGrowth #StevenPope Want free resources? Dowload our Free Amazon guides here: Your $1M Roadmap is here!: https://bit.ly/3SBO7Vk Download the 2026 Amazon AI Operating Manual: https://bit.ly/4wBQOoj Get your Catalog Cleaned up! https://hubs.ly/Q046BVfp0 Growth Email Marketing Strategies: https://hubs.ly/Q04457QF0 Amazon Proft Margin Defense 2026: https://hubs.ly/Q042trRH0 Amazon PPC Guide 2026 is here!: https://bit.ly/4lF0OYX Amazon SEO Toolkit 2026: https://bit.ly/4oC2ClT Amazon Seller Strategy Report 2026: https://bit.ly/3YN1RME 2026 Ecommerce Website & SEO Readiness Checklist: https://hubs.ly/Q04btpfh0",
-      "tags": [
-        "YouTube",
-        "agency playbook"
       ],
       "access": "public",
       "sourceReliability": "media"
@@ -317,9 +419,9 @@
       "message": "thin content: source returned only an index/JS shell; no substantive body captured"
     },
     {
-      "source": "AMZ123 跨境头条",
-      "url": "https://www.amz123.com/t",
-      "message": "This operation was aborted"
+      "source": "My Amazon Guy",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UClUSEsDS2sdgNJfCcCM_5Uw",
+      "message": "HTTP 503 Service Unavailable"
     }
   ]
 }

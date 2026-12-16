@@ -1,8 +1,59 @@
 {
-  "generatedAt": "2026-12-15T11:35:44.261Z",
+  "generatedAt": "2026-12-16T07:06:10.918Z",
   "date": "2026-12-15",
-  "itemCount": 26,
+  "itemCount": 23,
   "items": [
+    {
+      "id": "amz123-db4c76aa7331a2ca",
+      "source": "AMZ123 跨境头条",
+      "sourceType": "industry",
+      "category": "Seller Ops",
+      "title": "11月波兰电商销售额增10.5%，Temu等中国平台流量暴跌",
+      "url": "https://www.amz123.com/t/F2qHxEEg",
+      "publishedAt": "2026-12-16T07:06:10.916Z",
+      "excerpt": "11月波兰电商销售额增10.5%，Temu等中国平台流量暴跌",
+      "body": "",
+      "tags": [
+        "AMZ123",
+        "cross-border"
+      ],
+      "access": "public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "amz123-0daf3e2e0d4a7677",
+      "source": "AMZ123 跨境头条",
+      "sourceType": "industry",
+      "category": "Seller Ops",
+      "title": "亚马逊Amazon Now配送服务扩至美国18州",
+      "url": "https://www.amz123.com/t/OIY7TcZy",
+      "publishedAt": "2026-12-16T07:06:10.916Z",
+      "excerpt": "亚马逊Amazon Now配送服务扩至美国18州",
+      "body": "",
+      "tags": [
+        "AMZ123",
+        "cross-border"
+      ],
+      "access": "public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "amz123-d8b4ab3d0da07464",
+      "source": "AMZ123 跨境头条",
+      "sourceType": "industry",
+      "category": "Seller Ops",
+      "title": "京东德国仓库自动化升级，Joybuy与MediaMarkt开启双向销售",
+      "url": "https://www.amz123.com/t/ojCcooJo",
+      "publishedAt": "2026-12-16T07:06:10.916Z",
+      "excerpt": "京东德国仓库自动化升级，Joybuy与MediaMarkt开启双向销售",
+      "body": "",
+      "tags": [
+        "AMZ123",
+        "cross-border"
+      ],
+      "access": "public",
+      "sourceReliability": "industry"
+    },
     {
       "id": "amz123-257aeacdd992159d",
       "source": "AMZ123 跨境头条",
@@ -10,7 +61,7 @@
       "category": "Seller Ops",
       "title": "最新！亚马逊公布中国卖家数据及2027年重点战略",
       "url": "https://www.amz123.com/t/5lPG20FH",
-      "publishedAt": "2026-12-15T11:35:44.260Z",
+      "publishedAt": "2026-12-16T07:06:10.916Z",
       "excerpt": "最新！亚马逊公布中国卖家数据及2027年重点战略",
       "body": "",
       "tags": [
@@ -27,7 +78,7 @@
       "category": "Seller Ops",
       "title": "全球互联网普及率达73.9%，AI、社媒和电商用户持续增长",
       "url": "https://www.amz123.com/t/cUAqBaO8",
-      "publishedAt": "2026-12-15T11:35:44.260Z",
+      "publishedAt": "2026-12-16T07:06:10.916Z",
       "excerpt": "全球互联网普及率达73.9%，AI、社媒和电商用户持续增长",
       "body": "",
       "tags": [
@@ -44,7 +95,7 @@
       "category": "Seller Ops",
       "title": "2032全球跨境电商市场将达4.81万亿美元，价格和物流影响下单",
       "url": "https://www.amz123.com/t/woStG83m",
-      "publishedAt": "2026-12-15T11:35:44.260Z",
+      "publishedAt": "2026-12-16T07:06:10.916Z",
       "excerpt": "2032全球跨境电商市场将达4.81万亿美元，价格和物流影响下单",
       "body": "",
       "tags": [
@@ -61,7 +112,7 @@
       "category": "Seller Ops",
       "title": "跨界失败！追觅被曝拖欠巨额货款",
       "url": "https://www.amz123.com/t/2r9bkmXK",
-      "publishedAt": "2026-12-15T11:35:44.260Z",
+      "publishedAt": "2026-12-16T07:06:10.916Z",
       "excerpt": "跨界失败！追觅被曝拖欠巨额货款",
       "body": "",
       "tags": [
@@ -78,59 +129,8 @@
       "category": "Seller Ops",
       "title": "AI购物使用率升至31%，品牌营销方式面临变化",
       "url": "https://www.amz123.com/t/5fYU932x",
-      "publishedAt": "2026-12-15T11:35:44.260Z",
+      "publishedAt": "2026-12-16T07:06:10.916Z",
       "excerpt": "AI购物使用率升至31%，品牌营销方式面临变化",
-      "body": "",
-      "tags": [
-        "AMZ123",
-        "cross-border"
-      ],
-      "access": "public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "amz123-b40e16667994655b",
-      "source": "AMZ123 跨境头条",
-      "sourceType": "industry",
-      "category": "Seller Ops",
-      "title": "义乌夜光粘粘球翻红！TikTok跨境卖家连夜上架",
-      "url": "https://www.amz123.com/t/HdG6Zlfz",
-      "publishedAt": "2026-12-15T11:35:44.260Z",
-      "excerpt": "义乌夜光粘粘球翻红！TikTok跨境卖家连夜上架",
-      "body": "",
-      "tags": [
-        "AMZ123",
-        "cross-border"
-      ],
-      "access": "public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "amz123-e6af8514713884ae",
-      "source": "AMZ123 跨境头条",
-      "sourceType": "industry",
-      "category": "Seller Ops",
-      "title": "亚马逊AI直接管后台调广告！官方免费运营神器与Rufus SEO",
-      "url": "https://www.amz123.com/t/HRfFu0wB",
-      "publishedAt": "2026-12-15T11:35:44.260Z",
-      "excerpt": "亚马逊AI直接管后台调广告！官方免费运营神器与Rufus SEO",
-      "body": "",
-      "tags": [
-        "AMZ123",
-        "cross-border"
-      ],
-      "access": "public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "amz123-2bb9c8cdce6eed40",
-      "source": "AMZ123 跨境头条",
-      "sourceType": "industry",
-      "category": "Seller Ops",
-      "title": "事故！集装箱船“DAISY”严重倾斜，18柜落海！",
-      "url": "https://www.amz123.com/t/6Aj9Knt0",
-      "publishedAt": "2026-12-15T11:35:44.260Z",
-      "excerpt": "事故！集装箱船“DAISY”严重倾斜，18柜落海！",
       "body": "",
       "tags": [
         "AMZ123",
@@ -146,7 +146,7 @@
       "category": "Official / Policy",
       "title": "دليل الاستهداف باستخدام المنتجات المدعومة | Amazon Ads",
       "url": "https://advertising.amazon.com/ar-ae/library/guides/targeting-with-sponsored-products",
-      "publishedAt": "2026-12-15T11:35:43.385Z",
+      "publishedAt": "2026-12-16T07:06:06.154Z",
       "excerpt": "اكتشِف نصائح لمساعدتك على تحفيز المبيعات من خلال الاستهداف باستخدام المنتجات المدعومة.",
       "body": "دليل دليل بسيط للاستهداف الفعال باستخدام المنتجات المدعومة نصائح لمساعدتك على تحفيز المبيعات من خلال الاستهداف مع المنتجات المدعومة. جدول المحتويات جدول المحتويات 1 مقدمة عن استهداف المنتجات المدعومة ما هو الاستهداف؟ 2 خيارات الاستهداف باستخدام المنتجات المدعومة الاستهداف التلقائي الاستهداف اليدوي الاستهداف السلبي اختيار استراتيجية الاستهداف 3 الاستهداف التلقائي باستخدام المنتجات المدعومة تذكَّر هذا متى تختار الاستهداف التلقائي هل بدأت للتو باستخدام المنتجات المدعومة؟ هل لديك بالفعل حملات يدوية نشطة؟ 4 الاستهداف اليدوي (الكلمات الرئيسية) باستخدام المنتجات المدعومة المزيد حول أنواع المطابقة تذكَّر هذا أهم النصائح أنواع الكلمات الرئيسية أجرِ بأبحاثك ملاحظة، لمؤلفي Kindle Direct Publishing (KDP) ومورّدي الكتب اختر استهداف الكلمات الرئيسية عندما: 5 الاستهداف اليدوي (المنتج) باستخدام المنتجات المدعومة تذكَّر هذا اختر استهداف المنتجات عندما: 6 الاستهداف السلبي باستخدام المنتجات المدعومة ضع في اعتبارك إضافة ما يلي ككلمات رئيسية سلبية تذكَّر هذا 7 إعداد الاستهداف الاستراتيجي لحملات المنتجات المدعومة كيف تكون استراتيجيًا ابدأ بتحديد أهداف نشاطك التجاري بعد ذلك، اختر استراتيجية الحملة 6 نصائح للتذكر كيف يمكن أن يؤثر هيكل الحملة على أداء الإعلان 8 قائمة تدقيق استهداف المنتجات المدعومة مقدمة عن استهداف المنتجات المدعومة الاستهداف القوي أمر بالغ الأهمية لبناء أساس متين لحملات المنتجات المدعومة ، ويمكن أن يساعد في مطابقة نية المتسوق مع منتجاتك. ما هو الاستهداف؟ الاستهداف هو الطريقة التي تحدد بها السياق الذي تريد أن تظهر فيه إعلاناتك. ويمكن القيام بذلك بطرق متعددة. والأكثر شيوعًا لها هو استخدام الكلمات الرئيسية التي تطابق إعلانك مع استعلامات التسوق التي يستخدمها العملاء عند البحث عن شيء ما عبر الإنترنت. سيستكشف هذا الدليل كل ما تحتاج لمعرفته حول استهداف المنتجات المدعومة باستخدام Amazon Ads. استمر في القراءة للتعرّف على كل شيء عن: خيارات الاستهداف لحملات المنتجات المدعومة الإعلانية ل...",
       "tags": [
@@ -157,55 +157,22 @@
       "sourceReliability": "official"
     },
     {
-      "id": "billion-dollar-sellers-3e43b6498cbfb5ec",
-      "source": "Billion Dollar Sellers",
-      "sourceType": "newsletter",
-      "category": "Newsletter / Analyst Signals",
-      "title": "[ BDSN ] 11 ( f-r-e-e ) Grok bots for your Amazon brand",
-      "url": "https://www.billiondollarsellers.com/p/bdsn-11-f-r-e-e-grok-bots-for-your-amazon-brand",
-      "publishedAt": "2026-12-15T11:35:42.440Z",
-      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
-      "body": "",
+      "id": "amazon-sp-api-docs-9a0cdbdb4d392e53",
+      "source": "Amazon SP-API Release Notes",
+      "sourceType": "official",
+      "category": "Official / Policy",
+      "title": "Announcements",
+      "url": "https://developer-docs.amazon/sp-api/changelog",
+      "publishedAt": "2026-12-16T07:06:05.896Z",
+      "excerpt": "Welcome to Selling Partner API Documentation. Learn how to get started and build applications with Amazon",
+      "body": "December Updates to Listing Attribute Usage and Enumeration Values December 9th, 2026 by AntonioM_Amazon",
       "tags": [
-        "newsletter",
-        "strategy"
+        "SP-API",
+        "Amazon",
+        "developer"
       ],
-      "access": "partial_public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "billion-dollar-sellers-d208b57342ab0910",
-      "source": "Billion Dollar Sellers",
-      "sourceType": "newsletter",
-      "category": "Newsletter / Analyst Signals",
-      "title": "[ BDSN ] Do this gut check before wiring your supplier $",
-      "url": "https://www.billiondollarsellers.com/p/bdsn-do-this-gut-check-before-wiring-your-supplier",
-      "publishedAt": "2026-12-15T11:35:42.440Z",
-      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
-      "body": "",
-      "tags": [
-        "newsletter",
-        "strategy"
-      ],
-      "access": "partial_public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "billion-dollar-sellers-6fe8330d6c3e34e8",
-      "source": "Billion Dollar Sellers",
-      "sourceType": "newsletter",
-      "category": "Newsletter / Analyst Signals",
-      "title": "[ BDSN ] Turn your Amazon product into a story",
-      "url": "https://www.billiondollarsellers.com/p/bdsn-turn-your-amazon-product-into-a-story",
-      "publishedAt": "2026-12-15T11:35:42.440Z",
-      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
-      "body": "",
-      "tags": [
-        "newsletter",
-        "strategy"
-      ],
-      "access": "partial_public",
-      "sourceReliability": "industry"
+      "access": "public",
+      "sourceReliability": "official"
     },
     {
       "id": "billion-dollar-sellers-1f032067caabd2ca",
@@ -214,7 +181,7 @@
       "category": "Newsletter / Analyst Signals",
       "title": "[ BDSN ] How to find hidden customers on Amazon",
       "url": "https://www.billiondollarsellers.com/p/bdsn-how-to-find-hidden-customers-on-amazon",
-      "publishedAt": "2026-12-15T11:35:42.439Z",
+      "publishedAt": "2026-12-16T07:06:05.586Z",
       "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
       "body": "",
       "tags": [
@@ -231,7 +198,7 @@
       "category": "Newsletter / Analyst Signals",
       "title": "[ BDSN ] Get press for your brand with Claude's help",
       "url": "https://www.billiondollarsellers.com/p/bdsn-get-press-for-your-brand-with-claude-s-help",
-      "publishedAt": "2026-12-15T11:35:42.439Z",
+      "publishedAt": "2026-12-16T07:06:05.586Z",
       "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
       "body": "",
       "tags": [
@@ -248,7 +215,7 @@
       "category": "Newsletter / Analyst Signals",
       "title": "[ BDSN ] Is Amazon flagging your ASIN",
       "url": "https://www.billiondollarsellers.com/p/bdsn-is-amazon-flagging-your-asin-arrives-after-christmas",
-      "publishedAt": "2026-12-15T11:35:42.439Z",
+      "publishedAt": "2026-12-16T07:06:05.586Z",
       "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
       "body": "",
       "tags": [
@@ -265,7 +232,7 @@
       "category": "Newsletter / Analyst Signals",
       "title": "[ BDSN ] How to get featured where AI looks",
       "url": "https://www.billiondollarsellers.com/p/bdsn-how-to-get-featured-where-ai-looks",
-      "publishedAt": "2026-12-15T11:35:42.439Z",
+      "publishedAt": "2026-12-16T07:06:05.586Z",
       "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
       "body": "",
       "tags": [
@@ -282,7 +249,58 @@
       "category": "Newsletter / Analyst Signals",
       "title": "[ BDSN ] Why your ASIN suddenly dropped in rank",
       "url": "https://www.billiondollarsellers.com/p/bdsn-why-your-asin-suddenly-dropped-in-rank",
-      "publishedAt": "2026-12-15T11:35:42.439Z",
+      "publishedAt": "2026-12-16T07:06:05.586Z",
+      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
+      "body": "",
+      "tags": [
+        "newsletter",
+        "strategy"
+      ],
+      "access": "partial_public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "billion-dollar-sellers-3e43b6498cbfb5ec",
+      "source": "Billion Dollar Sellers",
+      "sourceType": "newsletter",
+      "category": "Newsletter / Analyst Signals",
+      "title": "[ BDSN ] 11 ( f-r-e-e ) Grok bots for your Amazon brand",
+      "url": "https://www.billiondollarsellers.com/p/bdsn-11-f-r-e-e-grok-bots-for-your-amazon-brand",
+      "publishedAt": "2026-12-16T07:06:05.586Z",
+      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
+      "body": "",
+      "tags": [
+        "newsletter",
+        "strategy"
+      ],
+      "access": "partial_public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "billion-dollar-sellers-d208b57342ab0910",
+      "source": "Billion Dollar Sellers",
+      "sourceType": "newsletter",
+      "category": "Newsletter / Analyst Signals",
+      "title": "[ BDSN ] Do this gut check before wiring your supplier $",
+      "url": "https://www.billiondollarsellers.com/p/bdsn-do-this-gut-check-before-wiring-your-supplier",
+      "publishedAt": "2026-12-16T07:06:05.586Z",
+      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
+      "body": "",
+      "tags": [
+        "newsletter",
+        "strategy"
+      ],
+      "access": "partial_public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "billion-dollar-sellers-6fe8330d6c3e34e8",
+      "source": "Billion Dollar Sellers",
+      "sourceType": "newsletter",
+      "category": "Newsletter / Analyst Signals",
+      "title": "[ BDSN ] Turn your Amazon product into a story",
+      "url": "https://www.billiondollarsellers.com/p/bdsn-turn-your-amazon-product-into-a-story",
+      "publishedAt": "2026-12-16T07:06:05.586Z",
       "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
       "body": "",
       "tags": [
@@ -327,40 +345,6 @@
       "sourceReliability": "community"
     },
     {
-      "id": "my-amazon-guy-f1baabfa3bf62ff7",
-      "source": "My Amazon Guy",
-      "sourceType": "youtube",
-      "category": "Podcast / Video Playbooks",
-      "title": "Why Your Amazon Ads Get Clicks but No Sales",
-      "url": "https://www.youtube.com/watch?v=G2UA_4h1cpE",
-      "publishedAt": "2026-12-14T16:00:21+00:00",
-      "excerpt": "A shopper searches for a birthday card and clicks an ad for a deck of playing cards. The seller pays for the click. The shopper still needs a birthday card. Noah Wickham breaks down how broad Amazon PPC keywords can bring in clicks without sales. The video shows how sellers can use click-through rate, conversion rate, and Search Query Performance to tell whether the search term, main image, or title needs a closer l...",
-      "body": "A shopper searches for a birthday card and clicks an ad for a deck of playing cards. The seller pays for the click. The shopper still needs a birthday card. Noah Wickham breaks down how broad Amazon PPC keywords can bring in clicks without sales. The video shows how sellers can use click-through rate, conversion rate, and Search Query Performance to tell whether the search term, main image, or title needs a closer look. It also covers how Amazon Marketing Cloud can help spot where shoppers drop off. The final example follows two very different bids for the same search term. Find out which Amazon PPC keywords are wasting your ad spend. Book a call https://bit.ly/4jMZtxu #AmazonPPC #AmazonAdvertising #AmazonSeller #KeywordTargeting #BuyerIntent Want free resources? Dowload our Free Amazon guides here: The $1M Amazon Roadmap 2027: https://bit.ly/4CSWgqU Start Amazon DSP Ads this Holiday Season: https://bit.ly/4zx23PM FREE Omnichannel Holiday Email Calendar: https://hubs.ly/Q04BzsKm0 Our Amazon Turkey 12 Benchmark and War Room Guide is here: https://bit.ly/4yg8Z47 Your $1M Roadmap is here!: https://bit.ly/3SBO7Vk Download the 2026 Amazon AI Operating Manual: https://bit.ly/3SLmusP Amazon Receiving Delay Guide: https://hubs.ly/Q04cdD4c0 Amazon Catalog Spring Cleaning: https://hubs.ly/Q046BVfp0 Amazon Proft Margin Defense 2026: https://hubs.ly/Q042trRH0 Amazon SEO Toolkit 2026: https://bit.ly/4oC2ClT Amazon Seller Strategy Report 2026: https://bit.ly/3YN1RME 2026 Ecommerce Website & SEO Readiness Checklist: https://hubs.ly/Q04btghf0 Amazon 2026 PPC guide: https://bit.ly/4lF0OYX Timestamps 00:00 What keyword relevance means in Amazon PPC 01:32 Buyer intent and Amazon Marketing Cloud 02:07 How to diagnose low CTR and clicks with no sales 02:53 Why broad keywords like “cards” a...",
-      "tags": [
-        "YouTube",
-        "agency playbook"
-      ],
-      "access": "public",
-      "sourceReliability": "media"
-    },
-    {
-      "id": "my-amazon-guy-7bef3ef87a56d8cb",
-      "source": "My Amazon Guy",
-      "sourceType": "youtube",
-      "category": "Podcast / Video Playbooks",
-      "title": "What Happened After Go Nutz Landed a Shark Tank Deal",
-      "url": "https://www.youtube.com/shorts/1VM4gaM8J8c",
-      "publishedAt": "2026-12-14T14:00:09+00:00",
-      "excerpt": "Go Nutz founder Landon McKinnis talks Shark Tank deals and how going viral tested his business Landon tells Francisco Valadez how Go Nutz went viral on TikTok Shop and why the business couldn’t keep up with demand. He also shares what founders should stop spending time on when they’re trying to scale. Book a call with My Amazon Guy to build a plan for your brand’s next stage of growth. https://bit.ly/3SH8m0l #SharkT...",
-      "body": "Go Nutz founder Landon McKinnis talks Shark Tank deals and how going viral tested his business Landon tells Francisco Valadez how Go Nutz went viral on TikTok Shop and why the business couldn’t keep up with demand. He also shares what founders should stop spending time on when they’re trying to scale. Book a call with My Amazon Guy to build a plan for your brand’s next stage of growth. https://bit.ly/3SH8m0l #SharkTank #TikTokShop #GoNutz #SmallBusiness #DTCNoFilter Want free resources? Dowload our Free Amazon guides here: Your $1M Roadmap is here!: https://bit.ly/3SBO7Vk Download the 2026 Amazon AI Operating Manual: https://bit.ly/4wBQOoj Get your Catalog Cleaned up! https://hubs.ly/Q046BVfp0 Growth Email Marketing Strategies: https://hubs.ly/Q04457QF0 Amazon Proft Margin Defense 2026: https://hubs.ly/Q042trRH0 Amazon PPC Guide 2026 is here!: https://bit.ly/4lF0OYX Amazon SEO Toolkit 2026: https://bit.ly/4oC2ClT Amazon Seller Strategy Report 2026: https://bit.ly/3YN1RME 2026 Ecommerce Website & SEO Readiness Checklist: https://hubs.ly/Q04btpfh0",
-      "tags": [
-        "YouTube",
-        "agency playbook"
-      ],
-      "access": "public",
-      "sourceReliability": "media"
-    },
-    {
       "id": "wearesellers-51a5fd3122123612",
       "source": "WeAreSellers",
       "sourceType": "community",
@@ -395,40 +379,6 @@
       "sourceReliability": "community"
     },
     {
-      "id": "my-amazon-guy-db1ee5c49e93b924",
-      "source": "My Amazon Guy",
-      "sourceType": "youtube",
-      "category": "Podcast / Video Playbooks",
-      "title": "CTR Is the Fastest Way to Grow Amazon Sales",
-      "url": "https://www.youtube.com/shorts/eWv7UAwdKpk",
-      "publishedAt": "2026-12-11T14:00:15+00:00",
-      "excerpt": "Improve your Amazon click-through rate (CTR) to drive more traffic and increase product sales. Steven Pope explains why Amazon CTR matters, how to identify weak keywords using Search Query Performance, and how listing optimization can improve clicks and conversions. Want to improve your Amazon CTR and drive more sales? Book a call: https://bit.ly/3SH8m0l #AmazonCTR #AmazonPPC #AmazonSEO #AmazonSales #AmazonSeller Wa...",
-      "body": "Improve your Amazon click-through rate (CTR) to drive more traffic and increase product sales. Steven Pope explains why Amazon CTR matters, how to identify weak keywords using Search Query Performance, and how listing optimization can improve clicks and conversions. Want to improve your Amazon CTR and drive more sales? Book a call: https://bit.ly/3SH8m0l #AmazonCTR #AmazonPPC #AmazonSEO #AmazonSales #AmazonSeller Want free resources? Dowload our Free Amazon guides here: Your $1M Roadmap is here!: https://bit.ly/3SBO7Vk Download the 2026 Amazon AI Operating Manual: https://bit.ly/4wBQOoj Get your Catalog Cleaned up! https://hubs.ly/Q046BVfp0 Growth Email Marketing Strategies: https://hubs.ly/Q04457QF0 Amazon Proft Margin Defense 2026: https://hubs.ly/Q042trRH0 Amazon PPC Guide 2026 is here!: https://bit.ly/4lF0OYX Amazon SEO Toolkit 2026: https://bit.ly/4oC2ClT Amazon Seller Strategy Report 2026: https://bit.ly/3YN1RME 2026 Ecommerce Website & SEO Readiness Checklist: https://hubs.ly/Q04btpfh0",
-      "tags": [
-        "YouTube",
-        "agency playbook"
-      ],
-      "access": "public",
-      "sourceReliability": "media"
-    },
-    {
-      "id": "my-amazon-guy-4095ffc991c815f2",
-      "source": "My Amazon Guy",
-      "sourceType": "youtube",
-      "category": "Podcast / Video Playbooks",
-      "title": "How My AI Bot Found $44K in Annual Waste on Day One",
-      "url": "https://www.youtube.com/shorts/iJEW27THKJk",
-      "publishedAt": "2026-12-09T14:30:35+00:00",
-      "excerpt": "An AI auditing bot caught over $44,000 in annual waste on day one by spotting a broken billing API. Steven Pope shares how he uses GrokBot across his agency for legal, LinkedIn sales outreach, client retention, Slack employee check-ins, speaking gigs, and financial auditing. He explains how one bot flagged unbilled PayPal fees that were already written into client contracts and invoices, paying for itself for an ent...",
-      "body": "An AI auditing bot caught over $44,000 in annual waste on day one by spotting a broken billing API. Steven Pope shares how he uses GrokBot across his agency for legal, LinkedIn sales outreach, client retention, Slack employee check-ins, speaking gigs, and financial auditing. He explains how one bot flagged unbilled PayPal fees that were already written into client contracts and invoices, paying for itself for an entire year. Want help setting up GrokBots for your business? Book a call with My Amazon Guy: https://bit.ly/3SH8m0l #GrokBot #AIBots #BusinessAutomation #StevenPope #MyAmazonGuy #AIAutomation #AIAgents #Grokbot #BusinessAutomation #MyAmazonGuy Want free resources? Dowload our Free Amazon guides here: Your $1M Roadmap is here!: https://bit.ly/3SBO7Vk Download the 2026 Amazon AI Operating Manual: https://bit.ly/4wBQOoj Get your Catalog Cleaned up! https://hubs.ly/Q046BVfp0 Growth Email Marketing Strategies: https://hubs.ly/Q04457QF0 Amazon Proft Margin Defense 2026: https://hubs.ly/Q042trRH0 Amazon PPC Guide 2026 is here!: https://bit.ly/4lF0OYX Amazon SEO Toolkit 2026: https://bit.ly/4oC2ClT Amazon Seller Strategy Report 2026: https://bit.ly/3YN1RME 2026 Ecommerce Website & SEO Readiness Checklist: https://hubs.ly/Q04btpfh0",
-      "tags": [
-        "YouTube",
-        "agency playbook"
-      ],
-      "access": "public",
-      "sourceReliability": "media"
-    },
-    {
       "id": "serious-sellers-podcast-41699430cc052abc",
       "source": "Serious Sellers Podcast",
       "sourceType": "podcast",
@@ -448,9 +398,9 @@
   ],
   "errors": [
     {
-      "source": "Amazon SP-API Release Notes",
-      "url": "https://developer-docs.amazon/sp-api/docs/sp-api-release-notes",
-      "message": "thin content: source returned only an index/JS shell; no substantive body captured"
+      "source": "My Amazon Guy",
+      "url": "https://www.youtube.com/feeds/videos.xml?channel_id=UClUSEsDS2sdgNJfCcCM_5Uw",
+      "message": "HTTP 503 Service Unavailable"
     }
   ]
 }

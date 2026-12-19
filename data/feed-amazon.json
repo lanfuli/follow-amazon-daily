@@ -1,25 +1,8 @@
 {
-  "generatedAt": "2026-12-18T19:09:32.192Z",
-  "date": "2026-12-18",
-  "itemCount": 27,
+  "generatedAt": "2026-12-19T18:40:39.829Z",
+  "date": "2026-12-19",
+  "itemCount": 24,
   "items": [
-    {
-      "id": "amz123-c81082036c37c972",
-      "source": "AMZ123 跨境头条",
-      "sourceType": "industry",
-      "category": "Seller Ops",
-      "title": "TikTok Shop美区黑五增长84%，在兴趣电商把出海生意再做一遍",
-      "url": "https://www.amz123.com/t/qmHAsKtP",
-      "publishedAt": "2026-12-18T19:09:32.191Z",
-      "excerpt": "TikTok Shop美区黑五增长84%，在兴趣电商把出海生意再做一遍",
-      "body": "",
-      "tags": [
-        "AMZ123",
-        "cross-border"
-      ],
-      "access": "public",
-      "sourceReliability": "industry"
-    },
     {
       "id": "amz123-c91cdaa5fd2941b9",
       "source": "AMZ123 跨境头条",
@@ -27,7 +10,7 @@
       "category": "Seller Ops",
       "title": "26年增速放缓，Temu美国面临增长与物流双重压力",
       "url": "https://www.amz123.com/t/7Js84xGj",
-      "publishedAt": "2026-12-18T19:09:32.191Z",
+      "publishedAt": "2026-12-19T18:40:39.696Z",
       "excerpt": "26年增速放缓，Temu美国面临增长与物流双重压力",
       "body": "",
       "tags": [
@@ -44,7 +27,7 @@
       "category": "Seller Ops",
       "title": "TikTok Shop美国站假日季销量增长25%，玩具类增长最快",
       "url": "https://www.amz123.com/t/mYoMgBzr",
-      "publishedAt": "2026-12-18T19:09:32.191Z",
+      "publishedAt": "2026-12-19T18:40:39.696Z",
       "excerpt": "TikTok Shop美国站假日季销量增长25%，玩具类增长最快",
       "body": "",
       "tags": [
@@ -61,7 +44,7 @@
       "category": "Seller Ops",
       "title": "26年美国电商平台Top10：亚马逊领跑，GMV将达4799亿美元",
       "url": "https://www.amz123.com/t/WCA3ZJ14",
-      "publishedAt": "2026-12-18T19:09:32.191Z",
+      "publishedAt": "2026-12-19T18:40:39.696Z",
       "excerpt": "26年美国电商平台Top10：亚马逊领跑，GMV将达4799亿美元",
       "body": "",
       "tags": [
@@ -78,7 +61,7 @@
       "category": "Seller Ops",
       "title": "近2亿元！亚马逊也吃了商标的亏",
       "url": "https://www.amz123.com/t/IZowo8Ju",
-      "publishedAt": "2026-12-18T19:09:32.191Z",
+      "publishedAt": "2026-12-19T18:40:39.696Z",
       "excerpt": "近2亿元！亚马逊也吃了商标的亏",
       "body": "",
       "tags": [
@@ -95,7 +78,7 @@
       "category": "Seller Ops",
       "title": "突发！美拟对14经济体加征最高35%关税，12月21日UPS领涨5.9%：跨境成本三连击来了",
       "url": "https://www.amz123.com/t/CRXPwhKt",
-      "publishedAt": "2026-12-18T19:09:32.191Z",
+      "publishedAt": "2026-12-19T18:40:39.696Z",
       "excerpt": "突发！美拟对14经济体加征最高35%关税，12月21日UPS领涨5.9%：跨境成本三连击来了",
       "body": "",
       "tags": [
@@ -112,7 +95,7 @@
       "category": "Seller Ops",
       "title": "GPT-6.3 Astra之后又出Skydive：一个人+一组智能体，正在洗牌营销组织？",
       "url": "https://www.amz123.com/t/9u8wolQb",
-      "publishedAt": "2026-12-18T19:09:32.191Z",
+      "publishedAt": "2026-12-19T18:40:39.696Z",
       "excerpt": "GPT-6.3 Astra之后又出Skydive：一个人+一组智能体，正在洗牌营销组织？",
       "body": "",
       "tags": [
@@ -129,8 +112,25 @@
       "category": "Seller Ops",
       "title": "把握年末消费窗口！清库存广告优化实操指南",
       "url": "https://www.amz123.com/t/06nuzlja",
-      "publishedAt": "2026-12-18T19:09:32.191Z",
+      "publishedAt": "2026-12-19T18:40:39.696Z",
       "excerpt": "把握年末消费窗口！清库存广告优化实操指南",
+      "body": "",
+      "tags": [
+        "AMZ123",
+        "cross-border"
+      ],
+      "access": "public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "amz123-c81082036c37c972",
+      "source": "AMZ123 跨境头条",
+      "sourceType": "industry",
+      "category": "Seller Ops",
+      "title": "TikTok Shop美区黑五增长84%，在兴趣电商把出海生意再做一遍",
+      "url": "https://www.amz123.com/t/qmHAsKtP",
+      "publishedAt": "2026-12-19T18:40:39.695Z",
+      "excerpt": "TikTok Shop美区黑五增长84%，在兴趣电商把出海生意再做一遍",
       "body": "",
       "tags": [
         "AMZ123",
@@ -146,7 +146,7 @@
       "category": "Official / Policy",
       "title": "دليل الاستهداف باستخدام المنتجات المدعومة",
       "url": "https://advertising.amazon.com/ar-ae/library/guides/targeting-with-sponsored-products",
-      "publishedAt": "2026-12-18T19:09:31.133Z",
+      "publishedAt": "2026-12-19T18:40:39.507Z",
       "excerpt": "اكتشِف نصائح لمساعدتك على تحفيز المبيعات من خلال الاستهداف باستخدام المنتجات المدعومة.",
       "body": "دليل دليل بسيط للاستهداف الفعال باستخدام المنتجات المدعومة نصائح لمساعدتك على تحفيز المبيعات من خلال الاستهداف مع المنتجات المدعومة. جدول المحتويات جدول المحتويات 1 مقدمة عن استهداف المنتجات المدعومة ما هو الاستهداف؟ 2 خيارات الاستهداف باستخدام المنتجات المدعومة الاستهداف التلقائي الاستهداف اليدوي الاستهداف السلبي اختيار استراتيجية الاستهداف 3 الاستهداف التلقائي باستخدام المنتجات المدعومة تذكَّر هذا متى تختار الاستهداف التلقائي هل بدأت للتو باستخدام المنتجات المدعومة؟ هل لديك بالفعل حملات يدوية نشطة؟ 4 الاستهداف اليدوي (الكلمات الرئيسية) باستخدام المنتجات المدعومة المزيد حول أنواع المطابقة تذكَّر هذا أهم النصائح أنواع الكلمات الرئيسية أجرِ بأبحاثك ملاحظة، لمؤلفي Kindle Direct Publishing (KDP) ومورّدي الكتب اختر استهداف الكلمات الرئيسية عندما: 5 الاستهداف اليدوي (المنتج) باستخدام المنتجات المدعومة تذكَّر هذا اختر استهداف المنتجات عندما: 6 الاستهداف السلبي باستخدام المنتجات المدعومة ضع في اعتبارك إضافة ما يلي ككلمات رئيسية سلبية تذكَّر هذا 7 إعداد الاستهداف الاستراتيجي لحملات المنتجات المدعومة كيف تكون استراتيجيًا ابدأ بتحديد أهداف نشاطك التجاري بعد ذلك، اختر استراتيجية الحملة 6 نصائح للتذكر كيف يمكن أن يؤثر هيكل الحملة على أداء الإعلان 8 قائمة تدقيق استهداف المنتجات المدعومة مقدمة عن استهداف المنتجات المدعومة الاستهداف القوي أمر بالغ الأهمية لبناء أساس متين لحملات المنتجات المدعومة ، ويمكن أن يساعد في مطابقة نية المتسوق مع منتجاتك. ما هو الاستهداف؟ الاستهداف هو الطريقة التي تحدد بها السياق الذي تريد أن تظهر فيه إعلاناتك. ويمكن القيام بذلك بطرق متعددة. والأكثر شيوعًا لها هو استخدام الكلمات الرئيسية التي تطابق إعلانك مع استعلامات التسوق التي يستخدمها العملاء عند البحث عن شيء ما عبر الإنترنت. سيستكشف هذا الدليل كل ما تحتاج لمعرفته حول استهداف المنتجات المدعومة باستخدام Amazon Ads. استمر في القراءة للتعرّف على كل شيء عن: خيارات الاستهداف لحملات المنتجات المدعومة الإعلانية ل...",
       "tags": [
@@ -163,7 +163,7 @@
       "category": "Official / Policy",
       "title": "Announcements",
       "url": "https://developer-docs.amazon/sp-api/changelog",
-      "publishedAt": "2026-12-18T19:09:30.892Z",
+      "publishedAt": "2026-12-19T18:40:38.752Z",
       "excerpt": "Welcome to Selling Partner API Documentation. Learn how to get started and build applications with Amazon",
       "body": "December 16, 2026 SP-API Release December 16th, 2026 by SrishtyB_Amazon",
       "tags": [
@@ -181,7 +181,7 @@
       "category": "Newsletter / Analyst Signals",
       "title": "[ BDSN ] How to rank in position #1 on Amazon w/o advertising",
       "url": "https://www.billiondollarsellers.com/p/bdsn-how-to-rank-in-position-1-on-amazon-w-o-advertising",
-      "publishedAt": "2026-12-18T19:09:30.757Z",
+      "publishedAt": "2026-12-19T18:40:38.685Z",
       "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
       "body": "",
       "tags": [
@@ -198,7 +198,7 @@
       "category": "Newsletter / Analyst Signals",
       "title": "[ BDSN ] How to find hidden customers on Amazon",
       "url": "https://www.billiondollarsellers.com/p/bdsn-how-to-find-hidden-customers-on-amazon",
-      "publishedAt": "2026-12-18T19:09:30.757Z",
+      "publishedAt": "2026-12-19T18:40:38.685Z",
       "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
       "body": "",
       "tags": [
@@ -215,7 +215,7 @@
       "category": "Newsletter / Analyst Signals",
       "title": "[ BDSN ] Get press for your brand with Claude's help",
       "url": "https://www.billiondollarsellers.com/p/bdsn-get-press-for-your-brand-with-claude-s-help",
-      "publishedAt": "2026-12-18T19:09:30.757Z",
+      "publishedAt": "2026-12-19T18:40:38.685Z",
       "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
       "body": "",
       "tags": [
@@ -232,7 +232,7 @@
       "category": "Newsletter / Analyst Signals",
       "title": "[ BDSN ] Is Amazon flagging your ASIN",
       "url": "https://www.billiondollarsellers.com/p/bdsn-is-amazon-flagging-your-asin-arrives-after-christmas",
-      "publishedAt": "2026-12-18T19:09:30.757Z",
+      "publishedAt": "2026-12-19T18:40:38.685Z",
       "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
       "body": "",
       "tags": [
@@ -249,7 +249,7 @@
       "category": "Newsletter / Analyst Signals",
       "title": "[ BDSN ] How to get featured where AI looks",
       "url": "https://www.billiondollarsellers.com/p/bdsn-how-to-get-featured-where-ai-looks",
-      "publishedAt": "2026-12-18T19:09:30.757Z",
+      "publishedAt": "2026-12-19T18:40:38.685Z",
       "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
       "body": "",
       "tags": [
@@ -266,7 +266,7 @@
       "category": "Newsletter / Analyst Signals",
       "title": "[ BDSN ] Why your ASIN suddenly dropped in rank",
       "url": "https://www.billiondollarsellers.com/p/bdsn-why-your-asin-suddenly-dropped-in-rank",
-      "publishedAt": "2026-12-18T19:09:30.757Z",
+      "publishedAt": "2026-12-19T18:40:38.685Z",
       "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
       "body": "",
       "tags": [
@@ -283,7 +283,7 @@
       "category": "Newsletter / Analyst Signals",
       "title": "[ BDSN ] 11 ( f-r-e-e ) Grok bots for your Amazon brand",
       "url": "https://www.billiondollarsellers.com/p/bdsn-11-f-r-e-e-grok-bots-for-your-amazon-brand",
-      "publishedAt": "2026-12-18T19:09:30.757Z",
+      "publishedAt": "2026-12-19T18:40:38.685Z",
       "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
       "body": "",
       "tags": [
@@ -300,7 +300,7 @@
       "category": "Newsletter / Analyst Signals",
       "title": "[ BDSN ] Do this gut check before wiring your supplier $",
       "url": "https://www.billiondollarsellers.com/p/bdsn-do-this-gut-check-before-wiring-your-supplier",
-      "publishedAt": "2026-12-18T19:09:30.757Z",
+      "publishedAt": "2026-12-19T18:40:38.685Z",
       "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
       "body": "",
       "tags": [
@@ -309,6 +309,40 @@
       ],
       "access": "partial_public",
       "sourceReliability": "industry"
+    },
+    {
+      "id": "my-amazon-guy-0e1566b1741d2e6d",
+      "source": "My Amazon Guy",
+      "sourceType": "youtube",
+      "category": "Podcast / Video Playbooks",
+      "title": "Friday Live Amazon & Ecommerce Q&A with Noah Wickham",
+      "url": "https://www.youtube.com/watch?v=3csBRWdjd1g",
+      "publishedAt": "2026-12-19T06:05:30+00:00",
+      "excerpt": "New year, same strategy? Don't expect different results. 2026 is almost over, and every win, failed campaign, and missed opportunity has taught you something about your business. The question is: What are you going to do differently in 2027? Join Noah Wickham LIVE this Friday at 12:00 PM ET for our FINAL Amazon & eCommerce AMA of 2026! We're closing out the year by answering your toughest questions and helping you p...",
+      "body": "New year, same strategy? Don't expect different results. 2026 is almost over, and every win, failed campaign, and missed opportunity has taught you something about your business. The question is: What are you going to do differently in 2027? Join Noah Wickham LIVE this Friday at 12:00 PM ET for our FINAL Amazon & eCommerce AMA of 2026! We're closing out the year by answering your toughest questions and helping you prepare for what's next. Bring your questions on: → Year-end Amazon performance and key takeaways → PPC optimization and Q1 budget planning → Amazon SEO and listing optimization for 2027 → Maximizing remaining holiday sales → Post-holiday inventory management and returns → DTC and multichannel ecommerce growth → Building a profitable growth strategy for the new year Before you close the books on 2026, identify your most profitable products, cut underperforming ad spend, and set clear growth targets for Q1. Don't bring a year's worth of unanswered questions into 2027. Let's make our last Friday live of the year count. 📌 We're giving away our trade secrets, download our Amazon guides here: → https://myamazonguy.com/services/free-amazon-resources/ 📌 Need personalized help with your Amazon strategy? Book a free strategy call → https://bit.ly/47kL4Ff",
+      "tags": [
+        "YouTube",
+        "agency playbook"
+      ],
+      "access": "public",
+      "sourceReliability": "media"
+    },
+    {
+      "id": "wearesellers-bd6bbdde3319231b",
+      "source": "WeAreSellers",
+      "sourceType": "community",
+      "category": "Community Pain Signals",
+      "title": "实测亚马逊高客单定制类目产品广告打法！本人之前做精品 FBA，以中低客单产品为主。同样的打法是否适合 FBM 高货值品类？对于 SP、SB、SBV 广告，有没有什么侧重？",
+      "url": "https://www.wearesellers.com/question/127581",
+      "publishedAt": "Sat, 19 Dec 2026 00:50:39 +0000",
+      "excerpt": "目前入职了一家主营高货值 FBM 定制类产品的公司。刚开始整理广告，想知道有没有前辈有这方面的经验，可以分享讨论一下。 本人之前做精品 FBA，以中低客单产品为主。不知道同样的打法是否适合 FBM 高货值品类？对于 SP、SB、SBV 广告，有没有什么侧重？ 本人之前以 SP 为主（非大牌），少量投放 SB 做防御。目前这家算是垂直类店铺，前运营酷爱投放 SB 广告，但关键词排名惨不忍睹。 目前按我的思路，砍掉大量 SB 广告，集中预...",
+      "body": "",
+      "tags": [
+        "community",
+        "seller pain"
+      ],
+      "access": "community_signal",
+      "sourceReliability": "community"
     },
     {
       "id": "my-amazon-guy-3317a59a2e0d6a47",
@@ -328,40 +362,6 @@
       "sourceReliability": "media"
     },
     {
-      "id": "my-amazon-guy-0e1566b1741d2e6d",
-      "source": "My Amazon Guy",
-      "sourceType": "youtube",
-      "category": "Podcast / Video Playbooks",
-      "title": "Friday Live Amazon & Ecommerce Q&A with Noah Wickham",
-      "url": "https://www.youtube.com/watch?v=3csBRWdjd1g",
-      "publishedAt": "2026-12-17T17:14:04+00:00",
-      "excerpt": "New year, same strategy? Don't expect different results. 2026 is almost over, and every win, failed campaign, and missed opportunity has taught you something about your business. The question is: What are you going to do differently in 2027? Join Noah Wickham LIVE this Friday at 12:00 PM ET for our FINAL Amazon & eCommerce AMA of 2026! We're closing out the year by answering your toughest questions and helping you p...",
-      "body": "New year, same strategy? Don't expect different results. 2026 is almost over, and every win, failed campaign, and missed opportunity has taught you something about your business. The question is: What are you going to do differently in 2027? Join Noah Wickham LIVE this Friday at 12:00 PM ET for our FINAL Amazon & eCommerce AMA of 2026! We're closing out the year by answering your toughest questions and helping you prepare for what's next. Bring your questions on: → Year-end Amazon performance and key takeaways → PPC optimization and Q1 budget planning → Amazon SEO and listing optimization for 2027 → Maximizing remaining holiday sales → Post-holiday inventory management and returns → DTC and multichannel ecommerce growth → Building a profitable growth strategy for the new year Before you close the books on 2026, identify your most profitable products, cut underperforming ad spend, and set clear growth targets for Q1. Don't bring a year's worth of unanswered questions into 2027. Let's make our last Friday live of the year count. 📌 We're giving away our trade secrets, download our Amazon guides here: → https://myamazonguy.com/services/free-amazon-resources/ 📌 Need personalized help with your Amazon strategy? Book a free strategy call → https://bit.ly/47kL4Ff",
-      "tags": [
-        "YouTube",
-        "agency playbook"
-      ],
-      "access": "public",
-      "sourceReliability": "media"
-    },
-    {
-      "id": "wearesellers-43d7d686294231e1",
-      "source": "WeAreSellers",
-      "sourceType": "community",
-      "category": "Community Pain Signals",
-      "title": "沃尔玛美国站导评求助-独立站导评被拒，提示网站完整性问题，求成功案例指点",
-      "url": "https://www.wearesellers.com/question/127510",
-      "publishedAt": "Thu, 17 Dec 2026 01:29:37 +0000",
-      "excerpt": "各位好，我在做沃尔玛美国站运营，遇到导评被拒的问题，想请教一下有经验的小伙伴。 一、背景和操作过程 店铺产品评论较少，想通过「导评」快速积累评论； 导评要求提供同品牌独立站，于是我找了一家 Shoplazza 独立站，站名和品牌都与沃尔玛店铺保持一致； 需要导评的产品，链接结构完全照搬沃尔玛店铺的产品链接，上传到独立站； 该独立站支持自定义上传评论，我用 AI 工具批量生成评论后，上传到对应产品链接； 最后在沃尔玛后台下载导评表格，按...",
-      "body": "",
-      "tags": [
-        "community",
-        "seller pain"
-      ],
-      "access": "community_signal",
-      "sourceReliability": "community"
-    },
-    {
       "id": "my-amazon-guy-b452fce958cacfc2",
       "source": "My Amazon Guy",
       "sourceType": "youtube",
@@ -377,57 +377,6 @@
       ],
       "access": "public",
       "sourceReliability": "media"
-    },
-    {
-      "id": "wearesellers-8c07826a45bed40b",
-      "source": "WeAreSellers",
-      "sourceType": "community",
-      "category": "Community Pain Signals",
-      "title": "快30了，还要继续做一线运营吗，大家是怎么面对自己的职业生涯转折点的？我该留在原公司带新人转管理，还是趁现在有业绩和竞争力另选机会？",
-      "url": "https://www.wearesellers.com/question/127499",
-      "publishedAt": "Wed, 16 Dec 2026 08:27:49 +0000",
-      "excerpt": "来社区潜水很久了，今天也轮到我发帖求助了。 先说一下自己的情况：入行第五年，一直做精品运营。这两年年销售额平均在 200W 左右，利润率也还算不错，具体数字就不说了，匿一下。今年运气比较好，自己也算抓住了一些机会，整体业绩比去年又上了一个台阶，收入方面也还算可观。 但最近反而陷入了一种焦虑。 总觉得一直做运营，迟早会遇到职业天花板，甚至被优化。所以有一个比较现实的担忧：如果到了 32、33 岁，还没有管理经验，未来想往管理岗位发展，是...",
-      "body": "",
-      "tags": [
-        "community",
-        "seller pain"
-      ],
-      "access": "community_signal",
-      "sourceReliability": "community"
-    },
-    {
-      "id": "wearesellers-6a6b88378fccf923",
-      "source": "WeAreSellers",
-      "sourceType": "community",
-      "category": "Community Pain Signals",
-      "title": "亚马逊帮你修图了，但修完的可能已经不是你的货！",
-      "url": "https://www.wearesellers.com/question/127496",
-      "publishedAt": "Wed, 16 Dec 2026 07:55:27 +0000",
-      "excerpt": "以前图片出问题往往是滞后的——链接跑起来了、广告投出去了，才收到通知。现在这道检查直接挪到了上传那一刻。 亚马逊12月10日发了个公告，从2027年1月19日起，卖家创建或编辑商品信息、上传图片时，系统会当场做合规校验，图片不合规就不给正常展示，同时返回一条违规提示。 01同一套标准，换了通知时间 这不是出了一套新的图片标准。标准还是那份商品图片指南，主图纯白背景，不带宣传文字，不带Logo，不带水印，不带多余装饰图形。变的是告诉你\"...",
-      "body": "",
-      "tags": [
-        "community",
-        "seller pain"
-      ],
-      "access": "community_signal",
-      "sourceReliability": "community"
-    },
-    {
-      "id": "wearesellers-ea7b307a564431d8",
-      "source": "WeAreSellers",
-      "sourceType": "community",
-      "category": "Community Pain Signals",
-      "title": "关于亚马逊商品捆绑政策更新的问题，2027年1月11日实施，组装产品何去何从",
-      "url": "https://www.wearesellers.com/question/127494",
-      "publishedAt": "Wed, 16 Dec 2026 07:44:27 +0000",
-      "excerpt": "想咨询大家几个问题： 1. 这个政策是不是主要针对不同品牌的商品捆绑？第一个例子，比如 A 品牌产品和 B 品牌商品捆绑在一起组成一套售卖，这种应该是很明显违规，以后不可以这样卖了。第二个例子，比如 A 品牌产品 + 无品牌的 B、C 产品组装成套售卖，是否合规呢？ 2. 上面第二个例子，按照“所有分类中的商品捆绑包现在必须是原始制造商或品牌包装的商品配置”这句话来讲，是否合规取决于是否由工厂组装完成，而不是卖家自行采购、组装成套。那...",
-      "body": "",
-      "tags": [
-        "community",
-        "seller pain"
-      ],
-      "access": "community_signal",
-      "sourceReliability": "community"
     },
     {
       "id": "serious-sellers-podcast-de6bd37e21948876",

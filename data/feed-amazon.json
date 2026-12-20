@@ -1,59 +1,8 @@
 {
-  "generatedAt": "2026-12-19T18:40:39.829Z",
-  "date": "2026-12-19",
+  "generatedAt": "2026-12-20T18:43:01.849Z",
+  "date": "2026-12-20",
   "itemCount": 24,
   "items": [
-    {
-      "id": "amz123-c91cdaa5fd2941b9",
-      "source": "AMZ123 跨境头条",
-      "sourceType": "industry",
-      "category": "Seller Ops",
-      "title": "26年增速放缓，Temu美国面临增长与物流双重压力",
-      "url": "https://www.amz123.com/t/7Js84xGj",
-      "publishedAt": "2026-12-19T18:40:39.696Z",
-      "excerpt": "26年增速放缓，Temu美国面临增长与物流双重压力",
-      "body": "",
-      "tags": [
-        "AMZ123",
-        "cross-border"
-      ],
-      "access": "public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "amz123-e7235ad4843c3a49",
-      "source": "AMZ123 跨境头条",
-      "sourceType": "industry",
-      "category": "Seller Ops",
-      "title": "TikTok Shop美国站假日季销量增长25%，玩具类增长最快",
-      "url": "https://www.amz123.com/t/mYoMgBzr",
-      "publishedAt": "2026-12-19T18:40:39.696Z",
-      "excerpt": "TikTok Shop美国站假日季销量增长25%，玩具类增长最快",
-      "body": "",
-      "tags": [
-        "AMZ123",
-        "cross-border"
-      ],
-      "access": "public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "amz123-bb8714c648dfd271",
-      "source": "AMZ123 跨境头条",
-      "sourceType": "industry",
-      "category": "Seller Ops",
-      "title": "26年美国电商平台Top10：亚马逊领跑，GMV将达4799亿美元",
-      "url": "https://www.amz123.com/t/WCA3ZJ14",
-      "publishedAt": "2026-12-19T18:40:39.696Z",
-      "excerpt": "26年美国电商平台Top10：亚马逊领跑，GMV将达4799亿美元",
-      "body": "",
-      "tags": [
-        "AMZ123",
-        "cross-border"
-      ],
-      "access": "public",
-      "sourceReliability": "industry"
-    },
     {
       "id": "amz123-05a561f5aba99d0d",
       "source": "AMZ123 跨境头条",
@@ -61,7 +10,7 @@
       "category": "Seller Ops",
       "title": "近2亿元！亚马逊也吃了商标的亏",
       "url": "https://www.amz123.com/t/IZowo8Ju",
-      "publishedAt": "2026-12-19T18:40:39.696Z",
+      "publishedAt": "2026-12-20T18:43:01.685Z",
       "excerpt": "近2亿元！亚马逊也吃了商标的亏",
       "body": "",
       "tags": [
@@ -78,8 +27,76 @@
       "category": "Seller Ops",
       "title": "突发！美拟对14经济体加征最高35%关税，12月21日UPS领涨5.9%：跨境成本三连击来了",
       "url": "https://www.amz123.com/t/CRXPwhKt",
-      "publishedAt": "2026-12-19T18:40:39.696Z",
+      "publishedAt": "2026-12-20T18:43:01.685Z",
       "excerpt": "突发！美拟对14经济体加征最高35%关税，12月21日UPS领涨5.9%：跨境成本三连击来了",
+      "body": "",
+      "tags": [
+        "AMZ123",
+        "cross-border"
+      ],
+      "access": "public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "amz123-c81082036c37c972",
+      "source": "AMZ123 跨境头条",
+      "sourceType": "industry",
+      "category": "Seller Ops",
+      "title": "TikTok Shop美区黑五增长84%，在兴趣电商把出海生意再做一遍",
+      "url": "https://www.amz123.com/t/qmHAsKtP",
+      "publishedAt": "2026-12-20T18:43:01.685Z",
+      "excerpt": "TikTok Shop美区黑五增长84%，在兴趣电商把出海生意再做一遍",
+      "body": "",
+      "tags": [
+        "AMZ123",
+        "cross-border"
+      ],
+      "access": "public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "amz123-c91cdaa5fd2941b9",
+      "source": "AMZ123 跨境头条",
+      "sourceType": "industry",
+      "category": "Seller Ops",
+      "title": "26年增速放缓，Temu美国面临增长与物流双重压力",
+      "url": "https://www.amz123.com/t/7Js84xGj",
+      "publishedAt": "2026-12-20T18:43:01.685Z",
+      "excerpt": "26年增速放缓，Temu美国面临增长与物流双重压力",
+      "body": "",
+      "tags": [
+        "AMZ123",
+        "cross-border"
+      ],
+      "access": "public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "amz123-e7235ad4843c3a49",
+      "source": "AMZ123 跨境头条",
+      "sourceType": "industry",
+      "category": "Seller Ops",
+      "title": "TikTok Shop美国站假日季销量增长25%，玩具类增长最快",
+      "url": "https://www.amz123.com/t/mYoMgBzr",
+      "publishedAt": "2026-12-20T18:43:01.685Z",
+      "excerpt": "TikTok Shop美国站假日季销量增长25%，玩具类增长最快",
+      "body": "",
+      "tags": [
+        "AMZ123",
+        "cross-border"
+      ],
+      "access": "public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "amz123-bb8714c648dfd271",
+      "source": "AMZ123 跨境头条",
+      "sourceType": "industry",
+      "category": "Seller Ops",
+      "title": "26年美国电商平台Top10：亚马逊领跑，GMV将达4799亿美元",
+      "url": "https://www.amz123.com/t/WCA3ZJ14",
+      "publishedAt": "2026-12-20T18:43:01.685Z",
+      "excerpt": "26年美国电商平台Top10：亚马逊领跑，GMV将达4799亿美元",
       "body": "",
       "tags": [
         "AMZ123",
@@ -95,7 +112,7 @@
       "category": "Seller Ops",
       "title": "GPT-6.3 Astra之后又出Skydive：一个人+一组智能体，正在洗牌营销组织？",
       "url": "https://www.amz123.com/t/9u8wolQb",
-      "publishedAt": "2026-12-19T18:40:39.696Z",
+      "publishedAt": "2026-12-20T18:43:01.685Z",
       "excerpt": "GPT-6.3 Astra之后又出Skydive：一个人+一组智能体，正在洗牌营销组织？",
       "body": "",
       "tags": [
@@ -112,25 +129,8 @@
       "category": "Seller Ops",
       "title": "把握年末消费窗口！清库存广告优化实操指南",
       "url": "https://www.amz123.com/t/06nuzlja",
-      "publishedAt": "2026-12-19T18:40:39.696Z",
+      "publishedAt": "2026-12-20T18:43:01.685Z",
       "excerpt": "把握年末消费窗口！清库存广告优化实操指南",
-      "body": "",
-      "tags": [
-        "AMZ123",
-        "cross-border"
-      ],
-      "access": "public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "amz123-c81082036c37c972",
-      "source": "AMZ123 跨境头条",
-      "sourceType": "industry",
-      "category": "Seller Ops",
-      "title": "TikTok Shop美区黑五增长84%，在兴趣电商把出海生意再做一遍",
-      "url": "https://www.amz123.com/t/qmHAsKtP",
-      "publishedAt": "2026-12-19T18:40:39.695Z",
-      "excerpt": "TikTok Shop美区黑五增长84%，在兴趣电商把出海生意再做一遍",
       "body": "",
       "tags": [
         "AMZ123",
@@ -146,7 +146,7 @@
       "category": "Official / Policy",
       "title": "دليل الاستهداف باستخدام المنتجات المدعومة",
       "url": "https://advertising.amazon.com/ar-ae/library/guides/targeting-with-sponsored-products",
-      "publishedAt": "2026-12-19T18:40:39.507Z",
+      "publishedAt": "2026-12-20T18:43:01.364Z",
       "excerpt": "اكتشِف نصائح لمساعدتك على تحفيز المبيعات من خلال الاستهداف باستخدام المنتجات المدعومة.",
       "body": "دليل دليل بسيط للاستهداف الفعال باستخدام المنتجات المدعومة نصائح لمساعدتك على تحفيز المبيعات من خلال الاستهداف مع المنتجات المدعومة. جدول المحتويات جدول المحتويات 1 مقدمة عن استهداف المنتجات المدعومة ما هو الاستهداف؟ 2 خيارات الاستهداف باستخدام المنتجات المدعومة الاستهداف التلقائي الاستهداف اليدوي الاستهداف السلبي اختيار استراتيجية الاستهداف 3 الاستهداف التلقائي باستخدام المنتجات المدعومة تذكَّر هذا متى تختار الاستهداف التلقائي هل بدأت للتو باستخدام المنتجات المدعومة؟ هل لديك بالفعل حملات يدوية نشطة؟ 4 الاستهداف اليدوي (الكلمات الرئيسية) باستخدام المنتجات المدعومة المزيد حول أنواع المطابقة تذكَّر هذا أهم النصائح أنواع الكلمات الرئيسية أجرِ بأبحاثك ملاحظة، لمؤلفي Kindle Direct Publishing (KDP) ومورّدي الكتب اختر استهداف الكلمات الرئيسية عندما: 5 الاستهداف اليدوي (المنتج) باستخدام المنتجات المدعومة تذكَّر هذا اختر استهداف المنتجات عندما: 6 الاستهداف السلبي باستخدام المنتجات المدعومة ضع في اعتبارك إضافة ما يلي ككلمات رئيسية سلبية تذكَّر هذا 7 إعداد الاستهداف الاستراتيجي لحملات المنتجات المدعومة كيف تكون استراتيجيًا ابدأ بتحديد أهداف نشاطك التجاري بعد ذلك، اختر استراتيجية الحملة 6 نصائح للتذكر كيف يمكن أن يؤثر هيكل الحملة على أداء الإعلان 8 قائمة تدقيق استهداف المنتجات المدعومة مقدمة عن استهداف المنتجات المدعومة الاستهداف القوي أمر بالغ الأهمية لبناء أساس متين لحملات المنتجات المدعومة ، ويمكن أن يساعد في مطابقة نية المتسوق مع منتجاتك. ما هو الاستهداف؟ الاستهداف هو الطريقة التي تحدد بها السياق الذي تريد أن تظهر فيه إعلاناتك. ويمكن القيام بذلك بطرق متعددة. والأكثر شيوعًا لها هو استخدام الكلمات الرئيسية التي تطابق إعلانك مع استعلامات التسوق التي يستخدمها العملاء عند البحث عن شيء ما عبر الإنترنت. سيستكشف هذا الدليل كل ما تحتاج لمعرفته حول استهداف المنتجات المدعومة باستخدام Amazon Ads. استمر في القراءة للتعرّف على كل شيء عن: خيارات الاستهداف لحملات المنتجات المدعومة الإعلانية ل...",
       "tags": [
@@ -163,7 +163,7 @@
       "category": "Official / Policy",
       "title": "Announcements",
       "url": "https://developer-docs.amazon/sp-api/changelog",
-      "publishedAt": "2026-12-19T18:40:38.752Z",
+      "publishedAt": "2026-12-20T18:43:00.733Z",
       "excerpt": "Welcome to Selling Partner API Documentation. Learn how to get started and build applications with Amazon",
       "body": "December 16, 2026 SP-API Release December 16th, 2026 by SrishtyB_Amazon",
       "tags": [
@@ -175,115 +175,13 @@
       "sourceReliability": "official"
     },
     {
-      "id": "billion-dollar-sellers-56f78349214f4d13",
-      "source": "Billion Dollar Sellers",
-      "sourceType": "newsletter",
-      "category": "Newsletter / Analyst Signals",
-      "title": "[ BDSN ] How to rank in position #1 on Amazon w/o advertising",
-      "url": "https://www.billiondollarsellers.com/p/bdsn-how-to-rank-in-position-1-on-amazon-w-o-advertising",
-      "publishedAt": "2026-12-19T18:40:38.685Z",
-      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
-      "body": "",
-      "tags": [
-        "newsletter",
-        "strategy"
-      ],
-      "access": "partial_public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "billion-dollar-sellers-1f032067caabd2ca",
-      "source": "Billion Dollar Sellers",
-      "sourceType": "newsletter",
-      "category": "Newsletter / Analyst Signals",
-      "title": "[ BDSN ] How to find hidden customers on Amazon",
-      "url": "https://www.billiondollarsellers.com/p/bdsn-how-to-find-hidden-customers-on-amazon",
-      "publishedAt": "2026-12-19T18:40:38.685Z",
-      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
-      "body": "",
-      "tags": [
-        "newsletter",
-        "strategy"
-      ],
-      "access": "partial_public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "billion-dollar-sellers-13da584013d8a671",
-      "source": "Billion Dollar Sellers",
-      "sourceType": "newsletter",
-      "category": "Newsletter / Analyst Signals",
-      "title": "[ BDSN ] Get press for your brand with Claude's help",
-      "url": "https://www.billiondollarsellers.com/p/bdsn-get-press-for-your-brand-with-claude-s-help",
-      "publishedAt": "2026-12-19T18:40:38.685Z",
-      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
-      "body": "",
-      "tags": [
-        "newsletter",
-        "strategy"
-      ],
-      "access": "partial_public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "billion-dollar-sellers-1b780d1dbb26eefa",
-      "source": "Billion Dollar Sellers",
-      "sourceType": "newsletter",
-      "category": "Newsletter / Analyst Signals",
-      "title": "[ BDSN ] Is Amazon flagging your ASIN",
-      "url": "https://www.billiondollarsellers.com/p/bdsn-is-amazon-flagging-your-asin-arrives-after-christmas",
-      "publishedAt": "2026-12-19T18:40:38.685Z",
-      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
-      "body": "",
-      "tags": [
-        "newsletter",
-        "strategy"
-      ],
-      "access": "partial_public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "billion-dollar-sellers-dc7187ef9b3a2599",
-      "source": "Billion Dollar Sellers",
-      "sourceType": "newsletter",
-      "category": "Newsletter / Analyst Signals",
-      "title": "[ BDSN ] How to get featured where AI looks",
-      "url": "https://www.billiondollarsellers.com/p/bdsn-how-to-get-featured-where-ai-looks",
-      "publishedAt": "2026-12-19T18:40:38.685Z",
-      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
-      "body": "",
-      "tags": [
-        "newsletter",
-        "strategy"
-      ],
-      "access": "partial_public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "billion-dollar-sellers-81152d28c439e5ff",
-      "source": "Billion Dollar Sellers",
-      "sourceType": "newsletter",
-      "category": "Newsletter / Analyst Signals",
-      "title": "[ BDSN ] Why your ASIN suddenly dropped in rank",
-      "url": "https://www.billiondollarsellers.com/p/bdsn-why-your-asin-suddenly-dropped-in-rank",
-      "publishedAt": "2026-12-19T18:40:38.685Z",
-      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
-      "body": "",
-      "tags": [
-        "newsletter",
-        "strategy"
-      ],
-      "access": "partial_public",
-      "sourceReliability": "industry"
-    },
-    {
       "id": "billion-dollar-sellers-3e43b6498cbfb5ec",
       "source": "Billion Dollar Sellers",
       "sourceType": "newsletter",
       "category": "Newsletter / Analyst Signals",
       "title": "[ BDSN ] 11 ( f-r-e-e ) Grok bots for your Amazon brand",
       "url": "https://www.billiondollarsellers.com/p/bdsn-11-f-r-e-e-grok-bots-for-your-amazon-brand",
-      "publishedAt": "2026-12-19T18:40:38.685Z",
+      "publishedAt": "2026-12-20T18:43:00.612Z",
       "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
       "body": "",
       "tags": [
@@ -300,7 +198,7 @@
       "category": "Newsletter / Analyst Signals",
       "title": "[ BDSN ] Do this gut check before wiring your supplier $",
       "url": "https://www.billiondollarsellers.com/p/bdsn-do-this-gut-check-before-wiring-your-supplier",
-      "publishedAt": "2026-12-19T18:40:38.685Z",
+      "publishedAt": "2026-12-20T18:43:00.612Z",
       "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
       "body": "",
       "tags": [
@@ -311,15 +209,117 @@
       "sourceReliability": "industry"
     },
     {
-      "id": "my-amazon-guy-0e1566b1741d2e6d",
+      "id": "billion-dollar-sellers-56f78349214f4d13",
+      "source": "Billion Dollar Sellers",
+      "sourceType": "newsletter",
+      "category": "Newsletter / Analyst Signals",
+      "title": "[ BDSN ] How to rank in position #1 on Amazon w/o advertising",
+      "url": "https://www.billiondollarsellers.com/p/bdsn-how-to-rank-in-position-1-on-amazon-w-o-advertising",
+      "publishedAt": "2026-12-20T18:43:00.611Z",
+      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
+      "body": "",
+      "tags": [
+        "newsletter",
+        "strategy"
+      ],
+      "access": "partial_public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "billion-dollar-sellers-1f032067caabd2ca",
+      "source": "Billion Dollar Sellers",
+      "sourceType": "newsletter",
+      "category": "Newsletter / Analyst Signals",
+      "title": "[ BDSN ] How to find hidden customers on Amazon",
+      "url": "https://www.billiondollarsellers.com/p/bdsn-how-to-find-hidden-customers-on-amazon",
+      "publishedAt": "2026-12-20T18:43:00.611Z",
+      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
+      "body": "",
+      "tags": [
+        "newsletter",
+        "strategy"
+      ],
+      "access": "partial_public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "billion-dollar-sellers-13da584013d8a671",
+      "source": "Billion Dollar Sellers",
+      "sourceType": "newsletter",
+      "category": "Newsletter / Analyst Signals",
+      "title": "[ BDSN ] Get press for your brand with Claude's help",
+      "url": "https://www.billiondollarsellers.com/p/bdsn-get-press-for-your-brand-with-claude-s-help",
+      "publishedAt": "2026-12-20T18:43:00.611Z",
+      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
+      "body": "",
+      "tags": [
+        "newsletter",
+        "strategy"
+      ],
+      "access": "partial_public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "billion-dollar-sellers-1b780d1dbb26eefa",
+      "source": "Billion Dollar Sellers",
+      "sourceType": "newsletter",
+      "category": "Newsletter / Analyst Signals",
+      "title": "[ BDSN ] Is Amazon flagging your ASIN",
+      "url": "https://www.billiondollarsellers.com/p/bdsn-is-amazon-flagging-your-asin-arrives-after-christmas",
+      "publishedAt": "2026-12-20T18:43:00.611Z",
+      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
+      "body": "",
+      "tags": [
+        "newsletter",
+        "strategy"
+      ],
+      "access": "partial_public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "billion-dollar-sellers-dc7187ef9b3a2599",
+      "source": "Billion Dollar Sellers",
+      "sourceType": "newsletter",
+      "category": "Newsletter / Analyst Signals",
+      "title": "[ BDSN ] How to get featured where AI looks",
+      "url": "https://www.billiondollarsellers.com/p/bdsn-how-to-get-featured-where-ai-looks",
+      "publishedAt": "2026-12-20T18:43:00.611Z",
+      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
+      "body": "",
+      "tags": [
+        "newsletter",
+        "strategy"
+      ],
+      "access": "partial_public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "billion-dollar-sellers-81152d28c439e5ff",
+      "source": "Billion Dollar Sellers",
+      "sourceType": "newsletter",
+      "category": "Newsletter / Analyst Signals",
+      "title": "[ BDSN ] Why your ASIN suddenly dropped in rank",
+      "url": "https://www.billiondollarsellers.com/p/bdsn-why-your-asin-suddenly-dropped-in-rank",
+      "publishedAt": "2026-12-20T18:43:00.611Z",
+      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
+      "body": "",
+      "tags": [
+        "newsletter",
+        "strategy"
+      ],
+      "access": "partial_public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "my-amazon-guy-7e6627a53a947ba9",
       "source": "My Amazon Guy",
       "sourceType": "youtube",
       "category": "Podcast / Video Playbooks",
-      "title": "Friday Live Amazon & Ecommerce Q&A with Noah Wickham",
-      "url": "https://www.youtube.com/watch?v=3csBRWdjd1g",
-      "publishedAt": "2026-12-19T06:05:30+00:00",
-      "excerpt": "New year, same strategy? Don't expect different results. 2026 is almost over, and every win, failed campaign, and missed opportunity has taught you something about your business. The question is: What are you going to do differently in 2027? Join Noah Wickham LIVE this Friday at 12:00 PM ET for our FINAL Amazon & eCommerce AMA of 2026! We're closing out the year by answering your toughest questions and helping you p...",
-      "body": "New year, same strategy? Don't expect different results. 2026 is almost over, and every win, failed campaign, and missed opportunity has taught you something about your business. The question is: What are you going to do differently in 2027? Join Noah Wickham LIVE this Friday at 12:00 PM ET for our FINAL Amazon & eCommerce AMA of 2026! We're closing out the year by answering your toughest questions and helping you prepare for what's next. Bring your questions on: → Year-end Amazon performance and key takeaways → PPC optimization and Q1 budget planning → Amazon SEO and listing optimization for 2027 → Maximizing remaining holiday sales → Post-holiday inventory management and returns → DTC and multichannel ecommerce growth → Building a profitable growth strategy for the new year Before you close the books on 2026, identify your most profitable products, cut underperforming ad spend, and set clear growth targets for Q1. Don't bring a year's worth of unanswered questions into 2027. Let's make our last Friday live of the year count. 📌 We're giving away our trade secrets, download our Amazon guides here: → https://myamazonguy.com/services/free-amazon-resources/ 📌 Need personalized help with your Amazon strategy? Book a free strategy call → https://bit.ly/47kL4Ff",
+      "title": "25 Amazon Selling Tips from My Amazon Guy's Playbook",
+      "url": "https://www.youtube.com/watch?v=CCw8dxrmNSU",
+      "publishedAt": "2026-12-20T14:00:20+00:00",
+      "excerpt": "25 actionable Amazon selling tips spliced straight from the My Amazon Guy playbook. Zero fluff, just what actually moves CTR, PPC, SEO, A+ Content, conversion rate, and catalog health on Amazon. Need help scaling your Amazon brand? Visit https://myamazonguy.com Book a coaching call with our team: https://myamazonguy.com/book-a-coaching-call/ Timestamps: 00:00 - Tip #1: Main Image Hack: Your Product Billboard 00:40 -...",
+      "body": "25 actionable Amazon selling tips spliced straight from the My Amazon Guy playbook. Zero fluff, just what actually moves CTR, PPC, SEO, A+ Content, conversion rate, and catalog health on Amazon. Need help scaling your Amazon brand? Visit https://myamazonguy.com Book a coaching call with our team: https://myamazonguy.com/book-a-coaching-call/ Timestamps: 00:00 - Tip #1: Main Image Hack: Your Product Billboard 00:40 - Tip #2: Put Your Main Keyword Right on Packaging 01:15 - Tip #3: Keep a Backup Main Image to Avoid Suppression 01:59 - Tip #4: Disclose AI-Generated People in Listing Images 02:35 - Tip #5: The 4 Pillars of Amazon Growth (Start With SEO) 03:13 - Tip #6: Effective SEO vs Generic Keyword Indexing 03:57 - Tip #7: Rank Organically With PPC, Alt Text & Bulldog AI 04:50 - Tip #8: Optimize Listings for AEO (Rufus & Alexa AI) 05:23 - Tip #9: Diagnose Traffic vs Conversion Rate Problems 06:06 - Tip #10: Pictures Are for People, Bullets Are for Robots 06:41 - Tip #11: PPC Relevancy: Why Ads Get Clicks With No Sales 07:36 - Tip #12: Stop Branded PPC From Cannibalizing Organic Sales 08:22 - Tip #13: Fix Low PPC Impressions Using the ICAP Funnel 08:59 - Tip #14: Use Year-to-Date Targeting Tab to Cut Wasted Spend 09:59 - Tip #15: How Often Should You Adjust Amazon PPC Bids? 10:55 - Tip #16: Why Big Brands Pay Less for Top-of-Search PPC 11:50 - Tip #17: Structuring PPC Campaigns for 50+ SKUs 12:33 - Tip #18: Balance ACOS, TACOS, Profit & Market Share 13:15 - Tip #19: First PPC Campaign Trap: Keyword Relevancy Shifts 14:10 - Tip #20: Calculate Launch CPC & Conversion Backwards 14:54 - Tip #21: Boost Conversion With Strike-Throughs & Promos 15:32 - Tip #22: Premium A+ Content Is Now Open to All Brands 16:15 - Tip #23: How to Revive an Out-of-Stock ASIN's Rank 16:56 - Tip #2...",
       "tags": [
         "YouTube",
         "agency playbook"

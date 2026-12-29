@@ -1,8 +1,144 @@
 {
-  "generatedAt": "2026-12-28T23:54:57.076Z",
-  "date": "2026-12-28",
-  "itemCount": 18,
+  "generatedAt": "2026-12-29T21:26:28.021Z",
+  "date": "2026-12-29",
+  "itemCount": 28,
   "items": [
+    {
+      "id": "amz123-e4baa2ecb203229e",
+      "source": "AMZ123 跨境头条",
+      "sourceType": "industry",
+      "category": "Seller Ops",
+      "title": "韩国11月购物规模创新高，Coupang支付额达6.33万亿韩元",
+      "url": "https://www.amz123.com/t/p3eCwFz8",
+      "publishedAt": "2026-12-29T21:26:28.019Z",
+      "excerpt": "韩国11月购物规模创新高，Coupang支付额达6.33万亿韩元",
+      "body": "",
+      "tags": [
+        "AMZ123",
+        "cross-border"
+      ],
+      "access": "public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "amz123-bd7f8f725d98644b",
+      "source": "AMZ123 跨境头条",
+      "sourceType": "industry",
+      "category": "Seller Ops",
+      "title": "2026南非线上支出将达90.6亿美元，同比增长112.%",
+      "url": "https://www.amz123.com/t/ZqKvw9WZ",
+      "publishedAt": "2026-12-29T21:26:28.019Z",
+      "excerpt": "2026南非线上支出将达90.6亿美元，同比增长112.%",
+      "body": "",
+      "tags": [
+        "AMZ123",
+        "cross-border"
+      ],
+      "access": "public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "amz123-0c716e82a2988646",
+      "source": "AMZ123 跨境头条",
+      "sourceType": "industry",
+      "category": "Seller Ops",
+      "title": "消费者减少冲动消费，品牌定价、产品质量与AI服务面临新考验",
+      "url": "https://www.amz123.com/t/u3bTqb1d",
+      "publishedAt": "2026-12-29T21:26:28.019Z",
+      "excerpt": "消费者减少冲动消费，品牌定价、产品质量与AI服务面临新考验",
+      "body": "",
+      "tags": [
+        "AMZ123",
+        "cross-border"
+      ],
+      "access": "public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "amz123-d5be692e54dcf09f",
+      "source": "AMZ123 跨境头条",
+      "sourceType": "industry",
+      "category": "Seller Ops",
+      "title": "亚马逊全球开店重磅发布“开售即全球”2027出口跨境电商增长全战略",
+      "url": "https://www.amz123.com/t/Z5vMOjEt",
+      "publishedAt": "2026-12-29T21:26:28.019Z",
+      "excerpt": "亚马逊全球开店重磅发布“开售即全球”2027出口跨境电商增长全战略",
+      "body": "",
+      "tags": [
+        "AMZ123",
+        "cross-border"
+      ],
+      "access": "public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "amz123-ffefc6f85cac1b94",
+      "source": "AMZ123 跨境头条",
+      "sourceType": "industry",
+      "category": "Seller Ops",
+      "title": "亚马逊1P业务仍占39%销量，品牌如何选择销售模式？",
+      "url": "https://www.amz123.com/t/12rgyq3F",
+      "publishedAt": "2026-12-29T21:26:28.019Z",
+      "excerpt": "亚马逊1P业务仍占39%销量，品牌如何选择销售模式？",
+      "body": "",
+      "tags": [
+        "AMZ123",
+        "cross-border"
+      ],
+      "access": "public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "amz123-00ee100815ae987e",
+      "source": "AMZ123 跨境头条",
+      "sourceType": "industry",
+      "category": "Seller Ops",
+      "title": "突发！亚马逊严查老店铺，部分账号已被限售",
+      "url": "https://www.amz123.com/t/A5GvbZA3",
+      "publishedAt": "2026-12-29T21:26:28.019Z",
+      "excerpt": "突发！亚马逊严查老店铺，部分账号已被限售",
+      "body": "",
+      "tags": [
+        "AMZ123",
+        "cross-border"
+      ],
+      "access": "public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "amz123-011064e49ade04cc",
+      "source": "AMZ123 跨境头条",
+      "sourceType": "industry",
+      "category": "Seller Ops",
+      "title": "Allegro调整收费标准，配送、佣金和商品推广规则均有变化",
+      "url": "https://www.amz123.com/t/5piP2Pnc",
+      "publishedAt": "2026-12-29T21:26:28.019Z",
+      "excerpt": "Allegro调整收费标准，配送、佣金和商品推广规则均有变化",
+      "body": "",
+      "tags": [
+        "AMZ123",
+        "cross-border"
+      ],
+      "access": "public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "amz123-7d808e8392e7b252",
+      "source": "AMZ123 跨境头条",
+      "sourceType": "industry",
+      "category": "Seller Ops",
+      "title": "海运成本持续攀升！南美航线一周上涨超千美元",
+      "url": "https://www.amz123.com/t/t0rXMJOn",
+      "publishedAt": "2026-12-29T21:26:28.019Z",
+      "excerpt": "海运成本持续攀升！南美航线一周上涨超千美元",
+      "body": "",
+      "tags": [
+        "AMZ123",
+        "cross-border"
+      ],
+      "access": "public",
+      "sourceReliability": "industry"
+    },
     {
       "id": "amazon-ads-library-12a9c05dedf8e23a",
       "source": "Amazon Ads Library",
@@ -10,7 +146,7 @@
       "category": "Official / Policy",
       "title": "دليل الاستهداف باستخدام المنتجات المدعومة",
       "url": "https://advertising.amazon.com/ar-ae/library/guides/targeting-with-sponsored-products",
-      "publishedAt": "2026-12-28T23:54:47.054Z",
+      "publishedAt": "2026-12-29T21:26:27.232Z",
       "excerpt": "اكتشِف نصائح لمساعدتك على تحفيز المبيعات من خلال الاستهداف باستخدام المنتجات المدعومة.",
       "body": "دليل دليل بسيط للاستهداف الفعال باستخدام المنتجات المدعومة نصائح لمساعدتك على تحفيز المبيعات من خلال الاستهداف مع المنتجات المدعومة. جدول المحتويات جدول المحتويات 1 مقدمة عن استهداف المنتجات المدعومة ما هو الاستهداف؟ 2 خيارات الاستهداف باستخدام المنتجات المدعومة الاستهداف التلقائي الاستهداف اليدوي الاستهداف السلبي اختيار استراتيجية الاستهداف 3 الاستهداف التلقائي باستخدام المنتجات المدعومة تذكَّر هذا متى تختار الاستهداف التلقائي هل بدأت للتو باستخدام المنتجات المدعومة؟ هل لديك بالفعل حملات يدوية نشطة؟ 4 الاستهداف اليدوي (الكلمات الرئيسية) باستخدام المنتجات المدعومة المزيد حول أنواع المطابقة تذكَّر هذا أهم النصائح أنواع الكلمات الرئيسية أجرِ بأبحاثك ملاحظة، لمؤلفي Kindle Direct Publishing (KDP) ومورّدي الكتب اختر استهداف الكلمات الرئيسية عندما: 5 الاستهداف اليدوي (المنتج) باستخدام المنتجات المدعومة تذكَّر هذا اختر استهداف المنتجات عندما: 6 الاستهداف السلبي باستخدام المنتجات المدعومة ضع في اعتبارك إضافة ما يلي ككلمات رئيسية سلبية تذكَّر هذا 7 إعداد الاستهداف الاستراتيجي لحملات المنتجات المدعومة كيف تكون استراتيجيًا ابدأ بتحديد أهداف نشاطك التجاري بعد ذلك، اختر استراتيجية الحملة 6 نصائح للتذكر كيف يمكن أن يؤثر هيكل الحملة على أداء الإعلان 8 قائمة تدقيق استهداف المنتجات المدعومة مقدمة عن استهداف المنتجات المدعومة الاستهداف القوي أمر بالغ الأهمية لبناء أساس متين لحملات المنتجات المدعومة ، ويمكن أن يساعد في مطابقة نية المتسوق مع منتجاتك. ما هو الاستهداف؟ الاستهداف هو الطريقة التي تحدد بها السياق الذي تريد أن تظهر فيه إعلاناتك. ويمكن القيام بذلك بطرق متعددة. والأكثر شيوعًا لها هو استخدام الكلمات الرئيسية التي تطابق إعلانك مع استعلامات التسوق التي يستخدمها العملاء عند البحث عن شيء ما عبر الإنترنت. سيستكشف هذا الدليل كل ما تحتاج لمعرفته حول استهداف المنتجات المدعومة باستخدام Amazon Ads. استمر في القراءة للتعرّف على كل شيء عن: خيارات الاستهداف لحملات المنتجات المدعومة الإعلانية ل...",
       "tags": [
@@ -27,7 +163,7 @@
       "category": "Official / Policy",
       "title": "Announcements",
       "url": "https://developer-docs.amazon/sp-api/changelog",
-      "publishedAt": "2026-12-28T23:54:46.848Z",
+      "publishedAt": "2026-12-29T21:26:26.616Z",
       "excerpt": "Welcome to Selling Partner API Documentation. Learn how to get started and build applications with Amazon",
       "body": "New Tracking API Milestone Status Codes for North America Stores December 23rd, 2026 by AntonioM_Amazon",
       "tags": [
@@ -39,98 +175,13 @@
       "sourceReliability": "official"
     },
     {
-      "id": "billion-dollar-sellers-56f78349214f4d13",
-      "source": "Billion Dollar Sellers",
-      "sourceType": "newsletter",
-      "category": "Newsletter / Analyst Signals",
-      "title": "[ BDSN ] How to rank in position #1 on Amazon w/o advertising",
-      "url": "https://www.billiondollarsellers.com/p/bdsn-how-to-rank-in-position-1-on-amazon-w-o-advertising",
-      "publishedAt": "2026-12-28T23:54:46.736Z",
-      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
-      "body": "",
-      "tags": [
-        "newsletter",
-        "strategy"
-      ],
-      "access": "partial_public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "billion-dollar-sellers-1f032067caabd2ca",
-      "source": "Billion Dollar Sellers",
-      "sourceType": "newsletter",
-      "category": "Newsletter / Analyst Signals",
-      "title": "[ BDSN ] How to find hidden customers on Amazon",
-      "url": "https://www.billiondollarsellers.com/p/bdsn-how-to-find-hidden-customers-on-amazon",
-      "publishedAt": "2026-12-28T23:54:46.736Z",
-      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
-      "body": "",
-      "tags": [
-        "newsletter",
-        "strategy"
-      ],
-      "access": "partial_public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "billion-dollar-sellers-13da584013d8a671",
-      "source": "Billion Dollar Sellers",
-      "sourceType": "newsletter",
-      "category": "Newsletter / Analyst Signals",
-      "title": "[ BDSN ] Get press for your brand with Claude's help",
-      "url": "https://www.billiondollarsellers.com/p/bdsn-get-press-for-your-brand-with-claude-s-help",
-      "publishedAt": "2026-12-28T23:54:46.736Z",
-      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
-      "body": "",
-      "tags": [
-        "newsletter",
-        "strategy"
-      ],
-      "access": "partial_public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "billion-dollar-sellers-1b780d1dbb26eefa",
-      "source": "Billion Dollar Sellers",
-      "sourceType": "newsletter",
-      "category": "Newsletter / Analyst Signals",
-      "title": "[ BDSN ] Is Amazon flagging your ASIN",
-      "url": "https://www.billiondollarsellers.com/p/bdsn-is-amazon-flagging-your-asin-arrives-after-christmas",
-      "publishedAt": "2026-12-28T23:54:46.736Z",
-      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
-      "body": "",
-      "tags": [
-        "newsletter",
-        "strategy"
-      ],
-      "access": "partial_public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "billion-dollar-sellers-dc7187ef9b3a2599",
-      "source": "Billion Dollar Sellers",
-      "sourceType": "newsletter",
-      "category": "Newsletter / Analyst Signals",
-      "title": "[ BDSN ] How to get featured where AI looks",
-      "url": "https://www.billiondollarsellers.com/p/bdsn-how-to-get-featured-where-ai-looks",
-      "publishedAt": "2026-12-28T23:54:46.736Z",
-      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
-      "body": "",
-      "tags": [
-        "newsletter",
-        "strategy"
-      ],
-      "access": "partial_public",
-      "sourceReliability": "industry"
-    },
-    {
       "id": "billion-dollar-sellers-ed9dc52bde30f619",
       "source": "Billion Dollar Sellers",
       "sourceType": "newsletter",
       "category": "Newsletter / Analyst Signals",
       "title": "[ BDSN ] The Amazon AI image move that's a",
       "url": "https://www.billiondollarsellers.com/p/bdsn-the-amazon-ai-image-move-that-s-a-fast-track-to-suspension",
-      "publishedAt": "2026-12-28T23:54:46.735Z",
+      "publishedAt": "2026-12-29T21:26:26.553Z",
       "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
       "body": "",
       "tags": [
@@ -147,7 +198,7 @@
       "category": "Newsletter / Analyst Signals",
       "title": "[ BDSN ] Amazon finally let an AI Agent in, but ...",
       "url": "https://www.billiondollarsellers.com/p/bdsn-amazon-finally-let-an-ai-agent-in-but",
-      "publishedAt": "2026-12-28T23:54:46.735Z",
+      "publishedAt": "2026-12-29T21:26:26.553Z",
       "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
       "body": "",
       "tags": [
@@ -164,7 +215,7 @@
       "category": "Newsletter / Analyst Signals",
       "title": "[ BDSN ] 10 ways AI will torch your PPC budget",
       "url": "https://www.billiondollarsellers.com/p/bdsn-10-ways-ai-will-torch-your-ppc-budget",
-      "publishedAt": "2026-12-28T23:54:46.735Z",
+      "publishedAt": "2026-12-29T21:26:26.553Z",
       "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
       "body": "",
       "tags": [
@@ -173,6 +224,176 @@
       ],
       "access": "partial_public",
       "sourceReliability": "industry"
+    },
+    {
+      "id": "billion-dollar-sellers-56f78349214f4d13",
+      "source": "Billion Dollar Sellers",
+      "sourceType": "newsletter",
+      "category": "Newsletter / Analyst Signals",
+      "title": "[ BDSN ] How to rank in position #1 on Amazon w/o advertising",
+      "url": "https://www.billiondollarsellers.com/p/bdsn-how-to-rank-in-position-1-on-amazon-w-o-advertising",
+      "publishedAt": "2026-12-29T21:26:26.553Z",
+      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
+      "body": "",
+      "tags": [
+        "newsletter",
+        "strategy"
+      ],
+      "access": "partial_public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "billion-dollar-sellers-1f032067caabd2ca",
+      "source": "Billion Dollar Sellers",
+      "sourceType": "newsletter",
+      "category": "Newsletter / Analyst Signals",
+      "title": "[ BDSN ] How to find hidden customers on Amazon",
+      "url": "https://www.billiondollarsellers.com/p/bdsn-how-to-find-hidden-customers-on-amazon",
+      "publishedAt": "2026-12-29T21:26:26.553Z",
+      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
+      "body": "",
+      "tags": [
+        "newsletter",
+        "strategy"
+      ],
+      "access": "partial_public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "billion-dollar-sellers-13da584013d8a671",
+      "source": "Billion Dollar Sellers",
+      "sourceType": "newsletter",
+      "category": "Newsletter / Analyst Signals",
+      "title": "[ BDSN ] Get press for your brand with Claude's help",
+      "url": "https://www.billiondollarsellers.com/p/bdsn-get-press-for-your-brand-with-claude-s-help",
+      "publishedAt": "2026-12-29T21:26:26.553Z",
+      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
+      "body": "",
+      "tags": [
+        "newsletter",
+        "strategy"
+      ],
+      "access": "partial_public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "billion-dollar-sellers-1b780d1dbb26eefa",
+      "source": "Billion Dollar Sellers",
+      "sourceType": "newsletter",
+      "category": "Newsletter / Analyst Signals",
+      "title": "[ BDSN ] Is Amazon flagging your ASIN",
+      "url": "https://www.billiondollarsellers.com/p/bdsn-is-amazon-flagging-your-asin-arrives-after-christmas",
+      "publishedAt": "2026-12-29T21:26:26.553Z",
+      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
+      "body": "",
+      "tags": [
+        "newsletter",
+        "strategy"
+      ],
+      "access": "partial_public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "billion-dollar-sellers-dc7187ef9b3a2599",
+      "source": "Billion Dollar Sellers",
+      "sourceType": "newsletter",
+      "category": "Newsletter / Analyst Signals",
+      "title": "[ BDSN ] How to get featured where AI looks",
+      "url": "https://www.billiondollarsellers.com/p/bdsn-how-to-get-featured-where-ai-looks",
+      "publishedAt": "2026-12-29T21:26:26.553Z",
+      "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
+      "body": "",
+      "tags": [
+        "newsletter",
+        "strategy"
+      ],
+      "access": "partial_public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "my-amazon-guy-413951f41c7aef0f",
+      "source": "My Amazon Guy",
+      "sourceType": "youtube",
+      "category": "Podcast / Video Playbooks",
+      "title": "2026 Was a Crazy Year for Amazon Sellers. Here's What Happened",
+      "url": "https://www.youtube.com/watch?v=xqN9XOgh718",
+      "publishedAt": "2026-12-29T18:09:09+00:00",
+      "excerpt": "Amazon sellers faced major 2026 changes to FBA fees, tariffs, advertising, listings, and policies. 2026 brought major Amazon seller news, from rising FBA fees and new tariffs to Amazon advertising payment changes, product title restrictions, AI-generated content, and Seller Central policy updates. They breaks down the biggest Amazon breaking news stories of 2026, explaining what changed and why sellers should pay at...",
+      "body": "Amazon sellers faced major 2026 changes to FBA fees, tariffs, advertising, listings, and policies. 2026 brought major Amazon seller news, from rising FBA fees and new tariffs to Amazon advertising payment changes, product title restrictions, AI-generated content, and Seller Central policy updates. They breaks down the biggest Amazon breaking news stories of 2026, explaining what changed and why sellers should pay attention. Get expert help navigating Amazon's latest changes and protecting your profits. Book a call with My Amazon Guy: https://bit.ly/4jMZtxu #AmazonSellerNews #AmazonUpdates #AmazonFBA #AmazonSellers #EcommerceNews Want free resources? Download our Free Amazon guides here: The $1M Amazon Roadmap 2027: https://bit.ly/4CSWgqU Start Amazon DSP Ads this Holiday Season: https://bit.ly/4zx23PM FREE Omnichannel Holiday Email Calendar: https://hubs.ly/Q04BzsKm0 Our Amazon Turkey 12 Benchmark and War Room Guide is here: https://bit.ly/4yg8Z47 Your $1M Roadmap is here!: https://bit.ly/3SBO7Vk Download the 2026 Amazon AI Operating Manual: https://bit.ly/3SLmusP Amazon Receiving Delay Guide: https://hubs.ly/Q04cdD4c0 Amazon Catalog Spring Cleaning: https://hubs.ly/Q046BVfp0 Amazon Proft Margin Defense 2026: https://hubs.ly/Q042trRH0 Amazon SEO Toolkit 2026: https://bit.ly/4oC2ClT Amazon Seller Strategy Report 2026: https://bit.ly/3YN1RME 2026 Ecommerce Website & SEO Readiness Checklist: https://hubs.ly/Q04btghf0 Amazon 2026 PPC guide: https://bit.ly/4lF0OYX Timestamps 00:00 - Amazon's Biggest Breaking News Stories of 2026 00:25 - Amazon's 2027 FBA Fee Increases 02:29 - Supreme Court Tariff Ruling and Trump's New Tariffs 05:24 - Amazon Advertising Credit Card Payment Changes 08:54 - Amazon's 3.5% FBA Fuel and Logistics Surcharge 10:56 - Amazon's New 75-Character Produ...",
+      "tags": [
+        "YouTube",
+        "agency playbook"
+      ],
+      "access": "public",
+      "sourceReliability": "media"
+    },
+    {
+      "id": "wearesellers-4d38be98efbfbdb0",
+      "source": "WeAreSellers",
+      "sourceType": "community",
+      "category": "Community Pain Signals",
+      "title": "独立站有人加购，但付款很少，大家会先复盘查什么地方？",
+      "url": "https://www.wearesellers.com/question/127871",
+      "publishedAt": "Tue, 29 Dec 2026 08:45:19 +0000",
+      "excerpt": "最近在梳理独立站的转化路径，有个问题想和做过独立站的朋友交流：如果商品已经有人加购，但最后付款的人不多，大家一般怎么判断是哪一步出了问题？ 我觉得容易混在一起的是两种情况：一种是加购了，但没进入结账；另一种是已经进入结账，最后没付。前者可能只是把商品放进去比价，后者才更值得重点看运费、配送时间和支付体验。但就算掉量集中在结账，也不一定是支付问题。有可能是用户到了这一步，才第一次看到最终要付多少钱。 我目前想到的排查顺序是： 1. 先看...",
+      "body": "",
+      "tags": [
+        "community",
+        "seller pain"
+      ],
+      "access": "community_signal",
+      "sourceReliability": "community"
+    },
+    {
+      "id": "wearesellers-b42380fb4bfd8f53",
+      "source": "WeAreSellers",
+      "sourceType": "community",
+      "category": "Community Pain Signals",
+      "title": "亚马逊 FFC 全流域广告是什么？一篇看懂全新的 AI 广告投放模式",
+      "url": "https://www.wearesellers.com/question/127870",
+      "publishedAt": "Tue, 29 Dec 2026 08:24:33 +0000",
+      "excerpt": "本来想搜一下 FFC 相关的帖子，但是搜到的结果比较少，所以就想着做一篇关于 FFC 的基础介绍，也是希望现在有在投放这类广告的来现身说法下，现在参与内测的小伙伴也可以来聊聊这种新型广告的效果。 以下内容均来自Amazon Ads 官网，根据介绍手搓整理的，感兴趣也可以去官网自行查阅。 亚马逊 FFC 全流域广告是什么？一篇看懂全新的 AI 广告投放模式 最近，亚马逊广告推出了一项新的广告产品：Full-Funnel Campaign...",
+      "body": "",
+      "tags": [
+        "community",
+        "seller pain"
+      ],
+      "access": "community_signal",
+      "sourceReliability": "community"
+    },
+    {
+      "id": "serious-sellers-podcast-559aedb2cf9c0f1a",
+      "source": "Serious Sellers Podcast",
+      "sourceType": "podcast",
+      "category": "Podcast / Video Playbooks",
+      "title": "#780 - 27 Amazon Seller Strategies You Need to Take Into 2027",
+      "url": "https://helium10.podbean.com/e/780-27-amazon-seller-strategies-you-need-to-take-into-2027/",
+      "publishedAt": "Mon, 28 Dec 2026 20:47:03 -0800",
+      "excerpt": "27 Amazon seller strategies for 2027 from top brands: PPC launches, AI tools, TikTok Shop and new markets. Learn what to try whether you’re new to Amazon or already scaling.",
+      "body": "27 Amazon seller strategies for 2027 from top brands: PPC launches, AI tools, TikTok Shop and new markets. Learn what to try whether you’re new to Amazon or already scaling. ► Watch The Podcasts On YouTube: https://www.youtube.com/@Helium10?sub_confirmation=1 ► Instagram: instagram.com/serioussellerspodcast ► Free Amazon Seller Chrome Extension: https://h10.me/extension ► Sign Up For Helium 10: https://h10.me/signup (Use SSP10 To Save 10% For Life) ► Learn How To Sell on Amazon: https://h10.me/ft Whether you’re still learning how to sell on Amazon or already running a multi-product brand, the Amazon seller strategies to take into 2027 will come from sellers who tested an idea and measured the result. Episode 780 of the Serious Sellers Podcast gathers 27 of the best strategies shared during 2026, a year when every guest was a brand telling its own story. Bradley Sutton pulls the clips together so you can hear what actually worked, then pick one or two to try on your own listings. Advertising and launch tactics lead the way. Clarence Cheang explains why he duplicates his best-performing auto campaign 50 times, each with a slightly lower bid, so Amazon does the keyword mining for him. Amina Salakhova says sponsored brand ads convert better and cost less than sponsored products for her, and Bradley shares an audit of his own account that surfaced about $8,500 in spend on targets with no sales. Newer sellers can borrow the launch basics, like leaning on auto campaigns early and building rank instead of renting keywords, while experienced sellers can use rank-based bid rules and a relaunch plan for recovering from a stockout. AI shows up in nearly every corner of the episode. Shawn Su exports creators from Influencer Finder and lets an AI assistant handle outreach for free-s...",
+      "tags": [
+        "podcast",
+        "playbook"
+      ],
+      "access": "public",
+      "sourceReliability": "media"
+    },
+    {
+      "id": "wearesellers-5d662280822956e3",
+      "source": "WeAreSellers",
+      "sourceType": "community",
+      "category": "Community Pain Signals",
+      "title": "做了这么久的运营，终于有一家店是我自己的了",
+      "url": "https://www.wearesellers.com/question/127859",
+      "publishedAt": "Tue, 29 Dec 2026 03:39:43 +0000",
+      "excerpt": "9 月底，我在知无不言聊过 我们公司美工转运营的事 https://www.wearesellers.com/question/125033 。那会儿已经有几个同事转过来了，店铺也分好了。 其实当时还有一家店我没提。 我自己开的。 这几天给公司写年终总结，顺手把自己店里的账也算了一下。赶上年底旺季，有一个月利润一万多，快赶上我的月薪了。 两个数摆在一起，感觉还挺奇怪的。工资发下来我敢花，店里这一万多，我还真不太敢动。下一批货一补，搞不...",
+      "body": "",
+      "tags": [
+        "community",
+        "seller pain"
+      ],
+      "access": "community_signal",
+      "sourceReliability": "community"
     },
     {
       "id": "my-amazon-guy-e3c5e38f0db18743",
@@ -184,23 +405,6 @@
       "publishedAt": "2026-12-28T16:04:19+00:00",
       "excerpt": "Amazon FBA fees are rising in 2027 by an average of $0.19 per unit, putting pressure on margins. Protect your Amazon profit margins before the next fee increase: https://bit.ly/3SH8m0l #AmazonFBA #AmazonFees #AmazonSeller #AmazonFBA2027 #AmazonSelling Want free resources? Download our Free Amazon guides here: Your $1M Roadmap is here!: https://bit.ly/3SBO7Vk Download the 2026 Amazon AI Operating Manual: https://bit....",
       "body": "Amazon FBA fees are rising in 2027 by an average of $0.19 per unit, putting pressure on margins. Protect your Amazon profit margins before the next fee increase: https://bit.ly/3SH8m0l #AmazonFBA #AmazonFees #AmazonSeller #AmazonFBA2027 #AmazonSelling Want free resources? Download our Free Amazon guides here: Your $1M Roadmap is here!: https://bit.ly/3SBO7Vk Download the 2026 Amazon AI Operating Manual: https://bit.ly/4wBQOoj Get your Catalog Cleaned up! https://hubs.ly/Q046BVfp0 Growth Email Marketing Strategies: https://hubs.ly/Q04457QF0 Amazon Proft Margin Defense 2026: https://hubs.ly/Q042trRH0 Amazon PPC Guide 2026 is here!: https://bit.ly/4lF0OYX Amazon SEO Toolkit 2026: https://bit.ly/4oC2ClT Amazon Seller Strategy Report 2026: https://bit.ly/3YN1RME 2026 Ecommerce Website & SEO Readiness Checklist: https://hubs.ly/Q04btpfh0",
-      "tags": [
-        "YouTube",
-        "agency playbook"
-      ],
-      "access": "public",
-      "sourceReliability": "media"
-    },
-    {
-      "id": "my-amazon-guy-aba8adb36947d7f5",
-      "source": "My Amazon Guy",
-      "sourceType": "youtube",
-      "category": "Podcast / Video Playbooks",
-      "title": "Why Amazon Sellers Fired Their Last Agency",
-      "url": "https://www.youtube.com/watch?v=C5VB13yT0c8",
-      "publishedAt": "2026-12-28T14:00:37+00:00",
-      "excerpt": "A 666% ACoS, millions in declining sales, wasted ad spend, and broken promises what happens when an Amazon agency becomes part of the problem? Real Amazon sellers share why they fired their previous agencies, exposing poor PPC management, weak communication, ineffective pricing strategies, compliance failures, and a lack of accountability. Hear firsthand what brands expect from an Amazon agency and which warning sig...",
-      "body": "A 666% ACoS, millions in declining sales, wasted ad spend, and broken promises what happens when an Amazon agency becomes part of the problem? Real Amazon sellers share why they fired their previous agencies, exposing poor PPC management, weak communication, ineffective pricing strategies, compliance failures, and a lack of accountability. Hear firsthand what brands expect from an Amazon agency and which warning signs to watch for before trusting someone with their business. Stop wasting money on an Amazon agency that underdelivers book a call with My Amazon Guy: https://bit.ly/4jMZtxu #AmazonAgency #AmazonSeller #AmazonPPC #AmazonFBA #MyAmazonGuy Want free resources? Download our Free Amazon guides here: The $1M Amazon Roadmap 2027: https://bit.ly/4CSWgqU Start Amazon DSP Ads this Holiday Season: https://bit.ly/4zx23PM FREE Omnichannel Holiday Email Calendar: https://hubs.ly/Q04BzsKm0 Our Amazon Turkey 12 Benchmark and War Room Guide is here: https://bit.ly/4yg8Z47 Your $1M Roadmap is here!: https://bit.ly/3SBO7Vk Download the 2026 Amazon AI Operating Manual: https://bit.ly/3SLmusP Amazon Receiving Delay Guide: https://hubs.ly/Q04cdD4c0 Amazon Catalog Spring Cleaning: https://hubs.ly/Q046BVfp0 Amazon Proft Margin Defense 2026: https://hubs.ly/Q042trRH0 Amazon SEO Toolkit 2026: https://bit.ly/4oC2ClT Amazon Seller Strategy Report 2026: https://bit.ly/3YN1RME 2026 Ecommerce Website & SEO Readiness Checklist: https://hubs.ly/Q04btghf0 Amazon 2026 PPC guide: https://bit.ly/4lF0OYX Chapters: 00:00 Elliot - 666 Percent ACOS the Day Before I Fired Them 01:18 Justin - Lack of Care From Four or Five Agencies 02:55 Victor - Signup Fees, Long Contracts, Fired a Few Agencies 03:37 Carolyn - Two Previous Agencies Just Made It Worse 03:50 Kevin - Fired Everyone After Sales Collapse...",
       "tags": [
         "YouTube",
         "agency playbook"
@@ -243,23 +447,6 @@
       "sourceReliability": "community"
     },
     {
-      "id": "wearesellers-651d3c5f2d14c6a9",
-      "source": "WeAreSellers",
-      "sourceType": "community",
-      "category": "Community Pain Signals",
-      "title": "入职一年半，底薪 8k、双休没 KPI，但感觉学不到东西，年后想冲 1w 高级运营，求建议",
-      "url": "https://www.wearesellers.com/question/127842",
-      "publishedAt": "Mon, 28 Dec 2026 06:22:20 +0000",
-      "excerpt": "大家好，想聊聊我现在的情况，也想听听大家的建议。 已经毕业5年了，之前做的是其他工作，后来转行在深圳做 亚马逊北美站 ，现在已经入职一年半了。说实话，刚进来的时候没什么亚马逊经验，基本都是自己边做边学，平时主要看小红书、后台数据和实际操作，公司架构很简单，上面就一个经理，经理是其他平台的不懂亚马逊，没人系统带我。 现在底薪 8k，税前每个月大概 9.5k，业绩好的时候能到 1w。 前短时间原来的经理走了，我被升成组长，工资涨了 1k，...",
-      "body": "",
-      "tags": [
-        "community",
-        "seller pain"
-      ],
-      "access": "community_signal",
-      "sourceReliability": "community"
-    },
-    {
       "id": "my-amazon-guy-beca1a8b37329709",
       "source": "My Amazon Guy",
       "sourceType": "youtube",
@@ -269,23 +456,6 @@
       "publishedAt": "2026-12-25T14:00:11+00:00",
       "excerpt": "Amazon sales dropped after updating your listing images or title? Know what to check before reverting. Learn how A/B testing, keyword relevance, and listing performance tracking can help Amazon sellers evaluate listing changes before making further adjustments. Not sure why your Amazon sales dropped after updating your listing? Book a call: https://bit.ly/3SH8m0l #AmazonSEO #AmazonListingOptimization #AmazonSales #A...",
       "body": "Amazon sales dropped after updating your listing images or title? Know what to check before reverting. Learn how A/B testing, keyword relevance, and listing performance tracking can help Amazon sellers evaluate listing changes before making further adjustments. Not sure why your Amazon sales dropped after updating your listing? Book a call: https://bit.ly/3SH8m0l #AmazonSEO #AmazonListingOptimization #AmazonSales #AmazonSeller #AmazonFBA Want free resources? Download our Free Amazon guides here: Your $1M Roadmap is here!: https://bit.ly/3SBO7Vk Download the 2026 Amazon AI Operating Manual: https://bit.ly/4wBQOoj Get your Catalog Cleaned up! https://hubs.ly/Q046BVfp0 Growth Email Marketing Strategies: https://hubs.ly/Q04457QF0 Amazon Proft Margin Defense 2026: https://hubs.ly/Q042trRH0 Amazon PPC Guide 2026 is here!: https://bit.ly/4lF0OYX Amazon SEO Toolkit 2026: https://bit.ly/4oC2ClT Amazon Seller Strategy Report 2026: https://bit.ly/3YN1RME 2026 Ecommerce Website & SEO Readiness Checklist: https://hubs.ly/Q04btpfh0",
-      "tags": [
-        "YouTube",
-        "agency playbook"
-      ],
-      "access": "public",
-      "sourceReliability": "media"
-    },
-    {
-      "id": "my-amazon-guy-d652e4c30cc63b1d",
-      "source": "My Amazon Guy",
-      "sourceType": "youtube",
-      "category": "Podcast / Video Playbooks",
-      "title": "I Built an AI Bot to Win More Stripe Chargebacks",
-      "url": "https://www.youtube.com/shorts/wykcJkSPnz0",
-      "publishedAt": "2026-12-23T16:00:25+00:00",
-      "excerpt": "Automate Stripe chargeback disputes with an AI bot that pulls contracts and legalese to build cases in seconds. Steven Pope shares how he built a GrokBot that connects to the Stripe API to automatically respond to chargebacks work that used to take a full day per case when his win rate was only 20%. Want help setting up GrokBots for your business? Book a call with My Amazon Guy: https://bit.ly/3SH8m0l #GrokBot #Char...",
-      "body": "Automate Stripe chargeback disputes with an AI bot that pulls contracts and legalese to build cases in seconds. Steven Pope shares how he built a GrokBot that connects to the Stripe API to automatically respond to chargebacks work that used to take a full day per case when his win rate was only 20%. Want help setting up GrokBots for your business? Book a call with My Amazon Guy: https://bit.ly/3SH8m0l #GrokBot #ChargebackAutomation #Stripe #AIAutomation #BusinessAutomation Want free resources? Download our Free Amazon guides here: #ChargebackAutomation #StripeChargebacks #AIAutomation #BusinessAutomation #grokbot Want free resources? Dowload our Free Amazon guides here: Your $1M Roadmap is here!: https://bit.ly/3SBO7Vk Download the 2026 Amazon AI Operating Manual: https://bit.ly/4wBQOoj Get your Catalog Cleaned up! https://hubs.ly/Q046BVfp0 Growth Email Marketing Strategies: https://hubs.ly/Q04457QF0 Amazon Proft Margin Defense 2026: https://hubs.ly/Q042trRH0 Amazon PPC Guide 2026 is here!: https://bit.ly/4lF0OYX Amazon SEO Toolkit 2026: https://bit.ly/4oC2ClT Amazon Seller Strategy Report 2026: https://bit.ly/3YN1RME 2026 Ecommerce Website & SEO Readiness Checklist: https://hubs.ly/Q04btpfh0",
       "tags": [
         "YouTube",
         "agency playbook"
@@ -311,11 +481,5 @@
       "sourceReliability": "media"
     }
   ],
-  "errors": [
-    {
-      "source": "AMZ123 跨境头条",
-      "url": "https://www.amz123.com/t",
-      "message": "fetch failed"
-    }
-  ]
+  "errors": []
 }

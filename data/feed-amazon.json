@@ -1,144 +1,8 @@
 {
-  "generatedAt": "2026-12-31T20:59:10.887Z",
-  "date": "2026-12-31",
-  "itemCount": 26,
+  "generatedAt": "2027-01-01T21:25:16.248Z",
+  "date": "2027-01-01",
+  "itemCount": 25,
   "items": [
-    {
-      "id": "amz123-cb0581a94f1be599",
-      "source": "AMZ123 跨境头条",
-      "sourceType": "industry",
-      "category": "Seller Ops",
-      "title": "京东拟收购巴西零售巨头Magazine Luiza少数股权",
-      "url": "https://www.amz123.com/t/jE42pRV3",
-      "publishedAt": "2026-12-31T20:59:10.885Z",
-      "excerpt": "京东拟收购巴西零售巨头Magazine Luiza少数股权",
-      "body": "",
-      "tags": [
-        "AMZ123",
-        "cross-border"
-      ],
-      "access": "public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "amz123-1efd7a05f43bb4cd",
-      "source": "AMZ123 跨境头条",
-      "sourceType": "industry",
-      "category": "Seller Ops",
-      "title": "亚马逊VINE扫号升级？大批卖家收到“滥用排名”绩效警告！",
-      "url": "https://www.amz123.com/t/CnfDeAVP",
-      "publishedAt": "2026-12-31T20:59:10.885Z",
-      "excerpt": "亚马逊VINE扫号升级？大批卖家收到“滥用排名”绩效警告！",
-      "body": "",
-      "tags": [
-        "AMZ123",
-        "cross-border"
-      ],
-      "access": "public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "amz123-5c2989ff324dcfa4",
-      "source": "AMZ123 跨境头条",
-      "sourceType": "industry",
-      "category": "Seller Ops",
-      "title": "IATA跨境电商物流趋势报告：海外前置库存占比预计升至55%，直邮模式迎来结构性调整",
-      "url": "https://www.amz123.com/t/KG0Az2Kp",
-      "publishedAt": "2026-12-31T20:59:10.885Z",
-      "excerpt": "IATA跨境电商物流趋势报告：海外前置库存占比预计升至55%，直邮模式迎来结构性调整",
-      "body": "",
-      "tags": [
-        "AMZ123",
-        "cross-border"
-      ],
-      "access": "public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "amz123-70e4467c71af5df0",
-      "source": "AMZ123 跨境头条",
-      "sourceType": "industry",
-      "category": "Seller Ops",
-      "title": "巴西跨境小包税改评估：免税恢复后月均申报量增长73.8%，州税估算增加48%",
-      "url": "https://www.amz123.com/t/Lzh34jzT",
-      "publishedAt": "2026-12-31T20:59:10.885Z",
-      "excerpt": "巴西跨境小包税改评估：免税恢复后月均申报量增长73.8%，州税估算增加48%",
-      "body": "",
-      "tags": [
-        "AMZ123",
-        "cross-border"
-      ],
-      "access": "public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "amz123-0a1dde38a20e9b2f",
-      "source": "AMZ123 跨境头条",
-      "sourceType": "industry",
-      "category": "Seller Ops",
-      "title": "2027年美国消费趋势报告：超五成消费者到店前比价，AI获客与库存履约成线上竞争关键",
-      "url": "https://www.amz123.com/t/NfKqsvER",
-      "publishedAt": "2026-12-31T20:59:10.885Z",
-      "excerpt": "2027年美国消费趋势报告：超五成消费者到店前比价，AI获客与库存履约成线上竞争关键",
-      "body": "",
-      "tags": [
-        "AMZ123",
-        "cross-border"
-      ],
-      "access": "public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "amz123-65cc6123876473de",
-      "source": "AMZ123 跨境头条",
-      "sourceType": "industry",
-      "category": "Seller Ops",
-      "title": "2027年哥伦比亚电商趋势报告：网购次数增长27.4%，低客单价时代迎来AI获客与履约新考验",
-      "url": "https://www.amz123.com/t/lY82RiPc",
-      "publishedAt": "2026-12-31T20:59:10.885Z",
-      "excerpt": "2027年哥伦比亚电商趋势报告：网购次数增长27.4%，低客单价时代迎来AI获客与履约新考验",
-      "body": "",
-      "tags": [
-        "AMZ123",
-        "cross-border"
-      ],
-      "access": "public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "amz123-2be8cd2560a165df",
-      "source": "AMZ123 跨境头条",
-      "sourceType": "industry",
-      "category": "Seller Ops",
-      "title": "日本跨境电商监管观察：网购货物占进口件数93%，中国原产地占76.5%，平台数据与小额免税成改革焦点",
-      "url": "https://www.amz123.com/t/CZoTkTLS",
-      "publishedAt": "2026-12-31T20:59:10.885Z",
-      "excerpt": "日本跨境电商监管观察：网购货物占进口件数93%，中国原产地占76.5%，平台数据与小额免税成改革焦点",
-      "body": "",
-      "tags": [
-        "AMZ123",
-        "cross-border"
-      ],
-      "access": "public",
-      "sourceReliability": "industry"
-    },
-    {
-      "id": "amz123-4916ec187c412270",
-      "source": "AMZ123 跨境头条",
-      "sourceType": "industry",
-      "category": "Seller Ops",
-      "title": "2026俄罗斯宠物用品电商报告：线上销售额增长35%，Ozon、Wildberries领先，宠物玩具与窝垫销量翻倍",
-      "url": "https://www.amz123.com/t/BjwZacGn",
-      "publishedAt": "2026-12-31T20:59:10.885Z",
-      "excerpt": "2026俄罗斯宠物用品电商报告：线上销售额增长35%，Ozon、Wildberries领先，宠物玩具与窝垫销量翻倍",
-      "body": "",
-      "tags": [
-        "AMZ123",
-        "cross-border"
-      ],
-      "access": "public",
-      "sourceReliability": "industry"
-    },
     {
       "id": "amazon-ads-library-12a9c05dedf8e23a",
       "source": "Amazon Ads Library",
@@ -146,7 +10,7 @@
       "category": "Official / Policy",
       "title": "دليل الاستهداف باستخدام المنتجات المدعومة",
       "url": "https://advertising.amazon.com/ar-ae/library/guides/targeting-with-sponsored-products",
-      "publishedAt": "2026-12-31T20:59:10.196Z",
+      "publishedAt": "2027-01-01T21:25:16.246Z",
       "excerpt": "اكتشِف نصائح لمساعدتك على تحفيز المبيعات من خلال الاستهداف باستخدام المنتجات المدعومة.",
       "body": "دليل دليل بسيط للاستهداف الفعال باستخدام المنتجات المدعومة نصائح لمساعدتك على تحفيز المبيعات من خلال الاستهداف مع المنتجات المدعومة. جدول المحتويات جدول المحتويات 1 مقدمة عن استهداف المنتجات المدعومة ما هو الاستهداف؟ 2 خيارات الاستهداف باستخدام المنتجات المدعومة الاستهداف التلقائي الاستهداف اليدوي الاستهداف السلبي اختيار استراتيجية الاستهداف 3 الاستهداف التلقائي باستخدام المنتجات المدعومة تذكَّر هذا متى تختار الاستهداف التلقائي هل بدأت للتو باستخدام المنتجات المدعومة؟ هل لديك بالفعل حملات يدوية نشطة؟ 4 الاستهداف اليدوي (الكلمات الرئيسية) باستخدام المنتجات المدعومة المزيد حول أنواع المطابقة تذكَّر هذا أهم النصائح أنواع الكلمات الرئيسية أجرِ بأبحاثك ملاحظة، لمؤلفي Kindle Direct Publishing (KDP) ومورّدي الكتب اختر استهداف الكلمات الرئيسية عندما: 5 الاستهداف اليدوي (المنتج) باستخدام المنتجات المدعومة تذكَّر هذا اختر استهداف المنتجات عندما: 6 الاستهداف السلبي باستخدام المنتجات المدعومة ضع في اعتبارك إضافة ما يلي ككلمات رئيسية سلبية تذكَّر هذا 7 إعداد الاستهداف الاستراتيجي لحملات المنتجات المدعومة كيف تكون استراتيجيًا ابدأ بتحديد أهداف نشاطك التجاري بعد ذلك، اختر استراتيجية الحملة 6 نصائح للتذكر كيف يمكن أن يؤثر هيكل الحملة على أداء الإعلان 8 قائمة تدقيق استهداف المنتجات المدعومة مقدمة عن استهداف المنتجات المدعومة الاستهداف القوي أمر بالغ الأهمية لبناء أساس متين لحملات المنتجات المدعومة ، ويمكن أن يساعد في مطابقة نية المتسوق مع منتجاتك. ما هو الاستهداف؟ الاستهداف هو الطريقة التي تحدد بها السياق الذي تريد أن تظهر فيه إعلاناتك. ويمكن القيام بذلك بطرق متعددة. والأكثر شيوعًا لها هو استخدام الكلمات الرئيسية التي تطابق إعلانك مع استعلامات التسوق التي يستخدمها العملاء عند البحث عن شيء ما عبر الإنترنت. سيستكشف هذا الدليل كل ما تحتاج لمعرفته حول استهداف المنتجات المدعومة باستخدام Amazon Ads. استمر في القراءة للتعرّف على كل شيء عن: خيارات الاستهداف لحملات المنتجات المدعومة الإعلانية ل...",
       "tags": [
@@ -157,13 +21,149 @@
       "sourceReliability": "official"
     },
     {
+      "id": "amz123-e67e7a969b283348",
+      "source": "AMZ123 跨境头条",
+      "sourceType": "industry",
+      "category": "Seller Ops",
+      "title": "广东正式启动9610跨境电商出口税收征管试点，试点平台按销售收入额1%代办预缴所得税",
+      "url": "https://www.amz123.com/t/9N1mGAVX",
+      "publishedAt": "2027-01-01T21:25:16.196Z",
+      "excerpt": "广东正式启动9610跨境电商出口税收征管试点，试点平台按销售收入额1%代办预缴所得税",
+      "body": "",
+      "tags": [
+        "AMZ123",
+        "cross-border"
+      ],
+      "access": "public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "amz123-127a8fd3b4ee8265",
+      "source": "AMZ123 跨境头条",
+      "sourceType": "industry",
+      "category": "Seller Ops",
+      "title": "韩国Naver调整FBN出库费阶梯，Coupang部分低价商品物流费用示例下降28.6%",
+      "url": "https://www.amz123.com/t/jNEZ6mpb",
+      "publishedAt": "2027-01-01T21:25:16.196Z",
+      "excerpt": "韩国Naver调整FBN出库费阶梯，Coupang部分低价商品物流费用示例下降28.6%",
+      "body": "",
+      "tags": [
+        "AMZ123",
+        "cross-border"
+      ],
+      "access": "public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "amz123-3d0e5a3a78481cd4",
+      "source": "AMZ123 跨境头条",
+      "sourceType": "industry",
+      "category": "Seller Ops",
+      "title": "Etsy更新AI数据使用隐私政策，明确欧洲卖家内容使用限制，2027年2月1日生效",
+      "url": "https://www.amz123.com/t/wFv4KqMp",
+      "publishedAt": "2027-01-01T21:25:16.196Z",
+      "excerpt": "Etsy更新AI数据使用隐私政策，明确欧洲卖家内容使用限制，2027年2月1日生效",
+      "body": "",
+      "tags": [
+        "AMZ123",
+        "cross-border"
+      ],
+      "access": "public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "amz123-e7b92a84698df1ee",
+      "source": "AMZ123 跨境头条",
+      "sourceType": "industry",
+      "category": "Seller Ops",
+      "title": "TikTok Shop美国站升级AI Report 2.0，扩展达人邀约、样品、订阅及订单佣金分析",
+      "url": "https://www.amz123.com/t/vlKdDv1b",
+      "publishedAt": "2027-01-01T21:25:16.196Z",
+      "excerpt": "TikTok Shop美国站升级AI Report 2.0，扩展达人邀约、样品、订阅及订单佣金分析",
+      "body": "",
+      "tags": [
+        "AMZ123",
+        "cross-border"
+      ],
+      "access": "public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "amz123-735994bd1d1ba062",
+      "source": "AMZ123 跨境头条",
+      "sourceType": "industry",
+      "category": "Seller Ops",
+      "title": "俄罗斯税务局明确平台仓库商品意外损毁的税务处理，符合条件的货值可计入税前损失",
+      "url": "https://www.amz123.com/t/APwXMrBJ",
+      "publishedAt": "2027-01-01T21:25:16.196Z",
+      "excerpt": "俄罗斯税务局明确平台仓库商品意外损毁的税务处理，符合条件的货值可计入税前损失",
+      "body": "",
+      "tags": [
+        "AMZ123",
+        "cross-border"
+      ],
+      "access": "public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "amz123-6fa38ca2b1c5b29c",
+      "source": "AMZ123 跨境头条",
+      "sourceType": "industry",
+      "category": "Seller Ops",
+      "title": "俄罗斯公布跨境电商商品出口海关作业费，按申报商品数量分三档计收",
+      "url": "https://www.amz123.com/t/d0yJ695O",
+      "publishedAt": "2027-01-01T21:25:16.196Z",
+      "excerpt": "俄罗斯公布跨境电商商品出口海关作业费，按申报商品数量分三档计收",
+      "body": "",
+      "tags": [
+        "AMZ123",
+        "cross-border"
+      ],
+      "access": "public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "amz123-ed35e9d3844b86c1",
+      "source": "AMZ123 跨境头条",
+      "sourceType": "industry",
+      "category": "Seller Ops",
+      "title": "TikTok Shop墨西哥站1月1日起调整中国直邮订单本地段计费重量，按申报与出库计费重取较高值",
+      "url": "https://www.amz123.com/t/HicIRuZG",
+      "publishedAt": "2027-01-01T21:25:16.195Z",
+      "excerpt": "TikTok Shop墨西哥站1月1日起调整中国直邮订单本地段计费重量，按申报与出库计费重取较高值",
+      "body": "",
+      "tags": [
+        "AMZ123",
+        "cross-border"
+      ],
+      "access": "public",
+      "sourceReliability": "industry"
+    },
+    {
+      "id": "amz123-f8265e4391f76109",
+      "source": "AMZ123 跨境头条",
+      "sourceType": "industry",
+      "category": "Seller Ops",
+      "title": "12月第5周资讯汇总",
+      "url": "https://www.amz123.com/t/JVQTPt2P",
+      "publishedAt": "2027-01-01T21:25:16.195Z",
+      "excerpt": "12月第5周资讯汇总",
+      "body": "",
+      "tags": [
+        "AMZ123",
+        "cross-border"
+      ],
+      "access": "public",
+      "sourceReliability": "industry"
+    },
+    {
       "id": "amazon-sp-api-docs-9a0cdbdb4d392e53",
       "source": "Amazon SP-API Release Notes",
       "sourceType": "official",
       "category": "Official / Policy",
       "title": "Announcements",
       "url": "https://developer-docs.amazon/sp-api/changelog",
-      "publishedAt": "2026-12-31T20:59:09.936Z",
+      "publishedAt": "2027-01-01T21:25:15.189Z",
       "excerpt": "Welcome to Selling Partner API Documentation. Learn how to get started and build applications with Amazon",
       "body": "Login with Amazon Token Endpoint Requires TLS 1.2 or Later Starting January 15, 2027 December 30th, 2026 by AntonioM_Amazon",
       "tags": [
@@ -181,7 +181,7 @@
       "category": "Newsletter / Analyst Signals",
       "title": "[ BDSN ] The year Amazon blocked the bots (then blinked)",
       "url": "https://www.billiondollarsellers.com/p/bdsn-the-year-amazon-blocked-the-bots-then-blinked",
-      "publishedAt": "2026-12-31T20:59:09.555Z",
+      "publishedAt": "2027-01-01T21:25:15.038Z",
       "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
       "body": "",
       "tags": [
@@ -198,7 +198,7 @@
       "category": "Newsletter / Analyst Signals",
       "title": "[ BDSN ] The Amazon AI image move that's a",
       "url": "https://www.billiondollarsellers.com/p/bdsn-the-amazon-ai-image-move-that-s-a-fast-track-to-suspension",
-      "publishedAt": "2026-12-31T20:59:09.555Z",
+      "publishedAt": "2027-01-01T21:25:15.038Z",
       "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
       "body": "",
       "tags": [
@@ -215,7 +215,7 @@
       "category": "Newsletter / Analyst Signals",
       "title": "[ BDSN ] Amazon finally let an AI Agent in, but ...",
       "url": "https://www.billiondollarsellers.com/p/bdsn-amazon-finally-let-an-ai-agent-in-but",
-      "publishedAt": "2026-12-31T20:59:09.555Z",
+      "publishedAt": "2027-01-01T21:25:15.038Z",
       "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
       "body": "",
       "tags": [
@@ -232,7 +232,7 @@
       "category": "Newsletter / Analyst Signals",
       "title": "[ BDSN ] 10 ways AI will torch your PPC budget",
       "url": "https://www.billiondollarsellers.com/p/bdsn-10-ways-ai-will-torch-your-ppc-budget",
-      "publishedAt": "2026-12-31T20:59:09.555Z",
+      "publishedAt": "2027-01-01T21:25:15.038Z",
       "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
       "body": "",
       "tags": [
@@ -249,7 +249,7 @@
       "category": "Newsletter / Analyst Signals",
       "title": "[ BDSN ] How to rank in position #1 on Amazon w/o advertising",
       "url": "https://www.billiondollarsellers.com/p/bdsn-how-to-rank-in-position-1-on-amazon-w-o-advertising",
-      "publishedAt": "2026-12-31T20:59:09.555Z",
+      "publishedAt": "2027-01-01T21:25:15.038Z",
       "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
       "body": "",
       "tags": [
@@ -266,7 +266,7 @@
       "category": "Newsletter / Analyst Signals",
       "title": "[ BDSN ] How to find hidden customers on Amazon",
       "url": "https://www.billiondollarsellers.com/p/bdsn-how-to-find-hidden-customers-on-amazon",
-      "publishedAt": "2026-12-31T20:59:09.555Z",
+      "publishedAt": "2027-01-01T21:25:15.038Z",
       "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
       "body": "",
       "tags": [
@@ -283,7 +283,7 @@
       "category": "Newsletter / Analyst Signals",
       "title": "[ BDSN ] Get press for your brand with Claude's help",
       "url": "https://www.billiondollarsellers.com/p/bdsn-get-press-for-your-brand-with-claude-s-help",
-      "publishedAt": "2026-12-31T20:59:09.555Z",
+      "publishedAt": "2027-01-01T21:25:15.038Z",
       "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
       "body": "",
       "tags": [
@@ -300,7 +300,7 @@
       "category": "Newsletter / Analyst Signals",
       "title": "[ BDSN ] Is Amazon flagging your ASIN",
       "url": "https://www.billiondollarsellers.com/p/bdsn-is-amazon-flagging-your-asin-arrives-after-christmas",
-      "publishedAt": "2026-12-31T20:59:09.555Z",
+      "publishedAt": "2027-01-01T21:25:15.038Z",
       "excerpt": "Public archive metadata from Billion Dollar Sellers; subscriber-only body is not persisted.",
       "body": "",
       "tags": [
@@ -311,15 +311,49 @@
       "sourceReliability": "industry"
     },
     {
-      "id": "my-amazon-guy-1be6015a79b233a2",
+      "id": "serious-sellers-podcast-e095dd9e114b1fc4",
+      "source": "Serious Sellers Podcast",
+      "sourceType": "podcast",
+      "category": "Podcast / Video Playbooks",
+      "title": "#781 - Best New Helium 10 Features of 2026 - Part 2",
+      "url": "https://helium10.podbean.com/e/781-best-new-helium-10-features-of-2026-part-2/",
+      "publishedAt": "Fri, 01 Jan 2027 06:02:05 -0800",
+      "excerpt": "Part 2 of the Helium 10 new features countdown: split test main images with Audience, use the Helium AI agent, build better listings, and spot top-of-search competitor keywords.",
+      "body": "Part 2 of the Helium 10 new features countdown: split test main images with Audience, use the Helium AI agent, build better listings, and spot top-of-search competitor keywords. ► Watch The Podcasts On Youtube: https://www.youtube.com/@Helium10?sub_confirmation=1 ► Instagram: instagram.com/serioussellerspodcast ► Free Amazon Seller Chrome Extension: https://h10.me/extension ► Sign Up For Helium 10: https://h10.me/signup (Use SSP10 To Save 10% For Life) ► Learn How To Sell on Amazon: https://h10.me/ft Wondering which Helium 10 new features are worth your time as 2027 approaches? In this episode of the Serious Sellers Podcast, host Bradley Sutton wraps up his two-part countdown of the top 20 new strategies Helium 10 released in 2026, out of 108 new features and tools he says the team shipped this year. Whether you are a newer seller figuring out how to launch or an established brand reoptimizing older listings, these ten features are built to save you money, make you money and save you time. Bradley starts with the Helium 10 Audience tool powered by PickFu, which he calls his second favorite tool after Cerebro. It polls 50 real Amazon Prime shoppers so you can split test main images before launch, and he says one test lifted a click-through rate from 0.85 to 1.24. Next is Helium, the AI agent that lives inside Helium 10, so you can ask MCP-style questions without spending outside AI credits. A revamped Listing Builder follows, combining keyword research, AI-written listings and a refreshed SEO score. Cerebro also gains sponsored rank filters that show keywords where multiple competitors advertise at the top of search, while Review Insights summarizes what customers like and dislike about a product. The list then moves into TikTok Shop and data-heavy territory. Bradley in...",
+      "tags": [
+        "podcast",
+        "playbook"
+      ],
+      "access": "public",
+      "sourceReliability": "media"
+    },
+    {
+      "id": "my-amazon-guy-60826a856385faac",
       "source": "My Amazon Guy",
       "sourceType": "youtube",
       "category": "Podcast / Video Playbooks",
-      "title": "Amazon Sellers Confess Where They're Bleeding PPC Ad Spend (Plus Quick MAG Fixes)",
-      "url": "https://www.youtube.com/watch?v=DWG-KmZBY2Y",
-      "publishedAt": "2026-12-31T14:00:14+00:00",
-      "excerpt": "Amazon sellers keep confessing the same thing on our calls: their PPC ad spend is bleeding out. 58% ACOS, 100% ACOS, $100K in ads on $200K in sales, $200 a day in and $100 back. Here are 14 real seller confessions straight from client calls, each followed by the quick MAG fix. Auditing wasted spend, negating keywords, capping auto campaigns, tracking TACOS instead of obsessing over ACOS, and making ad spend follow i...",
-      "body": "Amazon sellers keep confessing the same thing on our calls: their PPC ad spend is bleeding out. 58% ACOS, 100% ACOS, $100K in ads on $200K in sales, $200 a day in and $100 back. Here are 14 real seller confessions straight from client calls, each followed by the quick MAG fix. Auditing wasted spend, negating keywords, capping auto campaigns, tracking TACOS instead of obsessing over ACOS, and making ad spend follow inventory. If you don't do PPC, your SEO suffers. But if your PPC is leaking, you're paying to lose money. Want MAG to find where your ad spend is bleeding? Book a coaching call: https://myamazonguy.com/book-a-coaching-call/ More at https://myamazonguy.com Want free resources? Download our Free Amazon guides here: The $1M Amazon Roadmap 2027: https://bit.ly/4CSWgqU Start Amazon DSP Ads this Holiday Season: https://bit.ly/4zx23PM FREE Omnichannel Holiday Email Calendar: https://hubs.ly/Q04BzsKm0 Our Amazon Turkey 12 Benchmark and War Room Guide is here: https://bit.ly/4yg8Z47 Your $1M Roadmap is here!: https://bit.ly/3SBO7Vk Download the 2026 Amazon AI Operating Manual: https://bit.ly/3SLmusP Amazon Receiving Delay Guide: https://hubs.ly/Q04cdD4c0 Amazon Catalog Spring Cleaning: https://hubs.ly/Q046BVfp0 Amazon Proft Margin Defense 2026: https://hubs.ly/Q042trRH0 Amazon SEO Toolkit 2026: https://bit.ly/4oC2ClT Amazon Seller Strategy Report 2026: https://bit.ly/3YN1RME 2026 Ecommerce Website & SEO Readiness Checklist: https://hubs.ly/Q04btghf0 Amazon 2026 PPC guide: https://bit.ly/4lF0OYX Chapters: 00:00 PPC Leak 1: 58% ACOS and 30% TACOS 01:46 PPC Leak 2: No Idea How to Manage Ads 02:41 PPC Leak 3: $100K in Ads on $200K Sales 03:48 PPC Leak 4: ACOS 100%, Still 65% After Agency 04:36 PPC Leak 5: $200 a Day In, $100 Back, Too Broad 05:24 PPC Leak 6: ACOS Totally...",
+      "title": "Amazon's 3.5% FBA Fuel Surcharge Isn't Going Away in 2027",
+      "url": "https://www.youtube.com/shorts/jhY4SswvKog",
+      "publishedAt": "2027-01-01T14:00:38+00:00",
+      "excerpt": "Amazon's 3.5% FBA fuel and logistics surcharge remains unchanged in 2027, adding continued pressure on seller profit margins. Introduced in April 2026, the surcharge could become a long-term Amazon fulfillment cost. Amazon sellers need to account for rising FBA fees and additional operating costs to protect profitability in 2027. #AmazonFBA #AmazonFees #AmazonSeller #AmazonFBA2027 #AmazonNews Want free resources? Do...",
+      "body": "Amazon's 3.5% FBA fuel and logistics surcharge remains unchanged in 2027, adding continued pressure on seller profit margins. Introduced in April 2026, the surcharge could become a long-term Amazon fulfillment cost. Amazon sellers need to account for rising FBA fees and additional operating costs to protect profitability in 2027. #AmazonFBA #AmazonFees #AmazonSeller #AmazonFBA2027 #AmazonNews Want free resources? Download our Free Amazon guides here: Your $1M Roadmap is here!: https://bit.ly/3SBO7Vk Download the 2026 Amazon AI Operating Manual: https://bit.ly/4wBQOoj Get your Catalog Cleaned up! https://hubs.ly/Q046BVfp0 Growth Email Marketing Strategies: https://hubs.ly/Q04457QF0 Amazon Proft Margin Defense 2026: https://hubs.ly/Q042trRH0 Amazon PPC Guide 2026 is here!: https://bit.ly/4lF0OYX Amazon SEO Toolkit 2026: https://bit.ly/4oC2ClT Amazon Seller Strategy Report 2026: https://bit.ly/3YN1RME 2026 Ecommerce Website & SEO Readiness Checklist: https://hubs.ly/Q04btpfh0",
+      "tags": [
+        "YouTube",
+        "agency playbook"
+      ],
+      "access": "public",
+      "sourceReliability": "media"
+    },
+    {
+      "id": "my-amazon-guy-a6b0d7c08cc214bf",
+      "source": "My Amazon Guy",
+      "sourceType": "youtube",
+      "category": "Podcast / Video Playbooks",
+      "title": "Biggest Amazon Seller Wins of 2026 (13 Real Client Clips)",
+      "url": "https://www.youtube.com/watch?v=KMFW7fme1aM",
+      "publishedAt": "2027-01-01T14:00:34+00:00",
+      "excerpt": "Real Amazon brand owners and sellers sharing their biggest wins with My Amazon Guy heading into 2027. No fluff and no scripts. Just 13 unfiltered clips covering a $277K Prime Day 2026 single-day peak, $100K+ in added profit from one strategy conversation, shocked inventory from rapid sales surges, main image CTR lifts, fast listing reinstatements, $44,000+ caught in AI fee audits, and 5-star storefront builds. Ready...",
+      "body": "Real Amazon brand owners and sellers sharing their biggest wins with My Amazon Guy heading into 2027. No fluff and no scripts. Just 13 unfiltered clips covering a $277K Prime Day 2026 single-day peak, $100K+ in added profit from one strategy conversation, shocked inventory from rapid sales surges, main image CTR lifts, fast listing reinstatements, $44,000+ caught in AI fee audits, and 5-star storefront builds. Ready to grow your Amazon brand in 2027? Visit https://myamazonguy.com or book a call at https://bit.ly/4jMZtxu #MyAmazonGuy #AmazonSeller #AmazonAgency #AmazonSuccessStories #AmazonFBA Want free resources? Download our Free Amazon guides here: The $1M Amazon Roadmap 2027: https://bit.ly/4CSWgqU Start Amazon DSP Ads this Holiday Season: https://bit.ly/4zx23PM FREE Omnichannel Holiday Email Calendar: https://hubs.ly/Q04BzsKm0 Our Amazon Turkey 12 Benchmark and War Room Guide is here: https://bit.ly/4yg8Z47 Your $1M Roadmap is here!: https://bit.ly/3SBO7Vk Download the 2026 Amazon AI Operating Manual: https://bit.ly/3SLmusP Amazon Receiving Delay Guide: https://hubs.ly/Q04cdD4c0 Amazon Catalog Spring Cleaning: https://hubs.ly/Q046BVfp0 Amazon Proft Margin Defense 2026: https://hubs.ly/Q042trRH0 Amazon SEO Toolkit 2026: https://bit.ly/4oC2ClT Amazon Seller Strategy Report 2026: https://bit.ly/3YN1RME 2026 Ecommerce Website & SEO Readiness Checklist: https://hubs.ly/Q04btghf0 Amazon 2026 PPC guide: https://bit.ly/4lF0OYX Chapters: 00:00 Pun Labs: Made It Possible to Grow 00:12 Prime Day 2026: $277K Single-Day Peak 00:39 $100K+ More Profit From One Conversation 00:51 Client Campaign: Made Something Out of Nothing 01:00 Sales Surge: Our Inventory Was Shocked 01:08 Rhonda Joseph: 5-Star Storefront & Team 01:39 Peace of Mind & Fast Communication 01:58 Instant Growth From...",
       "tags": [
         "YouTube",
         "agency playbook"
@@ -345,40 +379,6 @@
       "sourceReliability": "media"
     },
     {
-      "id": "wearesellers-4d38be98efbfbdb0",
-      "source": "WeAreSellers",
-      "sourceType": "community",
-      "category": "Community Pain Signals",
-      "title": "独立站有人加购，但付款很少，大家会先复盘查什么地方？",
-      "url": "https://www.wearesellers.com/question/127871",
-      "publishedAt": "Tue, 29 Dec 2026 08:45:19 +0000",
-      "excerpt": "最近在梳理独立站的转化路径，有个问题想和做过独立站的朋友交流：如果商品已经有人加购，但最后付款的人不多，大家一般怎么判断是哪一步出了问题？ 我觉得容易混在一起的是两种情况：一种是加购了，但没进入结账；另一种是已经进入结账，最后没付。前者可能只是把商品放进去比价，后者才更值得重点看运费、配送时间和支付体验。但就算掉量集中在结账，也不一定是支付问题。有可能是用户到了这一步，才第一次看到最终要付多少钱。 我目前想到的排查顺序是： 1. 先看...",
-      "body": "",
-      "tags": [
-        "community",
-        "seller pain"
-      ],
-      "access": "community_signal",
-      "sourceReliability": "community"
-    },
-    {
-      "id": "wearesellers-b42380fb4bfd8f53",
-      "source": "WeAreSellers",
-      "sourceType": "community",
-      "category": "Community Pain Signals",
-      "title": "亚马逊 FFC 全流域广告是什么？一篇看懂全新的 AI 广告投放模式",
-      "url": "https://www.wearesellers.com/question/127870",
-      "publishedAt": "Tue, 29 Dec 2026 08:24:33 +0000",
-      "excerpt": "本来想搜一下 FFC 相关的帖子，但是搜到的结果比较少，所以就想着做一篇关于 FFC 的基础介绍，也是希望现在有在投放这类广告的来现身说法下，现在参与内测的小伙伴也可以来聊聊这种新型广告的效果。 以下内容均来自Amazon Ads 官网，根据介绍手搓整理的，感兴趣也可以去官网自行查阅。 最近，亚马逊广告推出了一项新的广告产品：Full-Funnel Campaigns（全流域广告活动），简称 FFC。2026 年 12 月 16 日：...",
-      "body": "",
-      "tags": [
-        "community",
-        "seller pain"
-      ],
-      "access": "community_signal",
-      "sourceReliability": "community"
-    },
-    {
       "id": "serious-sellers-podcast-559aedb2cf9c0f1a",
       "source": "Serious Sellers Podcast",
       "sourceType": "podcast",
@@ -394,23 +394,6 @@
       ],
       "access": "public",
       "sourceReliability": "media"
-    },
-    {
-      "id": "wearesellers-5d662280822956e3",
-      "source": "WeAreSellers",
-      "sourceType": "community",
-      "category": "Community Pain Signals",
-      "title": "做了这么久的运营，终于有一家店是我自己的了",
-      "url": "https://www.wearesellers.com/question/127859",
-      "publishedAt": "Tue, 29 Dec 2026 03:39:43 +0000",
-      "excerpt": "9 月底，我在知无不言聊过 我们公司美工转运营的事 https://www.wearesellers.com/question/125033 。那会儿已经有几个同事转过来了，店铺也分好了。 其实当时还有一家店我没提。 我自己开的。 这几天给公司写年终总结，顺手把自己店里的账也算了一下。赶上年底旺季，有一个月利润一万多，快赶上我的月薪了。 两个数摆在一起，感觉还挺奇怪的。工资发下来我敢花，店里这一万多，我还真不太敢动。下一批货一补，搞不...",
-      "body": "",
-      "tags": [
-        "community",
-        "seller pain"
-      ],
-      "access": "community_signal",
-      "sourceReliability": "community"
     },
     {
       "id": "my-amazon-guy-e3c5e38f0db18743",
